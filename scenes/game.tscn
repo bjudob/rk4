@@ -969,8 +969,14 @@ candy_cost = 1
 
 [node name="RoomSnowman" parent="Rooms" unique_id=1405148680 instance=ExtResource("37_7025r")]
 room_name = "hoember_szoba"
-wall_type = 5
+wall_type = 3
 image = ExtResource("26_7ixpq")
+rarity = 10
+
+[node name="RoomHoemberMoki" parent="Rooms" unique_id=1419968938 instance=ExtResource("39_bk1p3")]
+room_name = "hoember_es_moki"
+wall_type = 3
+image = ExtResource("40_bk1p3")
 rarity = 10
 
 [node name="RoomMiniBuildings" parent="Rooms" unique_id=1967786906 instance=ExtResource("26_0sl42")]
@@ -1010,12 +1016,6 @@ wall_type = 3
 image = ExtResource("38_7ixpq")
 rarity = 15
 candy_cost = 1
-
-[node name="RoomHoemberMoki" parent="Rooms" unique_id=1419968938 instance=ExtResource("39_bk1p3")]
-room_name = "hoember_es_moki"
-wall_type = 3
-image = ExtResource("40_bk1p3")
-rarity = 10
 
 [node name="RoomCandies" parent="Rooms" unique_id=93161813 instance=ExtResource("41_3hbvx")]
 room_name = "cukorka_bolt"
