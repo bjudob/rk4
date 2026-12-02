@@ -2,17 +2,20 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://xrmr84vqer2y"
-path.s3tc="res://.godot/imported/blueprint_hoember_moki.png-aa8a3981c34ceb851259eb9c9146b59c.s3tc.ctex"
+uid="uid://cxwbqsb6vemcd"
+path.s3tc="res://.godot/imported/bookcase1_2.jpg-6a8255d4b08f3122f98a52b652a74560.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
 }
+generator_parameters={
+"md5": "9f406944651492db4d81f6afbae6183a"
+}
 
 [deps]
 
-source_file="res://assets/blueprints_new/blueprint_hoember_moki.png"
-dest_files=["res://.godot/imported/blueprint_hoember_moki.png-aa8a3981c34ceb851259eb9c9146b59c.s3tc.ctex"]
+source_file="res://assets/MeshyAI/bookcase1_2.jpg"
+dest_files=["res://.godot/imported/bookcase1_2.jpg-6a8255d4b08f3122f98a52b652a74560.s3tc.ctex"]
 
 [params]
 
@@ -22,12 +25,12 @@ compress/lossy_quality=0.7
 compress/uastc_level=0
 compress/rdo_quality_loss=0.0
 compress/hdr_compression=1
-compress/normal_map=0
+compress/normal_map=1
 compress/channel_pack=0
 mipmaps/generate=true
 mipmaps/limit=-1
-roughness/mode=0
-roughness/src_normal=""
+roughness/mode=1
+roughness/src_normal="res://assets/MeshyAI/bookcase1_2.jpg"
 process/channel_remap/red=0
 process/channel_remap/green=1
 process/channel_remap/blue=2

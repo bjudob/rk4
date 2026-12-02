@@ -35,3 +35,11 @@ func get_first_mesh_child(current_node: Node3D) -> MeshInstance3D:
 		if child is MeshInstance3D:
 			return child
 	return null
+	
+func enable():
+	visible = true
+	collision.disabled = false
+	
+func disable():
+	visible = false
+	collision.disabled = true

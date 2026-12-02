@@ -1,0 +1,120 @@
+[gd_scene format=3 uid="uid://d2ck6uyeld7v2"]
+
+[ext_resource type="PackedScene" uid="uid://sfy8irbe3ux4" path="res://assets/MeshyAI/shop_snow.glb" id="1_4lgwe"]
+[ext_resource type="Script" uid="uid://harotjyr8l6o" path="res://scenes/room_shop_snow.gd" id="1_rkojw"]
+[ext_resource type="PackedScene" uid="uid://cf1jsfp5yo6kx" path="res://assets/HolidayKit/snow-flat-large.glb" id="1_t2rjm"]
+[ext_resource type="PackedScene" uid="uid://ci4atq7uiwj2h" path="res://scenes/dice.tscn" id="2_inux5"]
+[ext_resource type="PackedScene" uid="uid://2v8a7rqsi7dk" path="res://scenes/key.tscn" id="3_4lgwe"]
+[ext_resource type="PackedScene" uid="uid://brljfq6k8wh6q" path="res://scenes/candy.tscn" id="4_rkojw"]
+[ext_resource type="Texture2D" uid="uid://br4gp5enpulih" path="res://assets/painting/1_1_alap.png" id="7_s82b6"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_s82b6"]
+size = Vector3(1, 0.31116015, 1)
+
+[node name="RoomShopSnow" type="Node3D" unique_id=1148305121]
+script = ExtResource("1_rkojw")
+
+[node name="Ground" type="CSGBox3D" parent="." unique_id=1142773123]
+size = Vector3(10, 1, 10)
+
+[node name="Assets" type="Node3D" parent="." unique_id=1598048667]
+
+[node name="shop_snow" parent="Assets" unique_id=2063993971 instance=ExtResource("1_4lgwe")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0.36316192, 2.3442936, 0.46553278)
+
+[node name="Candy" parent="Assets/shop_snow" unique_id=2147321871 instance=ExtResource("4_rkojw")]
+transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, -0.216636, -0.2891779, 0.036922395)
+
+[node name="Key" parent="Assets/shop_snow" unique_id=1194844630 instance=ExtResource("3_4lgwe")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.03150621, -0.24061942, 0.043554604)
+
+[node name="Dice" parent="Assets/shop_snow" unique_id=939750161 instance=ExtResource("2_inux5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.26935115, -0.2996884, 0)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Assets/shop_snow" unique_id=737725341]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Assets/shop_snow/StaticBody3D" unique_id=1438472303]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.67034185, 0)
+shape = SubResource("BoxShape3D_s82b6")
+
+[node name="Snow" type="Node3D" parent="Assets" unique_id=1497646126]
+visible = false
+
+[node name="snow-flat-large2" parent="Assets/Snow" unique_id=1306275708 instance=ExtResource("1_t2rjm")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -3.337678, 0.5676081, 3.0699697)
+
+[node name="snow-flat-large3" parent="Assets/Snow" unique_id=821729913 instance=ExtResource("1_t2rjm")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -3.337678, 0.5676081, 0.34404182)
+
+[node name="snow-flat-large4" parent="Assets/Snow" unique_id=495901446 instance=ExtResource("1_t2rjm")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -3.337678, 0.5676081, -3.1687007)
+
+[node name="snow-flat-large5" parent="Assets/Snow" unique_id=1030349493 instance=ExtResource("1_t2rjm")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 1.9499063, 0.5676081, -3.1687007)
+
+[node name="snow-flat-large6" parent="Assets/Snow" unique_id=983068227 instance=ExtResource("1_t2rjm")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 1.9499063, 0.5676081, 0.01345396)
+
+[node name="snow-flat-large7" parent="Assets/Snow" unique_id=432118181 instance=ExtResource("1_t2rjm")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 1.9499063, 0.5676081, 2.9454045)
+
+[node name="Melted" type="Node3D" parent="Assets" unique_id=556486072]
+
+[node name="Dice" parent="Assets/Melted" unique_id=1982259726 instance=ExtResource("2_inux5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6777426, -2.2734928)
+
+[node name="Dice2" parent="Assets/Melted" unique_id=1829835750 instance=ExtResource("2_inux5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.4189045, 0.6777426, -2.2734928)
+
+[node name="Dice3" parent="Assets/Melted" unique_id=1906851443 instance=ExtResource("2_inux5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.4189045, 0.6777426, -3.603355)
+
+[node name="Dice4" parent="Assets/Melted" unique_id=185961112 instance=ExtResource("2_inux5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.67730427, 0.6777426, -3.0106626)
+
+[node name="Dice5" parent="Assets/Melted" unique_id=1235888796 instance=ExtResource("2_inux5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.67730427, 0.6777426, -3.6867855)
+
+[node name="Dice6" parent="Assets/Melted" unique_id=2048591579 instance=ExtResource("2_inux5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.025463104, 0.6777426, -3.356691)
+
+[node name="Key" parent="Assets/Melted" unique_id=1145207746 instance=ExtResource("3_4lgwe")]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 3.052226, 0.5157087, 0)
+
+[node name="Key2" parent="Assets/Melted" unique_id=1986673724 instance=ExtResource("3_4lgwe")]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 3.052226, 0.5157087, -0.7046859)
+
+[node name="Key3" parent="Assets/Melted" unique_id=1279743761 instance=ExtResource("3_4lgwe")]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 3.6414976, 0.5157087, -0.39802545)
+
+[node name="Key4" parent="Assets/Melted" unique_id=274726618 instance=ExtResource("3_4lgwe")]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 2.6712513, 0.5157087, -0.39802545)
+
+[node name="Key5" parent="Assets/Melted" unique_id=1293472510 instance=ExtResource("3_4lgwe")]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 2.6712513, 0.5157087, -1.1699271)
+
+[node name="Candy" parent="Assets/Melted" unique_id=1817736435 instance=ExtResource("4_rkojw")]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 1.9267778, 0.5603708, 2.931956)
+
+[node name="Candy2" parent="Assets/Melted" unique_id=522520091 instance=ExtResource("4_rkojw")]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 2.7201018, 0.5603708, 3.388706)
+
+[node name="Candy3" parent="Assets/Melted" unique_id=482056255 instance=ExtResource("4_rkojw")]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 2.7201018, 0.5603708, 2.6640365)
+
+[node name="Candy4" parent="Assets/Melted" unique_id=1236545003 instance=ExtResource("4_rkojw")]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 2.15839, 0.5603708, 2.0870924)
+
+[node name="Candy5" parent="Assets/Melted" unique_id=1823213721 instance=ExtResource("4_rkojw")]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 2.8443089, 0.5603708, 1.729552)
+
+[node name="Candy6" parent="Assets/Melted" unique_id=494705197 instance=ExtResource("4_rkojw")]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 3.3888178, 0.5603708, 2.4963653)
+
+[node name="Painting1" type="Sprite3D" parent="." unique_id=1114951261]
+transform = Transform3D(0.05, 0, 0, 0, 0.05, 0, 0, 0, 0.05, -0.3718047, 2.1773388, -4.701297)
+texture = ExtResource("7_s82b6")
+
+[node name="Painting2" type="Sprite3D" parent="." unique_id=1695415592]
+transform = Transform3D(0.05, 0, 0, 0, 0.05, 0, 0, 0, 0.05, 0.4487747, 2.1773388, -4.701297)
+texture = ExtResource("7_s82b6")

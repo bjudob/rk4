@@ -11,6 +11,8 @@
 [ext_resource type="PackedScene" uid="uid://digv8qhgh6npf" path="res://assets/HolidayKit/train-locomotive.glb" id="7_njowa"]
 [ext_resource type="PackedScene" uid="uid://wgkwmiacqwlu" path="res://scenes/lock.tscn" id="11_0x5y6"]
 [ext_resource type="PackedScene" uid="uid://bpm4fiuf77kxl" path="res://scenes/tarot.tscn" id="12_14rhb"]
+[ext_resource type="PackedScene" uid="uid://ddd6t2m8tx8uo" path="res://scenes/scroll.tscn" id="13_wxgxn"]
+[ext_resource type="Texture2D" uid="uid://p8hngwg7yrbb" path="res://assets/shapes/scroll_circle_3.png" id="14_38lgg"]
 [ext_resource type="Texture2D" uid="uid://b16ywxw0m1gb7" path="res://assets/painting/4_1_ar.png" id="29_7nt65"]
 
 [node name="RoomTrain" type="Node3D" unique_id=584542378]
@@ -145,3 +147,7 @@ solution = "7 1 0 0 "
 [node name="Tarot" parent="." unique_id=1918866345 instance=ExtResource("12_14rhb")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.751525, -4.8938217)
 number = 8
+
+[node name="Scroll" parent="." unique_id=1912316633 instance=ExtResource("13_wxgxn")]
+transform = Transform3D(0.5298749, -0.8480758, 0, 0.8480758, 0.5298749, 0, 0, 0, 1, -0.29597342, 0.98522747, 1.9734123)
+scroll = ExtResource("14_38lgg")

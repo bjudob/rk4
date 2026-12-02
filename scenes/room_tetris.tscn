@@ -1,0 +1,83 @@
+[gd_scene format=3 uid="uid://cql8dutetpk5l"]
+
+[ext_resource type="Script" uid="uid://ckeut7al7bwio" path="res://scenes/room_tetris.gd" id="1_3iqk0"]
+[ext_resource type="PackedScene" uid="uid://df8ru5ys3umxf" path="res://assets/tetris/tetris_box.glb" id="2_46r00"]
+[ext_resource type="PackedScene" uid="uid://cmm11bc3oqbad" path="res://assets/tetris/tetris_l.glb" id="3_v48xv"]
+[ext_resource type="PackedScene" uid="uid://di0ganei24lc5" path="res://assets/tetris/tetris_line.glb" id="4_aewfb"]
+[ext_resource type="PackedScene" uid="uid://burf7ftmj0qnf" path="res://assets/tetris/tetris_t.glb" id="5_5ppob"]
+[ext_resource type="PackedScene" uid="uid://ttore4fc8mvf" path="res://assets/tetris/tetris_z.glb" id="6_yryk5"]
+[ext_resource type="Texture2D" uid="uid://br4gp5enpulih" path="res://assets/painting/1_1_alap.png" id="7_v48xv"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_v48xv"]
+size = Vector3(0.5991211, 1, 0.47314453)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_aewfb"]
+size = Vector3(1, 1, 0.49291992)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_5ppob"]
+size = Vector3(1.3157959, 1, 0.6308594)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_yryk5"]
+size = Vector3(0.513916, 1, 0.33154297)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_vipxf"]
+size = Vector3(1.2463379, 1, 0.44018555)
+
+[node name="RoomTetris" type="Node3D" unique_id=348866761]
+script = ExtResource("1_3iqk0")
+
+[node name="Ground" type="CSGBox3D" parent="." unique_id=2073764707]
+size = Vector3(10, 1, 10)
+
+[node name="tetris_l" parent="." unique_id=2110281494 instance=ExtResource("3_v48xv")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -2.1728497, 1.4014668, 2.5454488)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="tetris_l" unique_id=1911017980]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="tetris_l/StaticBody3D" unique_id=137582325]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.20043945, 0, 0.38418806)
+shape = SubResource("BoxShape3D_v48xv")
+
+[node name="tetris_z" parent="." unique_id=523763218 instance=ExtResource("6_yryk5")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 2.2101011, 1.2483044, 2.4442992)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="tetris_z" unique_id=882037503]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="tetris_z/StaticBody3D" unique_id=1059156588]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.041870117)
+shape = SubResource("BoxShape3D_aewfb")
+
+[node name="tetris_box" parent="." unique_id=446727442 instance=ExtResource("2_46r00")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -2.1427608, 1.4884615, -0.37414503)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="tetris_box" unique_id=273232805]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="tetris_box/StaticBody3D" unique_id=1347180642]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.012878418, 0, -0.0029296875)
+shape = SubResource("BoxShape3D_5ppob")
+
+[node name="tetris_line" parent="." unique_id=727726039 instance=ExtResource("4_aewfb")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.1357884, 1.5996776, -0.4835677)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="tetris_line" unique_id=752363144]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="tetris_line/StaticBody3D" unique_id=1542326789]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.06311035, -0.24375415, -0.02319336)
+shape = SubResource("BoxShape3D_yryk5")
+
+[node name="tetris_t" parent="." unique_id=2037267554 instance=ExtResource("5_5ppob")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.050979137, 1.1307855, -3.2315898)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="tetris_t" unique_id=760892891]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="tetris_t/StaticBody3D" unique_id=958443409]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.05041504, 0, 0.0076904297)
+shape = SubResource("BoxShape3D_vipxf")
+
+[node name="Painting1" type="Sprite3D" parent="." unique_id=858557901]
+transform = Transform3D(-2.1855695e-09, 0, 0.05, 0, 0.05, 0, -0.05, 0, -2.1855695e-09, -2.5027666, 1.9680595, -0.8289475)
+texture = ExtResource("7_v48xv")
+
+[node name="Painting2" type="Sprite3D" parent="." unique_id=506560481]
+transform = Transform3D(-2.1855695e-09, 0, 0.05, 0, 0.05, 0, -0.05, 0, -2.1855695e-09, -2.5027666, 1.9680595, 0.06692791)
+texture = ExtResource("7_v48xv")

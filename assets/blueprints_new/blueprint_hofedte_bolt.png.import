@@ -2,8 +2,8 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://y1llvtm36njw"
-path.s3tc="res://.godot/imported/scroll_empty.png-9d6abb5cf206a93449a6b1034a60557d.s3tc.ctex"
+uid="uid://cmytdip8qnmff"
+path.s3tc="res://.godot/imported/blueprint_hofedte_bolt.png-bd9f4e96b0d9e83d1df168c027c5f7cf.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -11,8 +11,8 @@ metadata={
 
 [deps]
 
-source_file="res://assets/scrolls/scroll_empty.png"
-dest_files=["res://.godot/imported/scroll_empty.png-9d6abb5cf206a93449a6b1034a60557d.s3tc.ctex"]
+source_file="res://assets/blueprints_new/blueprint_hofedte_bolt.png"
+dest_files=["res://.godot/imported/blueprint_hofedte_bolt.png-bd9f4e96b0d9e83d1df168c027c5f7cf.s3tc.ctex"]
 
 [params]
 

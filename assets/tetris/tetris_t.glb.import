@@ -3,13 +3,13 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://budu274lerhvg"
-path="res://.godot/imported/Bookcase_2.gltf-9c56c452da0061f4b7570a068591ba98.scn"
+uid="uid://burf7ftmj0qnf"
+path="res://.godot/imported/tetris_t.glb-2c0ff960fcdd1e2072dc1edc3a2e1a1b.scn"
 
 [deps]
 
-source_file="res://assets/Fantasy/Bookcase_2.gltf"
-dest_files=["res://.godot/imported/Bookcase_2.gltf-9c56c452da0061f4b7570a068591ba98.scn"]
+source_file="res://assets/tetris/tetris_t.glb"
+dest_files=["res://.godot/imported/tetris_t.glb-2c0ff960fcdd1e2072dc1edc3a2e1a1b.scn"]
 
 [params]
 

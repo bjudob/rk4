@@ -17,7 +17,6 @@ var player_starting_pos
 @onready var room_rest = $Rooms/RoomRest
 @onready var room_red_button = $Rooms/RoomRedButton
 @onready var room_workshop = $Rooms/RoomWorkshop
-@onready var room_prison = $Rooms/RoomPrison
 @onready var room_reverse = $Rooms/RoomReverse
 @onready var room_snowman = $Rooms/RoomSnowman
 @onready var room_bonfire = $Rooms/RoomBonfire
@@ -28,14 +27,20 @@ var player_starting_pos
 @onready var room_shop_candies = $Rooms/RoomCandies
 @onready var room_shop_keys = $Rooms/RoomKeys
 @onready var room_shop_dices = $Rooms/RoomDices
+@onready var room_library = $Rooms/RoomLibrary
+@onready var room_shop_snow = $Rooms/RoomShopSnow
+@onready var room_tetris = $Rooms/RoomTetris
 
 const save_file_path = "user://rk.json"
 var save_data = {
 	"days": 1,
 	"room_start_lock": false,
 	"room_mini_buildings_lock": false,
+	"room_library_lock": false,
+	"room_gingerbread_lock": false,
 	"tarots": [],
-	"paper_pieces": [false, false, false, false]
+	"paper_pieces": [false, false, false, false],
+	"tetris_solved": [false, false, false, false, false]
 }
 
 # rooms
@@ -53,8 +58,8 @@ var candies = 10
 var candies_default = 10
 var keys = 3
 var keys_default = 3
-var dices = 20
-var dices_default = 20
+var dices = 100
+var dices_default = 100
 
 # preload
 const door_scene = preload("door.tscn")
@@ -70,7 +75,6 @@ func _ready() -> void:
 		room_rest.room_name: room_rest,
 		room_red_button.room_name: room_red_button,
 		room_workshop.room_name: room_workshop,
-		room_prison.room_name: room_prison,
 		room_reverse.room_name: room_reverse,
 		room_reverse.room_name: room_reverse,
 		room_bonfire.room_name: room_bonfire,
@@ -82,6 +86,9 @@ func _ready() -> void:
 		room_shop_candies.room_name: room_shop_candies,
 		room_shop_keys.room_name: room_shop_keys,
 		room_shop_dices.room_name: room_shop_dices,
+		room_library.room_name: room_library,
+		room_shop_snow.room_name: room_shop_snow,
+		room_tetris.room_name: room_tetris,
 	}
 	for room_name in rooms:
 		room_total_weights = room_total_weights + rooms[room_name].rarity
@@ -119,6 +126,7 @@ func add_dices(d: int):
 	dices += d
 	
 func new_day():
+	room_tetris.on_call_it_a_day(rooms.values())
 	steps = steps_default
 	keys = keys_default
 	candies = candies_default
@@ -194,10 +202,13 @@ func save():
 	# collectables 	
 	save_data.tarots = tarot_ui.tarots_found
 	save_data.paper_pieces = room_reverse.paper_pieces
+	save_data.tetris_solved = room_tetris.tetris_solved
 	
 	# locks
 	save_data.room_start_lock = room_start.lock_solved
 	save_data.room_mini_buildings_lock = room_mini_buildings.lock_solved
+	save_data.room_library_lock = room_library.lock_solved
+	save_data.room_gingerbread_lock = room_gingerbread.lock_solved
 	
 	save_file.store_var(save_data.duplicate())
 	save_file.close()
@@ -215,10 +226,13 @@ func load_save():
 	# collectables
 	tarot_ui.render(save_d.tarots)
 	room_reverse.paper_pieces = save_d.paper_pieces
+	room_tetris.load(save_d.tetris_solved)
 	
 	# locks
 	room_start.solve_lock(save_d.room_start_lock)
 	room_mini_buildings.solve_lock(save_d.room_mini_buildings_lock)
+	room_library.solve_lock(save_d.room_library_lock)
+	room_gingerbread.solve_lock(save_d.room_gingerbread_lock)
 	
 func start(load_save: bool):
 	game_ui.visible = true

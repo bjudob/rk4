@@ -2,17 +2,19 @@
 
 [ext_resource type="Script" uid="uid://ggcai01d3e17" path="res://scenes/room.gd" id="1_y6sta"]
 [ext_resource type="Texture2D" uid="uid://tgrht3gptb7d" path="res://assets/room_icons/library.png" id="2_sdjvv"]
-[ext_resource type="PackedScene" uid="uid://3e875lwc5c7m" path="res://assets/Fantasy/BookGroup_Medium_1.gltf" id="3_oxjm6"]
-[ext_resource type="PackedScene" uid="uid://g4rgf3q4upt1" path="res://assets/Fantasy/BookGroup_Medium_2.gltf" id="4_g6yxr"]
-[ext_resource type="PackedScene" uid="uid://bgguclragc7c" path="res://assets/Fantasy/BookGroup_Medium_3.gltf" id="5_epi3p"]
-[ext_resource type="PackedScene" uid="uid://c0si2vh3qnch4" path="res://assets/Fantasy/BookGroup_Small_1.gltf" id="6_tsp6b"]
-[ext_resource type="PackedScene" uid="uid://dj10hi877v5qb" path="res://assets/Fantasy/BookGroup_Small_3.gltf" id="7_khsef"]
+[ext_resource type="PackedScene" uid="uid://dpd1fsqjex8w" path="res://assets/MeshyAI/bookcase1.glb" id="7_w7lgh"]
 [ext_resource type="PackedScene" uid="uid://dh828iavaqxjr" path="res://assets/Fantasy/BookStand.gltf" id="8_6j8il"]
-[ext_resource type="PackedScene" uid="uid://bbqvm3vwfulab" path="res://assets/Fantasy/Book_7.gltf" id="9_8g7wm"]
-[ext_resource type="PackedScene" uid="uid://c15o7e5ix3rbl" path="res://assets/Fantasy/Bucket_Metal.gltf" id="10_23120"]
-[ext_resource type="PackedScene" uid="uid://cx73h6lxv1fgw" path="res://assets/Fantasy/Bucket_Wooden_1.gltf" id="11_oldnq"]
+[ext_resource type="PackedScene" uid="uid://bk58st7t1yvr5" path="res://scenes/phonograph.tscn" id="8_gifs6"]
+[ext_resource type="AudioStream" uid="uid://nspxah7nce5w" path="res://music/Zenepuzzle.mp3" id="9_5fo13"]
+[ext_resource type="PackedScene" uid="uid://ddd6t2m8tx8uo" path="res://scenes/scroll.tscn" id="9_dpjdo"]
+[ext_resource type="Texture2D" uid="uid://dpbnwox2kirme" path="res://assets/music_puzzle/country_4.png" id="10_5fo13"]
 [ext_resource type="PackedScene" uid="uid://dn04addd5132c" path="res://assets/Fantasy/Cabinet.gltf" id="12_1c4dv"]
+[ext_resource type="PackedScene" uid="uid://wgkwmiacqwlu" path="res://scenes/lock.tscn" id="12_oxjm6"]
+[ext_resource type="PackedScene" uid="uid://bpm4fiuf77kxl" path="res://scenes/tarot.tscn" id="13_epi3p"]
 [ext_resource type="Texture2D" uid="uid://b16ywxw0m1gb7" path="res://assets/painting/4_1_ar.png" id="13_g6yxr"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_owiib"]
+size = Vector3(9.364502, 1, 1)
 
 [node name="RoomLibrary" type="Node3D" unique_id=1547982564]
 script = ExtResource("1_y6sta")
@@ -22,35 +24,42 @@ image = ExtResource("2_sdjvv")
 [node name="Ground" type="CSGBox3D" parent="." unique_id=150972203]
 size = Vector3(10, 1, 10)
 
-[node name="BookGroup_Medium_12" parent="." unique_id=1664537282 instance=ExtResource("3_oxjm6")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 4)
+[node name="Assets" type="Node3D" parent="." unique_id=1366571740]
 
-[node name="BookGroup_Medium_22" parent="." unique_id=203081303 instance=ExtResource("4_g6yxr")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 2)
+[node name="bookcase1" parent="Assets" unique_id=1020588399 instance=ExtResource("7_w7lgh")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -2.4289732, 2.3264208, -4.493925)
 
-[node name="BookGroup_Medium_32" parent="." unique_id=2109059016 instance=ExtResource("5_epi3p")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0.7321651, 2)
+[node name="bookcase2" parent="Assets" unique_id=1341281013 instance=ExtResource("7_w7lgh")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 3.1774237, 2.3315995, -4.493925)
 
-[node name="BookGroup_Small_12" parent="." unique_id=1880867751 instance=ExtResource("6_tsp6b")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1984272, 0.70897627, 2.7834477)
+[node name="BookStand2" parent="Assets" unique_id=2104117319 instance=ExtResource("8_6j8il")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.48654282, 0, -2.4288697)
 
-[node name="BookGroup_Small_32" parent="." unique_id=1302712326 instance=ExtResource("7_khsef")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.45000696, 0.5747056, 3.3259847)
+[node name="Cabinet2" parent="Assets" unique_id=315364862 instance=ExtResource("12_1c4dv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.49716127, 0.47358847, -4.6185517)
 
-[node name="BookStand2" parent="." unique_id=2104117319 instance=ExtResource("8_6j8il")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.9805434, 0, -1.2341032)
+[node name="StaticBody3D" type="StaticBody3D" parent="Assets" unique_id=889715594]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.7052073, -4.58953)
 
-[node name="Book_72" parent="." unique_id=172466991 instance=ExtResource("9_8g7wm")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 1, 4)
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Assets/StaticBody3D" unique_id=1709885661]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.7508545, 0, 0)
+shape = SubResource("BoxShape3D_owiib")
 
-[node name="Bucket_Metal2" parent="." unique_id=1095598729 instance=ExtResource("10_23120")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0.5451361, 3)
+[node name="Phonograph" parent="." unique_id=839195699 instance=ExtResource("8_gifs6")]
+transform = Transform3D(0.864617, 0, 0.5024315, 0, 1, 0, -0.5024315, 0, 0.864617, -2.8140385, 1.4434214, -2.9985082)
+music = ExtResource("9_5fo13")
 
-[node name="Bucket_Wooden_12" parent="." unique_id=789328244 instance=ExtResource("11_oldnq")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.1401806, 0.52790415, 2.300689)
+[node name="Scroll" parent="." unique_id=1912316633 instance=ExtResource("9_dpjdo")]
+transform = Transform3D(0.12614153, -0.9612512, 0.24512126, 0.9914994, 0.1301109, 0, -0.031892948, 0.24303758, 0.96949244, 0.43896443, 1.2546062, -2.3766086)
+scroll = ExtResource("10_5fo13")
 
-[node name="Cabinet2" parent="." unique_id=315364862 instance=ExtResource("12_1c4dv")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.527375, 0, 1.9453924)
+[node name="Lock" parent="." unique_id=932196067 instance=ExtResource("12_oxjm6")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -4.8387723, 1.998585, -2.6607697)
+solution = "6 8 4 2 "
+
+[node name="Tarot" parent="." unique_id=1918866345 instance=ExtResource("13_epi3p")]
+transform = Transform3D(1.3674393, 0, 1.4594896, 0, 2, 0, -1.4594896, 0, 1.3674393, -2.6766932, 1.3104825, -1.8552777)
+number = 18
 
 [node name="Painting1" type="Sprite3D" parent="." unique_id=1541832523]
 transform = Transform3D(0.05, 0, 0, 0, 0.05, 0, 0, 0, 0.05, 0, 2.0473855, -4.9051776)

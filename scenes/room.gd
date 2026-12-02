@@ -91,6 +91,7 @@ func reset():
 		if !is_instance_of(c, Interactable):
 			continue
 		c.reset()
+	update_tarot()
 
 func set_paintings(t1: Texture, t2: Texture):
 	painting1.texture = t1
@@ -99,14 +100,25 @@ func set_paintings(t1: Texture, t2: Texture):
 func solve_lock(solved: bool):
 	if !solved:
 		return
-	tarot.enable()
 	lock_solved = true
 	lock.solve()
+	update_tarot()
 
 # spawn bonuses
 func on_spawn():
 	pass
 
+func update_tarot():
+	if tarot == null:
+		return
+
+	if game.is_tarot_found(tarot.number):
+		tarot.disable()
+	elif lock != null and !lock_solved:
+		tarot.disable()
+	else:
+		tarot.enable()
+		
 # room effects
 func burn():
 	is_burning = true

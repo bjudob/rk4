@@ -1,7 +1,7 @@
 extends Interactable
 
 @export var paper_piece = -1
-@export var scroll = load("res://assets/scrolls/scroll_hexa_6.png")
+@export var scroll = load("res://assets/shapes/scroll_hexa_6.png")
 
 @onready var reverse_room = get_tree().get_nodes_in_group("reverse_room")[0]
 

@@ -1,25 +1,69 @@
 [gd_scene format=3 uid="uid://c17mf3543lu6q"]
 
-[ext_resource type="Script" uid="uid://ggcai01d3e17" path="res://scenes/room.gd" id="1_6fdgs"]
+[ext_resource type="Script" uid="uid://butx0s0sjimwx" path="res://scenes/room_rest.gd" id="1_r8jad"]
 [ext_resource type="PackedScene" uid="uid://b312xpmhfan6i" path="res://assets/HolidayKit/bench.glb" id="1_vxlmp"]
 [ext_resource type="PackedScene" uid="uid://dragf3vt32cku" path="res://assets/HolidayKit/bench-short.glb" id="2_6fdgs"]
 [ext_resource type="PackedScene" uid="uid://q2nyd60foqml" path="res://assets/HolidayKit/floor-wood-snow.glb" id="3_r8jad"]
 [ext_resource type="Texture2D" uid="uid://b16ywxw0m1gb7" path="res://assets/painting/4_1_ar.png" id="5_r8jad"]
+[ext_resource type="PackedScene" uid="uid://ddd6t2m8tx8uo" path="res://scenes/scroll.tscn" id="6_hyry1"]
+[ext_resource type="Texture2D" uid="uid://cns0qbjibwktc" path="res://assets/shapes/scroll_line_4.png" id="7_wbpds"]
+[ext_resource type="PackedScene" uid="uid://wgkwmiacqwlu" path="res://scenes/lock.tscn" id="8_1kbx4"]
+[ext_resource type="PackedScene" uid="uid://bpm4fiuf77kxl" path="res://scenes/tarot.tscn" id="9_4oslu"]
+[ext_resource type="Texture2D" uid="uid://dfl5bug7ohx0e" path="res://assets/shapes/shapes_1.png" id="10_g6dvo"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_r8jad"]
+size = Vector3(0.46862793, 1, 3.9797363)
 
 [node name="RoomRest" type="Node3D" unique_id=1819664826]
-script = ExtResource("1_6fdgs")
+script = ExtResource("1_r8jad")
 
 [node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=1900656012]
 size = Vector3(10, 1, 10)
 
-[node name="bench2" parent="." unique_id=771825809 instance=ExtResource("1_vxlmp")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.32815623, 0.5115056, -1.499846)
+[node name="Assets" type="Node3D" parent="." unique_id=1524403987]
 
-[node name="bench-short2" parent="." unique_id=82589847 instance=ExtResource("2_6fdgs")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.5857325, 0.5133555, -1.6303272)
+[node name="bench_right" parent="Assets" unique_id=771825809 instance=ExtResource("1_vxlmp")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 2.1503742, 0.5115056, 1.9720677)
 
-[node name="floor-wood-snow2" parent="." unique_id=403200367 instance=ExtResource("3_r8jad")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.673234, 0.5228414, 0.8304057)
+[node name="bench_right2" parent="Assets" unique_id=1285501566 instance=ExtResource("1_vxlmp")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 2.1503742, 0.5115056, 0.6471759)
+
+[node name="bench_right3" parent="Assets" unique_id=719682105 instance=ExtResource("1_vxlmp")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 2.1503742, 0.5115056, -0.92444026)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Assets" unique_id=1459439977]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Assets/StaticBody3D" unique_id=2116656226]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.8584588, 0.79637027, 0.5184326)
+shape = SubResource("BoxShape3D_r8jad")
+
+[node name="StaticBody3D2" type="StaticBody3D" parent="Assets" unique_id=1893197897]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.9118495, 0, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Assets/StaticBody3D2" unique_id=364376437]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.8584588, 0.79637027, 0.5184326)
+shape = SubResource("BoxShape3D_r8jad")
+
+[node name="bench_left" parent="Assets" unique_id=930960932 instance=ExtResource("1_vxlmp")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -1.8217108, 0.5154464, 1.9463208)
+
+[node name="bench_left2" parent="Assets" unique_id=764615255 instance=ExtResource("1_vxlmp")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -1.8217108, 0.5154464, 0.47715592)
+
+[node name="bench_left3" parent="Assets" unique_id=438175501 instance=ExtResource("1_vxlmp")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -1.8217108, 0.5154464, -0.9704261)
+
+[node name="floor-wood-snow" parent="Assets" unique_id=403200367 instance=ExtResource("3_r8jad")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1950438, 0.5228414, 0.8304057)
+
+[node name="floor-wood-snow2" parent="Assets" unique_id=2077775677 instance=ExtResource("3_r8jad")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1950438, 0.5228414, -0.46280146)
+
+[node name="floor-wood-snow3" parent="Assets" unique_id=1079202562 instance=ExtResource("3_r8jad")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1950438, 0.5228414, 2.0762155)
+
+[node name="bench-short2" parent="Assets" unique_id=82589847 instance=ExtResource("2_6fdgs")]
+transform = Transform3D(0.8067025, 0, -0.5909577, 0, 1, 0, 0.5909577, 0, 0.8067025, 3.777545, 0.5133555, -3.7156188)
 
 [node name="Painting1" type="Sprite3D" parent="." unique_id=188885473]
 transform = Transform3D(0.05, 0, 0, 0, 0.05, 0, 0, 0, 0.05, -3.1081722, 2.6060505, -4.7507887)
@@ -28,3 +72,19 @@ texture = ExtResource("5_r8jad")
 [node name="Painting2" type="Sprite3D" parent="." unique_id=665771909]
 transform = Transform3D(0.05, 0, 0, 0, 0.05, 0, 0, 0, 0.05, -2.1266909, 2.6060505, -4.7507887)
 texture = ExtResource("5_r8jad")
+
+[node name="Scroll" parent="." unique_id=1912316633 instance=ExtResource("6_hyry1")]
+transform = Transform3D(0.22940423, -0.9733312, 0, 0.9733312, 0.22940423, 0, 0, 0, 1, 3.773512, 0.8869194, -3.6451504)
+scroll = ExtResource("7_wbpds")
+
+[node name="Lock" parent="." unique_id=932196067 instance=ExtResource("8_1kbx4")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 4.755036, 2.017558, -1.6563563)
+solution = "6 1 4 8 "
+
+[node name="Tarot" parent="." unique_id=1918866345 instance=ExtResource("9_4oslu")]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 3.6281385, 1.4179547, -3.6984937)
+number = 3
+
+[node name="Sprite3D" type="Sprite3D" parent="." unique_id=1270453126]
+transform = Transform3D(-1.3113416e-09, 0, 0.03, 0, 0.03, 0, -0.03, 0, -1.3113416e-09, 4.7163215, 2.4416792, -1.6667784)
+texture = ExtResource("10_g6dvo")
