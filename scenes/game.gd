@@ -30,6 +30,7 @@ var player_starting_pos
 @onready var room_library = $Rooms/RoomLibrary
 @onready var room_shop_snow = $Rooms/RoomShopSnow
 @onready var room_tetris = $Rooms/RoomTetris
+@onready var room_kings_bed = $Rooms/RoomKingsBed
 
 const save_file_path = "user://rk.json"
 var save_data = {
@@ -38,6 +39,8 @@ var save_data = {
 	"room_mini_buildings_lock": false,
 	"room_library_lock": false,
 	"room_gingerbread_lock": false,
+	"room_kings_bed_lock": false,
+	"room_plush_lock": false,
 	"tarots": [],
 	"paper_pieces": [false, false, false, false],
 	"tetris_solved": [false, false, false, false, false]
@@ -89,6 +92,7 @@ func _ready() -> void:
 		room_library.room_name: room_library,
 		room_shop_snow.room_name: room_shop_snow,
 		room_tetris.room_name: room_tetris,
+		room_kings_bed.room_name: room_kings_bed,
 	}
 	for room_name in rooms:
 		room_total_weights = room_total_weights + rooms[room_name].rarity
@@ -209,6 +213,8 @@ func save():
 	save_data.room_mini_buildings_lock = room_mini_buildings.lock_solved
 	save_data.room_library_lock = room_library.lock_solved
 	save_data.room_gingerbread_lock = room_gingerbread.lock_solved
+	save_data.room_kings_bed_lock = room_kings_bed.lock_solved
+	save_data.room_plush_lock = room_plush.lock_solved
 	
 	save_file.store_var(save_data.duplicate())
 	save_file.close()
@@ -233,6 +239,8 @@ func load_save():
 	room_mini_buildings.solve_lock(save_d.room_mini_buildings_lock)
 	room_library.solve_lock(save_d.room_library_lock)
 	room_gingerbread.solve_lock(save_d.room_gingerbread_lock)
+	room_kings_bed.solve_lock(save_d.room_kings_bed_lock)
+	room_plush.solve_lock(save_d.room_plush_lock)
 	
 func start(load_save: bool):
 	game_ui.visible = true

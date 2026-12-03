@@ -1,0 +1,86 @@
+[gd_scene format=3 uid="uid://df5l072fa1xm1"]
+
+[ext_resource type="Script" uid="uid://dwebonp3e8b75" path="res://scenes/room_kings_bed.gd" id="1_6uq1v"]
+[ext_resource type="PackedScene" uid="uid://b4kbj1hj264nk" path="res://assets/MeshyAI/kings_bed.glb" id="2_a6633"]
+[ext_resource type="PackedScene" uid="uid://dy28b8yy4b0nv" path="res://scenes/lock6.tscn" id="3_a6633"]
+[ext_resource type="PackedScene" uid="uid://bp1x1wa2rvu50" path="res://assets/MeshyAI/egypt_cat.glb" id="3_yqiem"]
+[ext_resource type="Texture2D" uid="uid://0eowp4jxh38" path="res://assets/shapes/shapes_2.png" id="4_25uu2"]
+[ext_resource type="PackedScene" uid="uid://ih0b336gvxp7" path="res://assets/MeshyAI/sphinx.glb" id="5_25uu2"]
+[ext_resource type="PackedScene" uid="uid://bpm4fiuf77kxl" path="res://scenes/tarot.tscn" id="7_tvv5l"]
+[ext_resource type="Texture2D" uid="uid://br4gp5enpulih" path="res://assets/painting/1_1_alap.png" id="8_1sfxc"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_1sfxc"]
+size = Vector3(1, 0.5809326, 1.375061)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_p76nv"]
+size = Vector3(0.3899536, 1.2050781, 1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_7bag5"]
+size = Vector3(0.50286865, 1, 1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_688hq"]
+size = Vector3(1, 1, 1.0025024)
+
+[node name="RoomKingsBed" type="Node3D" unique_id=423830566]
+script = ExtResource("1_6uq1v")
+
+[node name="Ground" type="CSGBox3D" parent="." unique_id=1453440813]
+size = Vector3(10, 1, 10)
+
+[node name="Assets" type="Node3D" parent="." unique_id=1736721700]
+
+[node name="kings_bed" parent="Assets" unique_id=456299941 instance=ExtResource("2_a6633")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 1.5059023, 1.0560479)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Assets/kings_bed" unique_id=2109262596]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Assets/kings_bed/StaticBody3D" unique_id=1340110614]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.20953369, 0.14950562)
+shape = SubResource("BoxShape3D_1sfxc")
+
+[node name="egypt_cat" parent="Assets" unique_id=1611921677 instance=ExtResource("3_yqiem")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 1.9928803, 2.3168392, -4.332591)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Assets/egypt_cat" unique_id=94252986]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Assets/egypt_cat/StaticBody3D" unique_id=490664543]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.020005226, -0.11109066, -0.008450031)
+shape = SubResource("BoxShape3D_p76nv")
+
+[node name="egypt_cat2" parent="Assets" unique_id=950998959 instance=ExtResource("3_yqiem")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -1.9814746, 2.331219, -4.332591)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Assets/egypt_cat2" unique_id=954120089]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Assets/egypt_cat2/StaticBody3D" unique_id=531221137]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.026763916, 0, 0)
+shape = SubResource("BoxShape3D_7bag5")
+
+[node name="sphinx" parent="Assets" unique_id=1667186039 instance=ExtResource("5_25uu2")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 3.6711752, 1.4150996, 1.8498616)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Assets/sphinx" unique_id=257731834]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Assets/sphinx/StaticBody3D" unique_id=10258546]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.19155884)
+shape = SubResource("BoxShape3D_688hq")
+
+[node name="Sprite3D" type="Sprite3D" parent="Assets" unique_id=1417003186]
+transform = Transform3D(0.1, 0, 0, 0, 0.1, 0, 0, 0, 0.1, 0.015437365, 1.8587469, -4.6029816)
+texture = ExtResource("4_25uu2")
+
+[node name="Lock" parent="." unique_id=932196067 instance=ExtResource("3_a6633")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 1.3341765, -0.8928144)
+solution = "6 3 4 8 1 7 "
+
+[node name="Tarot" parent="." unique_id=1918866345 instance=ExtResource("7_tvv5l")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 3.0928748, 1.0833832, 1.8164632)
+number = 4
+
+[node name="Painting1" type="Sprite3D" parent="." unique_id=748844567]
+transform = Transform3D(-2.1855695e-09, 0, 0.05, 0, 0.05, 0, -0.05, 0, -2.1855695e-09, 4.850055, 1.6325777, 0.6196774)
+texture = ExtResource("8_1sfxc")
+
+[node name="Painting2" type="Sprite3D" parent="." unique_id=1889752893]
+transform = Transform3D(-2.1855695e-09, 0, 0.05, 0, 0.05, 0, -0.05, 0, -2.1855695e-09, 4.850055, 1.6325777, 3.3424945)
+texture = ExtResource("8_1sfxc")
