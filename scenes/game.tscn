@@ -65,6 +65,8 @@
 [ext_resource type="Texture2D" uid="uid://uuxfs6vgquah" path="res://assets/blueprints_new/blueprint_tetris_szoba.png" id="57_0rmfi"]
 [ext_resource type="PackedScene" uid="uid://df5l072fa1xm1" path="res://scenes/room_kings_bed.tscn" id="59_xbak0"]
 [ext_resource type="Texture2D" uid="uid://crwoolqxlx4ys" path="res://assets/blueprints_new/blueprint_kiralyi_halo.png" id="60_3x28f"]
+[ext_resource type="PackedScene" uid="uid://ypt2762m0gyg" path="res://scenes/room_casino.tscn" id="61_l6q63"]
+[ext_resource type="Texture2D" uid="uid://bkkvqra8y8lyb" path="res://assets/blueprints_new/blueprint_kaszino.png" id="62_mmvbu"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_uwrxv"]
 sky_top_color = Color(0.2543043, 0.42400897, 0.8124737, 1)
@@ -1012,13 +1014,6 @@ image = ExtResource("36_7ixpq")
 rarity = 10
 candy_cost = 2
 
-[node name="RoomTrain" parent="Rooms" unique_id=584542378 instance=ExtResource("13_kvuet")]
-room_name = "vonat_szoba"
-wall_type = 3
-image = ExtResource("38_7ixpq")
-rarity = 15
-candy_cost = 1
-
 [node name="RoomCandies" parent="Rooms" unique_id=93161813 instance=ExtResource("41_3hbvx")]
 room_name = "cukorka_bolt"
 wall_type = 7
@@ -1048,10 +1043,6 @@ wall_type = 4
 image = ExtResource("49_bk1p3")
 rarity = 25
 
-[node name="RoomWorkshop" parent="Rooms" unique_id=1601642086 instance=ExtResource("20_37s47")]
-image = ExtResource("51_66xif")
-rarity = 1
-
 [node name="RoomLibrary" parent="Rooms" unique_id=1547982564 instance=ExtResource("21_bt5mj")]
 room_name = "konyvtar"
 wall_type = 6
@@ -1071,13 +1062,31 @@ image = ExtResource("57_0rmfi")
 rarity = 30
 candy_cost = 1
 
-[node name="RoomFaSzoba" parent="Rooms" unique_id=209875925 instance=ExtResource("27_suyxu")]
-
 [node name="RoomKingsBed" parent="Rooms" unique_id=423830566 instance=ExtResource("59_xbak0")]
 room_name = "kiralyi_halo"
 wall_type = 7
 image = ExtResource("60_3x28f")
 rarity = 6
+
+[node name="RoomTrain" parent="Rooms" unique_id=584542378 instance=ExtResource("13_kvuet")]
+room_name = "vonat_szoba"
+wall_type = 3
+image = ExtResource("38_7ixpq")
+rarity = 15
+candy_cost = 1
+
+[node name="RoomWorkshop" parent="Rooms" unique_id=1601642086 instance=ExtResource("20_37s47")]
+image = ExtResource("51_66xif")
+rarity = 1
+
+[node name="RoomFaSzoba" parent="Rooms" unique_id=209875925 instance=ExtResource("27_suyxu")]
+
+[node name="RoomCasino" parent="Rooms" unique_id=1401387191 instance=ExtResource("61_l6q63")]
+room_name = "kaszino"
+wall_type = 5
+image = ExtResource("62_mmvbu")
+rarity = 10
+candy_cost = 1
 
 [node name="Walls" type="Node3D" parent="." unique_id=1946072825]
 

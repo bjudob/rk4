@@ -31,6 +31,7 @@ var player_starting_pos
 @onready var room_shop_snow = $Rooms/RoomShopSnow
 @onready var room_tetris = $Rooms/RoomTetris
 @onready var room_kings_bed = $Rooms/RoomKingsBed
+@onready var room_casino = $Rooms/RoomCasino
 
 const save_file_path = "user://rk.json"
 var save_data = {
@@ -93,6 +94,7 @@ func _ready() -> void:
 		room_shop_snow.room_name: room_shop_snow,
 		room_tetris.room_name: room_tetris,
 		room_kings_bed.room_name: room_kings_bed,
+		room_casino.room_name: room_casino,
 	}
 	for room_name in rooms:
 		room_total_weights = room_total_weights + rooms[room_name].rarity

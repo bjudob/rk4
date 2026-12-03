@@ -8,6 +8,7 @@
 [ext_resource type="PackedScene" uid="uid://ih0b336gvxp7" path="res://assets/MeshyAI/sphinx.glb" id="5_25uu2"]
 [ext_resource type="PackedScene" uid="uid://bpm4fiuf77kxl" path="res://scenes/tarot.tscn" id="7_tvv5l"]
 [ext_resource type="Texture2D" uid="uid://br4gp5enpulih" path="res://assets/painting/1_1_alap.png" id="8_1sfxc"]
+[ext_resource type="Texture2D" uid="uid://b2eoi5ncgeunp" path="res://assets/shapes/hyerogliphs.jpeg" id="9_p76nv"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_1sfxc"]
 size = Vector3(1, 0.5809326, 1.375061)
@@ -65,8 +66,8 @@ transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 3.67
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.19155884)
 shape = SubResource("BoxShape3D_688hq")
 
-[node name="Sprite3D" type="Sprite3D" parent="Assets" unique_id=1417003186]
-transform = Transform3D(0.1, 0, 0, 0, 0.1, 0, 0, 0, 0.1, 0.015437365, 1.8587469, -4.6029816)
+[node name="Puzzle" type="Sprite3D" parent="Assets" unique_id=1417003186]
+transform = Transform3D(0.1, 0, 0, 0, 0.1, 0, 0, 0, 0.1, 0.015437365, 3.0750527, -4.6029816)
 texture = ExtResource("4_25uu2")
 
 [node name="Lock" parent="." unique_id=932196067 instance=ExtResource("3_a6633")]
@@ -84,3 +85,15 @@ texture = ExtResource("8_1sfxc")
 [node name="Painting2" type="Sprite3D" parent="." unique_id=1889752893]
 transform = Transform3D(-2.1855695e-09, 0, 0.05, 0, 0.05, 0, -0.05, 0, -2.1855695e-09, 4.850055, 1.6325777, 3.3424945)
 texture = ExtResource("8_1sfxc")
+
+[node name="Hyerogliphs" type="Sprite3D" parent="." unique_id=1174964709]
+transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, 0, 2.3648, -5.2807245)
+texture = ExtResource("9_p76nv")
+
+[node name="Hyerogliphs2" type="Sprite3D" parent="." unique_id=1075678244]
+transform = Transform3D(-3.059797e-08, 0, 0.7, 0, 0.7, 0, -0.7, 0, -3.059797e-08, -4.9263844, 2.3648, 0.305449)
+texture = ExtResource("9_p76nv")
+
+[node name="Hyerogliphs3" type="Sprite3D" parent="." unique_id=1689862575]
+transform = Transform3D(-3.059797e-08, 0, 0.7, 0, 0.7, 0, -0.7, 0, -3.059797e-08, 5.0074773, 2.3648, 0.305449)
+texture = ExtResource("9_p76nv")
