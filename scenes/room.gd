@@ -87,10 +87,7 @@ func reset():
 	visible = false
 	position.y = -100
 	place = Vector2(-1,-1)
-	for c in get_children():
-		if !is_instance_of(c, Interactable):
-			continue
-		c.reset()
+	reset_interactables()
 	update_tarot()
 
 func set_paintings(t1: Texture, t2: Texture):
@@ -138,3 +135,14 @@ func flip_room():
 	global_position += pivot - to_global(center)
 
 	is_reversed = not is_reversed
+	
+func reset_interactables():
+	for c1 in get_children():
+		if is_instance_of(c1, Interactable):
+			c1.reset()
+		for c2 in c1.get_children():
+			if is_instance_of(c2, Interactable):
+				c2.reset()
+			for c3 in c2.get_children():
+				if is_instance_of(c3, Interactable):
+					c3.reset()
