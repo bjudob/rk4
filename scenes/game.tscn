@@ -66,6 +66,7 @@
 [ext_resource type="PackedScene" uid="uid://df5l072fa1xm1" path="res://scenes/room_kings_bed.tscn" id="59_xbak0"]
 [ext_resource type="Texture2D" uid="uid://crwoolqxlx4ys" path="res://assets/blueprints_new/blueprint_kiralyi_halo.png" id="60_3x28f"]
 [ext_resource type="PackedScene" uid="uid://ypt2762m0gyg" path="res://scenes/room_casino.tscn" id="61_l6q63"]
+[ext_resource type="Texture2D" uid="uid://d052pvy5toqxe" path="res://assets/blueprints_new/blueprint_fa_szoba.png" id="61_weeiq"]
 [ext_resource type="Texture2D" uid="uid://bkkvqra8y8lyb" path="res://assets/blueprints_new/blueprint_kaszino.png" id="62_mmvbu"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_uwrxv"]
@@ -1081,6 +1082,9 @@ image = ExtResource("51_66xif")
 rarity = 1
 
 [node name="RoomFaSzoba" parent="Rooms" unique_id=209875925 instance=ExtResource("27_suyxu")]
+room_name = "fa_szoba"
+image = ExtResource("61_weeiq")
+rarity = 7
 
 [node name="RoomCasino" parent="Rooms" unique_id=1401387191 instance=ExtResource("61_l6q63")]
 room_name = "kaszino"
