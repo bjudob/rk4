@@ -139,6 +139,7 @@ environment = SubResource("Environment_lnu2h")
 
 [node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="." unique_id=53743505]
 stream = ExtResource("1_lnu2h")
+autoplay = true
 
 [node name="Snow" type="GPUParticles3D" parent="." unique_id=926231184]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 60, 0)

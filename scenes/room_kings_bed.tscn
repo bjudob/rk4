@@ -11,7 +11,7 @@
 [ext_resource type="Texture2D" uid="uid://b2eoi5ncgeunp" path="res://assets/shapes/hyerogliphs.jpeg" id="9_p76nv"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_1sfxc"]
-size = Vector3(1, 0.5809326, 1.375061)
+size = Vector3(1, 0.5809326, 1.7090149)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_p76nv"]
 size = Vector3(0.3899536, 1.2050781, 1)
@@ -36,7 +36,7 @@ transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 1.5059023, 1.0560479)
 [node name="StaticBody3D" type="StaticBody3D" parent="Assets/kings_bed" unique_id=2109262596]
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Assets/kings_bed/StaticBody3D" unique_id=1340110614]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.20953369, 0.14950562)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.20953369, -0.017471313)
 shape = SubResource("BoxShape3D_1sfxc")
 
 [node name="egypt_cat" parent="Assets" unique_id=1611921677 instance=ExtResource("3_yqiem")]
@@ -67,11 +67,11 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.19155884)
 shape = SubResource("BoxShape3D_688hq")
 
 [node name="Puzzle" type="Sprite3D" parent="Assets" unique_id=1417003186]
-transform = Transform3D(0.1, 0, 0, 0, 0.1, 0, 0, 0, 0.1, 0.015437365, 3.0750527, -4.6029816)
+transform = Transform3D(0.1, 0, 0, 0, 0.1, 0, 0, 0, 0.1, 0.015437365, 2.8258977, -4.5641427)
 texture = ExtResource("4_25uu2")
 
 [node name="Lock" parent="." unique_id=932196067 instance=ExtResource("3_a6633")]
-transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 1.3341765, -0.8928144)
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 1.3341765, -0.8022405)
 solution = "6 3 4 8 1 7 "
 
 [node name="Tarot" parent="." unique_id=1918866345 instance=ExtResource("7_tvv5l")]
@@ -87,13 +87,13 @@ transform = Transform3D(-2.1855695e-09, 0, 0.05, 0, 0.05, 0, -0.05, 0, -2.185569
 texture = ExtResource("8_1sfxc")
 
 [node name="Hyerogliphs" type="Sprite3D" parent="." unique_id=1174964709]
-transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, 0, 2.3648, -5.2807245)
+transform = Transform3D(0.65, 0, 0, 0, 0.65, 0, 0, 0, 0.65, 0, 2.3648, -4.922277)
 texture = ExtResource("9_p76nv")
 
 [node name="Hyerogliphs2" type="Sprite3D" parent="." unique_id=1075678244]
-transform = Transform3D(-3.059797e-08, 0, 0.7, 0, 0.7, 0, -0.7, 0, -3.059797e-08, -4.9263844, 2.3648, 0.305449)
+transform = Transform3D(-2.8412401e-08, 0, 0.65, 0, 0.65, 0, -0.65, 0, -2.8412401e-08, -4.9263844, 2.3648, 0.305449)
 texture = ExtResource("9_p76nv")
 
 [node name="Hyerogliphs3" type="Sprite3D" parent="." unique_id=1689862575]
-transform = Transform3D(-3.059797e-08, 0, 0.7, 0, 0.7, 0, -0.7, 0, -3.059797e-08, 5.0074773, 2.3648, 0.305449)
+transform = Transform3D(-2.8412401e-08, 0, 0.65, 0, 0.65, 0, -0.65, 0, -2.8412401e-08, 4.917054, 2.3648, 0.305449)
 texture = ExtResource("9_p76nv")

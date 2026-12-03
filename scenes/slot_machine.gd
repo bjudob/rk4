@@ -15,7 +15,7 @@ func interact():
 	game.add_candies(-1)
 
 	var rnd = randi_range(0, 100)
-	if rnd < 20:
+	if rnd < 5:
 		tarot.enable()
 		win_sound.play()
 	else:
