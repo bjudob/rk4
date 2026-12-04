@@ -1,0 +1,108 @@
+[gd_scene format=3 uid="uid://cc405bdif13wi"]
+
+[ext_resource type="Script" uid="uid://ggcai01d3e17" path="res://scenes/room.gd" id="1_43bap"]
+[ext_resource type="Texture2D" uid="uid://br4gp5enpulih" path="res://assets/painting/1_1_alap.png" id="2_0yfg5"]
+[ext_resource type="PackedScene" uid="uid://ddd6t2m8tx8uo" path="res://scenes/scroll.tscn" id="3_rtxhg"]
+[ext_resource type="Texture2D" uid="uid://cwubhv4b0hja8" path="res://assets/shapes/scroll_labyrinth.png" id="4_u22sv"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_43bap"]
+albedo_color = Color(0.35686275, 0.39215687, 0.39215687, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_0yfg5"]
+albedo_color = Color(0, 1, 0, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_rtxhg"]
+albedo_color = Color(0, 1, 0, 1)
+
+[node name="RoomLabyrinth" type="Node3D" unique_id=926669235]
+script = ExtResource("1_43bap")
+
+[node name="Ground" type="CSGBox3D" parent="." unique_id=2028006018]
+size = Vector3(10, 1, 10)
+material = SubResource("StandardMaterial3D_43bap")
+
+[node name="Labyrinth" type="Node3D" parent="." unique_id=547162905]
+
+[node name="EntryRight" type="CSGBox3D" parent="Labyrinth" unique_id=100117981]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 2, 4)
+use_collision = true
+size = Vector3(1, 3, 2)
+material = SubResource("StandardMaterial3D_0yfg5")
+
+[node name="EntryLeft" type="CSGBox3D" parent="Labyrinth" unique_id=2017461830]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 2, 4)
+use_collision = true
+size = Vector3(1, 3, 2)
+material = SubResource("StandardMaterial3D_rtxhg")
+
+[node name="EntryFront" type="CSGBox3D" parent="Labyrinth" unique_id=1812165683]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.7057195, 2, 1.5)
+use_collision = true
+size = Vector3(1, 3, 8.5)
+material = SubResource("StandardMaterial3D_0yfg5")
+
+[node name="EntryRightBlock" type="CSGBox3D" parent="Labyrinth" unique_id=1307129997]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.012661, 2, 2.9994814)
+use_collision = true
+size = Vector3(1, 3, 2)
+material = SubResource("StandardMaterial3D_0yfg5")
+
+[node name="EntryLeftBlock" type="CSGBox3D" parent="Labyrinth" unique_id=1307639288]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.0334964, 2, 3)
+use_collision = true
+size = Vector3(1, 3, 2)
+material = SubResource("StandardMaterial3D_0yfg5")
+
+[node name="CenterFront" type="CSGBox3D" parent="Labyrinth" unique_id=1448728216]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -2.022029, 2, -0.49737263)
+use_collision = true
+size = Vector3(1, 3, 3)
+material = SubResource("StandardMaterial3D_0yfg5")
+
+[node name="CenterLeft" type="CSGBox3D" parent="Labyrinth" unique_id=1859730836]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.0459924, 2, -1.5675588)
+use_collision = true
+size = Vector3(1, 3, 3)
+material = SubResource("StandardMaterial3D_0yfg5")
+
+[node name="CenterRight" type="CSGBox3D" parent="Labyrinth" unique_id=907118542]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.94024444, 2, -1.3021575)
+use_collision = true
+size = Vector3(1, 3, 4.5)
+material = SubResource("StandardMaterial3D_0yfg5")
+
+[node name="BackFront" type="CSGBox3D" parent="Labyrinth" unique_id=504894003]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -1.5806944, 2, -3.0758276)
+use_collision = true
+size = Vector3(1, 3, 4)
+material = SubResource("StandardMaterial3D_0yfg5")
+
+[node name="BackRight" type="CSGBox3D" parent="Labyrinth" unique_id=1922868779]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.22001, 2, -1.9729658)
+use_collision = true
+size = Vector3(1, 3, 3)
+material = SubResource("StandardMaterial3D_0yfg5")
+
+[node name="BackRight2" type="CSGBox3D" parent="Labyrinth" unique_id=50880538]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.2552147, 2, -1.0902276)
+use_collision = true
+size = Vector3(1.5, 3, 0.1)
+material = SubResource("StandardMaterial3D_0yfg5")
+
+[node name="Allvany" type="CSGBox3D" parent="Labyrinth" unique_id=2106190668]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.279705, 1.0054387, -1.8268497)
+use_collision = true
+size = Vector3(0.5, 1, 0.5)
+material = SubResource("StandardMaterial3D_0yfg5")
+
+[node name="Painting1" type="Sprite3D" parent="." unique_id=2083268487]
+transform = Transform3D(-2.1855695e-09, 0, 0.05, 0, 0.05, 0, -0.05, 0, -2.1855695e-09, 3.5372252, 2.1742878, 2.9869099)
+texture = ExtResource("2_0yfg5")
+
+[node name="Painting2" type="Sprite3D" parent="." unique_id=1382853147]
+transform = Transform3D(0.05, 0, 0, 0, 0.05, 0, 0, 0, 0.05, 4.2357497, 2.1742878, 2.0422308)
+texture = ExtResource("2_0yfg5")
+
+[node name="Scroll" parent="." unique_id=1912316633 instance=ExtResource("3_rtxhg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.2415729, 1.7047677, -1.8769178)
+scroll = ExtResource("4_u22sv")

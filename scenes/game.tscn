@@ -68,6 +68,8 @@
 [ext_resource type="PackedScene" uid="uid://ypt2762m0gyg" path="res://scenes/room_casino.tscn" id="61_l6q63"]
 [ext_resource type="Texture2D" uid="uid://d052pvy5toqxe" path="res://assets/blueprints_new/blueprint_fa_szoba.png" id="61_weeiq"]
 [ext_resource type="Texture2D" uid="uid://bkkvqra8y8lyb" path="res://assets/blueprints_new/blueprint_kaszino.png" id="62_mmvbu"]
+[ext_resource type="PackedScene" uid="uid://cc405bdif13wi" path="res://scenes/room_labyrinth.tscn" id="64_7nv0b"]
+[ext_resource type="Texture2D" uid="uid://qma1klxjpwjp" path="res://assets/blueprints_new/blueprint_labirintus.png" id="65_o8oq8"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_uwrxv"]
 sky_top_color = Color(0.2543043, 0.42400897, 0.8124737, 1)
@@ -140,7 +142,6 @@ environment = SubResource("Environment_lnu2h")
 
 [node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="." unique_id=53743505]
 stream = ExtResource("1_lnu2h")
-autoplay = true
 
 [node name="Snow" type="GPUParticles3D" parent="." unique_id=926231184]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 60, 0)
@@ -1092,6 +1093,12 @@ wall_type = 5
 image = ExtResource("62_mmvbu")
 rarity = 10
 candy_cost = 1
+
+[node name="RoomLabyrinth" parent="Rooms" unique_id=926669235 instance=ExtResource("64_7nv0b")]
+room_name = "labirintus"
+wall_type = 6
+image = ExtResource("65_o8oq8")
+rarity = 10
 
 [node name="Walls" type="Node3D" parent="." unique_id=1946072825]
 

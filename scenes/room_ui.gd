@@ -42,6 +42,10 @@ func select_room(place: Vector2, room1: Room, room2: Room, room3: Room, ed: Room
 	visible = true
 	entry_direction = ed
 	player.lock_move()
+
+func disable():
+	player.unlock_move()
+	visible = false
 	
 
 func spawn_room(room: Room) -> void:
