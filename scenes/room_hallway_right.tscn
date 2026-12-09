@@ -5,6 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://ddd6t2m8tx8uo" path="res://scenes/scroll.tscn" id="3_57dl1"]
 [ext_resource type="Texture2D" uid="uid://dn0awusonxrq" path="res://assets/shapes/scroll_mezei_folyoso.png" id="4_u7f8y"]
 [ext_resource type="PackedScene" uid="uid://bpm4fiuf77kxl" path="res://scenes/tarot.tscn" id="5_u7f8y"]
+[ext_resource type="AudioStream" uid="uid://dm5na30vcj5fo" path="res://music/sound_mezei.wav" id="6_h4lqf"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_3kc3c"]
 albedo_color = Color(0.5882353, 0.3764706, 0.11764706, 1)
@@ -56,3 +57,6 @@ scroll = ExtResource("4_u7f8y")
 [node name="Tarot" parent="." unique_id=1918866345 instance=ExtResource("5_u7f8y")]
 transform = Transform3D(0.9935845, 0, 1.735739, 0, 2, 0, -1.735739, 0, 0.9935845, -0.2114217, 1.239978, -0.12594005)
 number = 9
+
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="." unique_id=364116679]
+stream = ExtResource("6_h4lqf")

@@ -1,8 +1,10 @@
 extends Room
 
 @onready var scroll = $Scroll
+@onready var completedSound = $AudioStreamPlayer3D
 
 var scroll_enabled = false
+var t_found = false
 
 func _ready():
 	super._ready()
@@ -24,5 +26,7 @@ func _process(delta: float):
 	if !scroll_enabled and hallways == 1:
 		scroll_enabled = true
 		scroll.enable()
-	if hallways == 2:
+	if !t_found and hallways == 2:
+		t_found = true
+		completedSound.play()
 		tarot.enable()
