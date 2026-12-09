@@ -2,6 +2,9 @@
 
 [ext_resource type="Script" uid="uid://c85xphsh3daet" path="res://scenes/room_hallway.gd" id="1_3l75f"]
 [ext_resource type="Texture2D" uid="uid://br4gp5enpulih" path="res://assets/painting/1_1_alap.png" id="2_3kc3c"]
+[ext_resource type="PackedScene" uid="uid://ddd6t2m8tx8uo" path="res://scenes/scroll.tscn" id="3_57dl1"]
+[ext_resource type="Texture2D" uid="uid://dn0awusonxrq" path="res://assets/shapes/scroll_mezei_folyoso.png" id="4_u7f8y"]
+[ext_resource type="PackedScene" uid="uid://bpm4fiuf77kxl" path="res://scenes/tarot.tscn" id="5_u7f8y"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_3kc3c"]
 albedo_color = Color(0.5882353, 0.3764706, 0.11764706, 1)
@@ -45,3 +48,11 @@ texture = ExtResource("2_3kc3c")
 [node name="Painting2" type="Sprite3D" parent="." unique_id=246099020]
 transform = Transform3D(-2.1855695e-09, 0, 0.05, 0, 0.05, 0, -0.05, 0, -2.1855695e-09, -0.97316337, 2.1881354, -0.13429253)
 texture = ExtResource("2_3kc3c")
+
+[node name="Scroll" parent="." unique_id=1912316633 instance=ExtResource("3_57dl1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.6945249, 0.6937453, -0.7053524)
+scroll = ExtResource("4_u7f8y")
+
+[node name="Tarot" parent="." unique_id=1918866345 instance=ExtResource("5_u7f8y")]
+transform = Transform3D(0.9935845, 0, 1.735739, 0, 2, 0, -1.735739, 0, 0.9935845, -0.2114217, 1.239978, -0.12594005)
+number = 9
