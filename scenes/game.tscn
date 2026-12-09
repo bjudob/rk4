@@ -70,6 +70,7 @@
 [ext_resource type="Texture2D" uid="uid://bkkvqra8y8lyb" path="res://assets/blueprints_new/blueprint_kaszino.png" id="62_mmvbu"]
 [ext_resource type="PackedScene" uid="uid://cc405bdif13wi" path="res://scenes/room_labyrinth.tscn" id="64_7nv0b"]
 [ext_resource type="Texture2D" uid="uid://qma1klxjpwjp" path="res://assets/blueprints_new/blueprint_labirintus.png" id="65_o8oq8"]
+[ext_resource type="PackedScene" uid="uid://cuqhbkj45nxbo" path="res://scenes/room_hallway_front.tscn" id="66_o8oq8"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_uwrxv"]
 sky_top_color = Color(0.2543043, 0.42400897, 0.8124737, 1)
@@ -1099,6 +1100,8 @@ room_name = "labirintus"
 wall_type = 6
 image = ExtResource("65_o8oq8")
 rarity = 10
+
+[node name="RoomHallwayFront" parent="Rooms" unique_id=2035936046 instance=ExtResource("66_o8oq8")]
 
 [node name="Walls" type="Node3D" parent="." unique_id=1946072825]
 

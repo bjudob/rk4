@@ -4,6 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://br4gp5enpulih" path="res://assets/painting/1_1_alap.png" id="2_0yfg5"]
 [ext_resource type="PackedScene" uid="uid://ddd6t2m8tx8uo" path="res://scenes/scroll.tscn" id="3_rtxhg"]
 [ext_resource type="Texture2D" uid="uid://cwubhv4b0hja8" path="res://assets/shapes/scroll_labyrinth.png" id="4_u22sv"]
+[ext_resource type="PackedScene" uid="uid://2v8a7rqsi7dk" path="res://scenes/key.tscn" id="5_ebrmd"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_43bap"]
 albedo_color = Color(0.35686275, 0.39215687, 0.39215687, 1)
@@ -106,3 +107,6 @@ texture = ExtResource("2_0yfg5")
 [node name="Scroll" parent="." unique_id=1912316633 instance=ExtResource("3_rtxhg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.2415729, 1.7047677, -1.8769178)
 scroll = ExtResource("4_u22sv")
+
+[node name="Key" parent="." unique_id=1194844630 instance=ExtResource("5_ebrmd")]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 4.1917143, 0.63027656, 2.7279937)
