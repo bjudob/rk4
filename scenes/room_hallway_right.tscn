@@ -1,0 +1,47 @@
+[gd_scene format=3 uid="uid://c33jgj2imefh3"]
+
+[ext_resource type="Script" uid="uid://c85xphsh3daet" path="res://scenes/room_hallway.gd" id="1_3l75f"]
+[ext_resource type="Texture2D" uid="uid://br4gp5enpulih" path="res://assets/painting/1_1_alap.png" id="2_3kc3c"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_3kc3c"]
+albedo_color = Color(0.5882353, 0.3764706, 0.11764706, 1)
+
+[node name="RoomHallwayRight" type="Node3D" unique_id=1948108949]
+script = ExtResource("1_3l75f")
+
+[node name="Ground" type="CSGBox3D" parent="." unique_id=696369686]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.01, 0)
+size = Vector3(10, 1, 10)
+material = SubResource("StandardMaterial3D_3kc3c")
+
+[node name="WallEntrySmall" type="CSGBox3D" parent="." unique_id=1947507579]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.5, 3, 3.5)
+use_collision = true
+size = Vector3(1, 5, 3)
+material = SubResource("StandardMaterial3D_3kc3c")
+
+[node name="WallExitSmall" type="CSGBox3D" parent="." unique_id=1972701336]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 3, 3, 1.5)
+use_collision = true
+size = Vector3(1, 5, 4)
+material = SubResource("StandardMaterial3D_3kc3c")
+
+[node name="WallEntryBig" type="CSGBox3D" parent="." unique_id=1401179292]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.5, 3, 1.5)
+use_collision = true
+size = Vector3(1, 5, 7)
+material = SubResource("StandardMaterial3D_3kc3c")
+
+[node name="WallExitBig" type="CSGBox3D" parent="." unique_id=99884224]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 1.519927, 3, -1.5)
+use_collision = true
+size = Vector3(1, 5, 7)
+material = SubResource("StandardMaterial3D_3kc3c")
+
+[node name="Painting1" type="Sprite3D" parent="." unique_id=1633176205]
+transform = Transform3D(0.05, 0, 0, 0, 0.05, 0, 0, 0, 0.05, -0.06968844, 2.1881354, -0.9974675)
+texture = ExtResource("2_3kc3c")
+
+[node name="Painting2" type="Sprite3D" parent="." unique_id=246099020]
+transform = Transform3D(-2.1855695e-09, 0, 0.05, 0, 0.05, 0, -0.05, 0, -2.1855695e-09, -0.97316337, 2.1881354, -0.13429253)
+texture = ExtResource("2_3kc3c")

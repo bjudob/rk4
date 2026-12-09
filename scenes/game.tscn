@@ -72,6 +72,10 @@
 [ext_resource type="Texture2D" uid="uid://qma1klxjpwjp" path="res://assets/blueprints_new/blueprint_labirintus.png" id="65_o8oq8"]
 [ext_resource type="PackedScene" uid="uid://cuqhbkj45nxbo" path="res://scenes/room_hallway_front.tscn" id="66_o8oq8"]
 [ext_resource type="Texture2D" uid="uid://deuqo01f8ka6w" path="res://assets/blueprints_new/blueprint_mezei_folyoso_forward.png" id="67_sxt1d"]
+[ext_resource type="PackedScene" uid="uid://celfx8324uuqh" path="res://scenes/room_hallway_left.tscn" id="68_2iuns"]
+[ext_resource type="PackedScene" uid="uid://c33jgj2imefh3" path="res://scenes/room_hallway_right.tscn" id="69_7gkqi"]
+[ext_resource type="Texture2D" uid="uid://7cnai8878nw4" path="res://assets/blueprints_new/blueprint_mezei_folyoso_left.png" id="69_753oq"]
+[ext_resource type="Texture2D" uid="uid://bc65udug508ym" path="res://assets/blueprints_new/blueprint_mezei_folyoso_right.png" id="71_3x338"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_uwrxv"]
 sky_top_color = Color(0.2543043, 0.42400897, 0.8124737, 1)
@@ -1121,7 +1125,21 @@ room_name = "mezei_folyoso_front"
 room_color = 4
 wall_type = 4
 image = ExtResource("67_sxt1d")
-rarity = 10
+rarity = 20
+
+[node name="RoomHallwayLeft" parent="Rooms" unique_id=1554238988 instance=ExtResource("68_2iuns")]
+room_name = "mezei_folyoso_left"
+room_color = 4
+wall_type = 5
+image = ExtResource("69_753oq")
+rarity = 20
+
+[node name="RoomHallwayRight" parent="Rooms" unique_id=1948108949 instance=ExtResource("69_7gkqi")]
+room_name = "mezei_folyoso_right"
+room_color = 4
+wall_type = 6
+image = ExtResource("71_3x338")
+rarity = 20
 
 [node name="Walls" type="Node3D" parent="." unique_id=1946072825]
 

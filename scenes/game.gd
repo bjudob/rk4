@@ -35,6 +35,8 @@ var player_starting_pos
 @onready var room_fa_szoba = $Rooms/RoomFaSzoba
 @onready var room_labyrinth = $Rooms/RoomLabyrinth
 @onready var room_hallway_front = $Rooms/RoomHallwayFront
+@onready var room_hallway_left = $Rooms/RoomHallwayLeft
+@onready var room_hallway_right = $Rooms/RoomHallwayRight
 
 const save_file_path = "user://rk.json"
 var save_data = {
@@ -101,6 +103,8 @@ func _ready() -> void:
 		room_fa_szoba.room_name: room_fa_szoba,
 		room_labyrinth.room_name: room_labyrinth,
 		room_hallway_front.room_name: room_hallway_front,
+		room_hallway_left.room_name: room_hallway_left,
+		room_hallway_right.room_name: room_hallway_right,
 	}
 	for room_name in rooms:
 		room_total_weights = room_total_weights + rooms[room_name].rarity
