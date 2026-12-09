@@ -10,10 +10,10 @@
 albedo_color = Color(0.35686275, 0.39215687, 0.39215687, 1)
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_0yfg5"]
-albedo_color = Color(0, 1, 0, 1)
+albedo_color = Color(0.56543297, 0.719345, 0.5285696, 1)
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_rtxhg"]
-albedo_color = Color(0, 1, 0, 1)
+albedo_color = Color(0.58899254, 0.60317564, 0.60316926, 1)
 
 [node name="RoomLabyrinth" type="Node3D" unique_id=926669235]
 script = ExtResource("1_43bap")
@@ -110,3 +110,18 @@ scroll = ExtResource("4_u22sv")
 
 [node name="Key" parent="." unique_id=1194844630 instance=ExtResource("5_ebrmd")]
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 4.1917143, 0.63027656, 2.7279937)
+
+[node name="Key2" parent="." unique_id=1329637444 instance=ExtResource("5_ebrmd")]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, -1.218585, 0.52498496, -1.2472049)
+
+[node name="Key3" parent="." unique_id=1895336548 instance=ExtResource("5_ebrmd")]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, -1.218585, 0.52498496, -2.347697)
+
+[node name="Key4" parent="." unique_id=1258334325 instance=ExtResource("5_ebrmd")]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, -0.84917533, 0.52498496, -1.8324504)
+
+[node name="Key5" parent="." unique_id=957057436 instance=ExtResource("5_ebrmd")]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, -0.7855878, 0.52498496, -1.383531)
+
+[node name="Key6" parent="." unique_id=761534616 instance=ExtResource("5_ebrmd")]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, -0.7855878, 0.52498496, -2.3324442)

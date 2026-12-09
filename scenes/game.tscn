@@ -71,6 +71,7 @@
 [ext_resource type="PackedScene" uid="uid://cc405bdif13wi" path="res://scenes/room_labyrinth.tscn" id="64_7nv0b"]
 [ext_resource type="Texture2D" uid="uid://qma1klxjpwjp" path="res://assets/blueprints_new/blueprint_labirintus.png" id="65_o8oq8"]
 [ext_resource type="PackedScene" uid="uid://cuqhbkj45nxbo" path="res://scenes/room_hallway_front.tscn" id="66_o8oq8"]
+[ext_resource type="Texture2D" uid="uid://deuqo01f8ka6w" path="res://assets/blueprints_new/blueprint_mezei_folyoso_forward.png" id="67_sxt1d"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_uwrxv"]
 sky_top_color = Color(0.2543043, 0.42400897, 0.8124737, 1)
@@ -959,30 +960,35 @@ rarity = 10
 
 [node name="RoomBonfire" parent="Rooms" unique_id=1826765749 instance=ExtResource("18_pr1ej")]
 room_name = "tabortuz"
+room_color = 1
 wall_type = 6
 image = ExtResource("20_7ixpq")
 rarity = 10
 
 [node name="RoomRedButton" parent="Rooms" unique_id=581924088 instance=ExtResource("17_264po")]
 room_name = "piros_gomb"
+room_color = 1
 wall_type = 7
 image = ExtResource("22_7ixpq")
 rarity = 5
 
 [node name="RoomReverse" parent="Rooms" unique_id=368277754 instance=ExtResource("35_02fa5")]
 room_name = "forditott_szoba"
+room_color = 1
 image = ExtResource("24_7ixpq")
 rarity = 10
 candy_cost = 1
 
 [node name="RoomSnowman" parent="Rooms" unique_id=1405148680 instance=ExtResource("37_7025r")]
 room_name = "hoember_szoba"
+room_color = 3
 wall_type = 3
 image = ExtResource("26_7ixpq")
 rarity = 10
 
 [node name="RoomHoemberMoki" parent="Rooms" unique_id=1419968938 instance=ExtResource("39_bk1p3")]
 room_name = "hoember_es_moki"
+room_color = 3
 wall_type = 3
 image = ExtResource("40_bk1p3")
 rarity = 10
@@ -1008,6 +1014,7 @@ rarity = 5
 
 [node name="RoomTrees" parent="Rooms" unique_id=92647697 instance=ExtResource("12_dinhu")]
 room_name = "erdo"
+room_color = 3
 image = ExtResource("34_7ixpq")
 rarity = 20
 
@@ -1020,18 +1027,21 @@ candy_cost = 2
 
 [node name="RoomCandies" parent="Rooms" unique_id=93161813 instance=ExtResource("41_3hbvx")]
 room_name = "cukorka_bolt"
+room_color = 2
 wall_type = 7
 image = ExtResource("42_ms3bu")
 rarity = 10
 
 [node name="RoomKeys" parent="Rooms" unique_id=1048123770 instance=ExtResource("42_q8j3a")]
 room_name = "kulcs_bolt"
+room_color = 2
 wall_type = 7
 image = ExtResource("44_7ixpq")
 rarity = 10
 
 [node name="RoomDices" parent="Rooms" unique_id=1990482789 instance=ExtResource("43_q8j3a")]
 room_name = "dobokocka_bolt"
+room_color = 2
 wall_type = 7
 image = ExtResource("46_bk1p3")
 rarity = 10
@@ -1055,6 +1065,7 @@ rarity = 10
 
 [node name="RoomShopSnow" parent="Rooms" unique_id=1148305121 instance=ExtResource("54_n8ral")]
 room_name = "hofedte_bolt"
+room_color = 2
 wall_type = 7
 image = ExtResource("55_yd4ix")
 rarity = 5
@@ -1085,6 +1096,7 @@ rarity = 1
 
 [node name="RoomFaSzoba" parent="Rooms" unique_id=209875925 instance=ExtResource("27_suyxu")]
 room_name = "fa_szoba"
+room_color = 1
 image = ExtResource("61_weeiq")
 rarity = 7
 
@@ -1097,11 +1109,17 @@ candy_cost = 1
 
 [node name="RoomLabyrinth" parent="Rooms" unique_id=926669235 instance=ExtResource("64_7nv0b")]
 room_name = "labirintus"
+room_color = 1
 wall_type = 6
 image = ExtResource("65_o8oq8")
 rarity = 10
 
 [node name="RoomHallwayFront" parent="Rooms" unique_id=2035936046 instance=ExtResource("66_o8oq8")]
+room_name = "mezei_folyoso_front"
+room_color = 4
+wall_type = 4
+image = ExtResource("67_sxt1d")
+rarity = 10
 
 [node name="Walls" type="Node3D" parent="." unique_id=1946072825]
 

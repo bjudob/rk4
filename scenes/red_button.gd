@@ -4,10 +4,12 @@ extends Interactable
 
 @onready var anim = $"../AnimationPlayer"
 @onready var sound = $"../RedButtonPushSound"
+@onready var tarot = $"../Tarot"
 
 var pushed = false
 
 func _ready():
+	tarot.disable()
 	anim.play("focus")
 
 func interact():

@@ -2,6 +2,7 @@ class_name Room
 extends Node3D
 
 @export var room_name: String = "noname"
+@export var room_color: RoomColor = RoomColor.BLUE
 @export var wall_type: Walls.Type = Walls.Type.ALL
 @export var image: Texture2D = load("res://assets/room_icons/tree.png")
 @export var rarity: int = 99
@@ -17,11 +18,20 @@ extends Node3D
 @onready var tarot = get_node_or_null("Tarot")
 
 var entry_direction = EntryDirection.DOWN
+
+enum RoomColor {
+	BLUE,
+	RED,
+	YELLOW,
+	WHITE,
+	BROWN,
+}
+
 enum EntryDirection {
 	LEFT,
 	RIGHT,
 	DOWN,
-	UP
+	UP,
 }
 
 const WALLS_SCENE = preload("res://scenes/walls.tscn")

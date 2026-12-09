@@ -3,6 +3,7 @@ extends CanvasLayer
 @onready var player = get_tree().get_nodes_in_group("player")[0]
 @onready var reki = $Reki
 var room_none = load("res://assets/room_icons/room_none.png")
+var room_labirinth_image = load("res://assets/blueprints_new/blueprint_labirintus.png")
 
 const mid_reki_pos = Vector2(1285, 800)
 const scale_factor = 22.7
@@ -166,6 +167,24 @@ func _process(delta: float):
 
 func draw_rooms(rooms):
 	reset()
+	# labyrinth effect
+	var is_labirinth = false
+	var labirinth_place = Vector2(0,0)
+	for room in rooms:
+		if room.room_name == "labirintus":
+			is_labirinth = true
+			labirinth_place = room.place
+			break
+	if is_labirinth:
+		for i in len(blueprints):
+			for j in len(blueprints[i]):
+				if labirinth_place == Vector2(i, j):
+					blueprints[i][j].texture = room_labirinth_image
+				else:
+					blueprints[i][j].texture = room_none
+		return
+	
+	# draw rooms
 	for room in rooms:
 		if !room.spawned():
 			continue

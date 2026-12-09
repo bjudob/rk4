@@ -1,5 +1,7 @@
 [gd_scene format=3 uid="uid://cuqhbkj45nxbo"]
 
+[ext_resource type="Script" uid="uid://c85xphsh3daet" path="res://scenes/room_hallway.gd" id="1_avvlp"]
+
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_hp715"]
 albedo_color = Color(0.5568628, 0.44313726, 0.13333334, 1)
 
@@ -7,6 +9,7 @@ albedo_color = Color(0.5568628, 0.44313726, 0.13333334, 1)
 albedo_color = Color(0.42745098, 0.36862746, 0.09803922, 1)
 
 [node name="RoomHallwayFront" type="Node3D" unique_id=2035936046]
+script = ExtResource("1_avvlp")
 
 [node name="Ground" type="CSGBox3D" parent="." unique_id=48111166]
 size = Vector3(10, 1, 10)
