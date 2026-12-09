@@ -19,8 +19,11 @@ func interact():
 	anim.play("push")
 	sound.play()
 	room_bonfire.unlock_fire()
-	game.red_button_pushed()
+	var all_red_rooms_placed = game.red_button_pushed()
+	if all_red_rooms_placed:
+		tarot.enable()
 
 func reset():
 	pushed = false
 	anim.play("RESET")
+	tarot.disable()

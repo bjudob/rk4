@@ -7,6 +7,7 @@ extends Node3D
 @export var image: Texture2D = load("res://assets/room_icons/tree.png")
 @export var rarity: int = 99
 @export var candy_cost = 0
+@export var manual_tarot_unlock = false
 
 @onready var game = get_tree().get_nodes_in_group("game")[0]
 @onready var room_00 = get_tree().get_nodes_in_group("room_00_pos")[0]
@@ -120,6 +121,8 @@ func update_tarot():
 		return
 
 	if game.is_tarot_found(tarot.number):
+		tarot.disable()
+	elif manual_tarot_unlock:
 		tarot.disable()
 	elif lock != null and !lock_solved:
 		tarot.disable()

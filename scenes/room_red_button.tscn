@@ -74,6 +74,12 @@ _data = {
 
 [node name="RoomRedButton" type="Node3D" unique_id=581924088]
 script = ExtResource("1_tejfj")
+room_name = null
+room_color = null
+wall_type = null
+rarity = null
+candy_cost = null
+manual_tarot_unlock = null
 
 [node name="Ground" type="CSGBox3D" parent="." unique_id=695176550]
 size = Vector3(10, 1, 10)
@@ -127,4 +133,5 @@ transform = Transform3D(0.05, 0, 0, 0, 0.05, 0, 0, 0, 0.05, -1.9340317, 3.022693
 texture = ExtResource("10_eku5b")
 
 [node name="Tarot" parent="." unique_id=1918866345 instance=ExtResource("10_s088g")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.1998825, 0)
 number = 15

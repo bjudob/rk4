@@ -171,7 +171,7 @@ func draw_rooms(rooms):
 	var is_labirinth = false
 	var labirinth_place = Vector2(0,0)
 	for room in rooms:
-		if room.room_name == "labirintus":
+		if room.room_name == "labirintus" and room.spawned():
 			is_labirinth = true
 			labirinth_place = room.place
 			break

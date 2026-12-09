@@ -266,6 +266,11 @@ func red_button_pushed():
 	candies = 0
 	dices = 0
 	keys = 0
+	for room_name in rooms:
+		var room = rooms[room_name]
+		if room.room_color == Room.RoomColor.RED and !room.spawned():
+			return false
+	return true
 
 func get_neighbor_rooms(place: Vector2):
 	var p1 = place + Vector2(0,1)

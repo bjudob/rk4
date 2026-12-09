@@ -971,6 +971,8 @@ room_color = 1
 wall_type = 7
 image = ExtResource("22_7ixpq")
 rarity = 5
+candy_cost = 1
+manual_tarot_unlock = true
 
 [node name="RoomReverse" parent="Rooms" unique_id=368277754 instance=ExtResource("35_02fa5")]
 room_name = "forditott_szoba"
