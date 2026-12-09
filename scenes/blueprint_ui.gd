@@ -16,21 +16,21 @@ const scale_factor = 22.7
 		$RoomLayout/VBoxContainer/Row5/Room4,
 		$RoomLayout/VBoxContainer/Row5/Room5,
 	],
-			[
+	[
 		$RoomLayout/VBoxContainer/Row4/Room1,
 		$RoomLayout/VBoxContainer/Row4/Room2,
 		$RoomLayout/VBoxContainer/Row4/Room3,
 		$RoomLayout/VBoxContainer/Row4/Room4,
 		$RoomLayout/VBoxContainer/Row4/Room5,
 	],
-			[
+	[
 		$RoomLayout/VBoxContainer/Row3/Room1,
 		$RoomLayout/VBoxContainer/Row3/Room2,
 		$RoomLayout/VBoxContainer/Row3/Room3,
 		$RoomLayout/VBoxContainer/Row3/Room4,
 		$RoomLayout/VBoxContainer/Row3/Room5,
 	],
-			[
+	[
 		$RoomLayout/VBoxContainer/Row2/Room1,
 		$RoomLayout/VBoxContainer/Row2/Room2,
 		$RoomLayout/VBoxContainer/Row2/Room3,
@@ -113,7 +113,7 @@ const scale_factor = 22.7
 			load("res://assets/painting/3_5_jeg.png")
 		]
 	],
-		[
+	[
 		[
 			load("res://assets/painting/4_1_ar.png"),
 			load("res://assets/painting/4_1_var.png")
@@ -135,7 +135,7 @@ const scale_factor = 22.7
 			load("res://assets/painting/4_5_napos.png")
 		]
 	],
-		[
+	[
 		[
 			load("res://assets/painting/5_1_agyon.png"),
 			load("res://assets/painting/5_1_vagyon.png")
@@ -175,6 +175,7 @@ func draw_rooms(rooms):
 			is_labirinth = true
 			labirinth_place = room.place
 			break
+
 	if is_labirinth:
 		for i in len(blueprints):
 			for j in len(blueprints[i]):
@@ -183,14 +184,14 @@ func draw_rooms(rooms):
 				else:
 					blueprints[i][j].texture = room_none
 		return
-	
+
 	# draw rooms
 	for room in rooms:
 		if !room.spawned():
 			continue
-			
+
 		room.set_paintings(paintings[room.place.x][room.place.y][0], paintings[room.place.x][room.place.y][1])
-		
+
 		# Get a copy of the image data so we don't mutate the original room.image resource
 		var img: Image = room.image.get_image()
 
@@ -199,7 +200,7 @@ func draw_rooms(rooms):
 			if err != OK:
 				push_error("Failed to decompress room image")
 				continue
-		
+
 		match room.entry_direction:
 			Room.EntryDirection.DOWN:
 				pass
@@ -209,19 +210,16 @@ func draw_rooms(rooms):
 				img.rotate_90(CLOCKWISE)
 			Room.EntryDirection.RIGHT:
 				img.rotate_90(COUNTERCLOCKWISE)
-				
+
 		blueprints[room.place.x][room.place.y].texture = ImageTexture.create_from_image(img)
 
 func reset():
 	for i in len(blueprints):
 		for j in len(blueprints[i]):
-			# start room
-			if i == 0  and j == 2:
-				continue
 			blueprints[i][j].texture = room_none
 
 func show_ui():
 	visible = true
-	
+
 func hide_ui():
 	visible = false

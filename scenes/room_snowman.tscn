@@ -81,15 +81,15 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 1.8582244, 1.480791)
 [node name="Candy2" parent="." unique_id=1073987569 instance=ExtResource("10_vduyr")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.62894297, 1.7788057, 0.05534184)
 
-[node name="Painting1" type="Sprite3D" parent="." unique_id=1942336140]
-transform = Transform3D(-2.1855695e-09, 0, 0.05, 0, 0.05, 0, -0.05, 0, -2.1855695e-09, 4.872376, 2.7937922, 0)
-texture = ExtResource("11_8j0ur")
-
-[node name="Painting2" type="Sprite3D" parent="." unique_id=1088434367]
-transform = Transform3D(-2.1855695e-09, 0, 0.05, 0, 0.05, 0, -0.05, 0, -2.1855695e-09, 4.872376, 2.7937922, 1.0866623)
-texture = ExtResource("11_8j0ur")
-
 [node name="Scroll" parent="." unique_id=1170908107 instance=ExtResource("6_mdtyn")]
 transform = Transform3D(2, 0, 0, 0, 1.4221145, 1.4062682, 0, -1.4062682, 1.4221145, -2.2254553, 4.821492, 3.3733056)
 paper_piece = 1
 scroll = ExtResource("18_6kwi1")
+
+[node name="Painting1" type="Sprite3D" parent="." unique_id=1942336140]
+transform = Transform3D(0.05, 0, 0, 0, 0.05, 0, 0, 0, 0.05, -0.57608366, 2.43354, -4.7923965)
+texture = ExtResource("11_8j0ur")
+
+[node name="Painting2" type="Sprite3D" parent="." unique_id=891136783]
+transform = Transform3D(0.05, 0, 0, 0, 0.05, 0, 0, 0, 0.05, 0.64187443, 2.43354, -4.7923965)
+texture = ExtResource("11_8j0ur")

@@ -34,6 +34,7 @@ var player_starting_pos
 @onready var room_casino = $Rooms/RoomCasino
 @onready var room_fa_szoba = $Rooms/RoomFaSzoba
 @onready var room_labyrinth = $Rooms/RoomLabyrinth
+@onready var room_hallway_front = $Rooms/RoomHallwayFront
 
 const save_file_path = "user://rk.json"
 var save_data = {
@@ -99,6 +100,7 @@ func _ready() -> void:
 		room_casino.room_name: room_casino,
 		room_fa_szoba.room_name: room_fa_szoba,
 		room_labyrinth.room_name: room_labyrinth,
+		room_hallway_front.room_name: room_hallway_front,
 	}
 	for room_name in rooms:
 		room_total_weights = room_total_weights + rooms[room_name].rarity
@@ -128,13 +130,13 @@ func show_new_day_ui():
 
 func add_keys(k: int):
 	keys += k
-	
+
 func add_candies(c: int):
 	candies += c
-	
+
 func add_dices(d: int):
 	dices += d
-	
+
 func new_day():
 	room_ui.disable()
 	room_tetris.on_call_it_a_day(rooms.values())
@@ -164,24 +166,24 @@ func select_room(place: Vector2, entry_direction: Room.EntryDirection) -> void:
 	var rooms_used_tmp = []
 	for roomUsed in rooms_used:
 		rooms_used_tmp.append(roomUsed)
-	
+
 	var room_used_weight = rooms_used_total_weight()
 	var roomsNr = room_total_weights - room_used_weight
 	var rnd1 = rng.randi_range(0, roomsNr-1)
 	var room_name_1 = random_room(rnd1, rooms_used_tmp)
 	rooms_used_tmp.append(room_name_1)
-	
+
 	roomsNr = roomsNr - rooms[room_name_1].rarity
 	var rnd2 = rng.randi_range(0, roomsNr-1)
 	var room_name_2 = random_room(rnd2, rooms_used_tmp)
 	rooms_used_tmp.append(room_name_2)
-	
+
 	roomsNr = roomsNr - rooms[room_name_2].rarity
 	var rnd3 = rng.randi_range(0, roomsNr-1)
 	var room_name_3 = random_room(rnd3, rooms_used_tmp)
-	
+
 	room_ui.select_room(place, rooms[room_name_1], rooms[room_name_2], rooms[room_name_3], entry_direction)
-	
+
 func random_room(n: int, rUsed: Array):
 	var m = 0
 	for room_name in rooms_rnd:
@@ -190,7 +192,7 @@ func random_room(n: int, rUsed: Array):
 		if m==n:
 			return room_name
 		m = m + 1
-		
+
 func rooms_used_total_weight():
 	var weight = 0
 	for room_name in rooms_used:
@@ -201,8 +203,11 @@ func spawn_room(place: Vector2, room: Room, entry_direction: Room.EntryDirection
 	candies -= room.candy_cost
 	rooms_used.append(room.room_name)
 	room.spawn(place, entry_direction)
-	blueprint_ui.draw_rooms(rooms.values())
-	
+
+	var rooms_to_draw = rooms.values()
+	rooms_to_draw.append(room_start)
+	blueprint_ui.draw_rooms(rooms_to_draw)
+
 	for door in get_tree().get_nodes_in_group("door"):
 		door.on_room_spawn(rooms.values())
 
@@ -214,7 +219,7 @@ func save():
 	save_data.tarots = tarot_ui.tarots_found
 	save_data.paper_pieces = room_reverse.paper_pieces
 	save_data.tetris_solved = room_tetris.tetris_solved
-	
+
 	# locks
 	save_data.room_start_lock = room_start.lock_solved
 	save_data.room_mini_buildings_lock = room_mini_buildings.lock_solved
@@ -222,25 +227,25 @@ func save():
 	save_data.room_gingerbread_lock = room_gingerbread.lock_solved
 	save_data.room_kings_bed_lock = room_kings_bed.lock_solved
 	save_data.room_plush_lock = room_plush.lock_solved
-	
+
 	save_file.store_var(save_data.duplicate())
 	save_file.close()
-	
+
 func load_save():
 	if !FileAccess.file_exists(save_file_path):
 		return
 	var save_file = FileAccess.open(save_file_path, FileAccess.READ)
 	var data = save_file.get_var()
 	save_file.close()
-	
+
 	var save_d = data.duplicate()
 	days = save_d.days
-	
+
 	# collectables
 	tarot_ui.render(save_d.tarots)
 	room_reverse.paper_pieces = save_d.paper_pieces
 	room_tetris.load(save_d.tetris_solved)
-	
+
 	# locks
 	room_start.solve_lock(save_d.room_start_lock)
 	room_mini_buildings.solve_lock(save_d.room_mini_buildings_lock)
@@ -248,19 +253,19 @@ func load_save():
 	room_gingerbread.solve_lock(save_d.room_gingerbread_lock)
 	room_kings_bed.solve_lock(save_d.room_kings_bed_lock)
 	room_plush.solve_lock(save_d.room_plush_lock)
-	
+
 func start(load_save: bool):
 	game_ui.visible = true
 	player.capture_mouse()
 	room_start.spawn(Vector2(0,2), Room.EntryDirection.DOWN)
-	
+
 	if !load_save:
 		return
 	load_save()
-	
+
 func is_tarot_found(tarot_nr: int):
 	return tarot_ui.is_found(tarot_nr)
-	
+
 func red_button_pushed():
 	steps = 5
 	candies = 0
@@ -279,7 +284,7 @@ func get_neighbor_rooms(place: Vector2):
 	var p4 = place + Vector2(-1,0)
 	var n_rooms = []
 	for room_name in rooms:
-		if rooms[room_name].place == p1 ||  rooms[room_name].place == p2 ||  rooms[room_name].place == p3 || rooms[room_name].place == p4:
+		if rooms[room_name].place == p1 || rooms[room_name].place == p2 || rooms[room_name].place == p3 || rooms[room_name].place == p4:
 			n_rooms.append(rooms[room_name])
-		
+
 	return n_rooms
