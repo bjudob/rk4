@@ -1,10 +1,15 @@
 [gd_scene format=3 uid="uid://x3whic74iyno"]
 
 [ext_resource type="Script" uid="uid://blyma28yuvtrl" path="res://scenes/new_day_ui.gd" id="1_7fonr"]
-[ext_resource type="Texture2D" uid="uid://cqr2yakir7rab" path="res://assets/continue_button.png" id="1_na2ki"]
+[ext_resource type="AudioStream" uid="uid://cfokncd1cxwbs" path="res://music/menu_button_hover.mp3" id="2_i55c0"]
+[ext_resource type="Texture2D" uid="uid://d1au8jmaqj2t0" path="res://assets/call_it/call_it_default.png" id="2_mlina"]
+[ext_resource type="Texture2D" uid="uid://did4f8vume3sn" path="res://assets/icons/button_next_day.png" id="3_i55c0"]
 
 [node name="NewDayUI" type="CanvasLayer" unique_id=1976042543]
 script = ExtResource("1_7fonr")
+
+[node name="HoverSound" type="AudioStreamPlayer3D" parent="." unique_id=1621291920]
+stream = ExtResource("2_i55c0")
 
 [node name="MarginContainer" type="MarginContainer" parent="." unique_id=1806524005]
 anchors_preset = 15
@@ -17,22 +22,29 @@ theme_override_constants/margin_top = 100
 theme_override_constants/margin_right = 100
 theme_override_constants/margin_bottom = 100
 
-[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=860895687]
+[node name="VBoxContainer2" type="VBoxContainer" parent="MarginContainer" unique_id=1815739624]
 layout_mode = 2
 
-[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/VBoxContainer" unique_id=1670096734]
+[node name="DayEnded" type="Label" parent="MarginContainer/VBoxContainer2" unique_id=1568360410]
 layout_mode = 2
-theme_override_constants/margin_bottom = 700
-
-[node name="DayEnded" type="Label" parent="MarginContainer/VBoxContainer/MarginContainer" unique_id=1568360410]
-layout_mode = 2
-theme_override_font_sizes/font_size = 60
+theme_override_font_sizes/font_size = 70
 text = "The day has ended"
 horizontal_alignment = 1
 
-[node name="Continue" type="TextureButton" parent="MarginContainer/VBoxContainer" unique_id=827542991]
+[node name="House" type="TextureRect" parent="MarginContainer/VBoxContainer2" unique_id=1016296068]
+custom_minimum_size = Vector2(0, 900)
 layout_mode = 2
-texture_normal = ExtResource("1_na2ki")
-stretch_mode = 3
+texture = ExtResource("2_mlina")
+expand_mode = 3
+stretch_mode = 5
 
-[connection signal="pressed" from="MarginContainer/VBoxContainer/Continue" to="." method="_on_continue_pressed"]
+[node name="NextDayButton" type="TextureRect" parent="MarginContainer/VBoxContainer2" unique_id=1828445997]
+custom_minimum_size = Vector2(0, 150)
+layout_mode = 2
+texture = ExtResource("3_i55c0")
+expand_mode = 3
+stretch_mode = 5
+
+[connection signal="gui_input" from="MarginContainer/VBoxContainer2/NextDayButton" to="." method="_on_next_day_button_gui_input"]
+[connection signal="mouse_entered" from="MarginContainer/VBoxContainer2/NextDayButton" to="." method="_on_next_day_button_mouse_entered"]
+[connection signal="mouse_exited" from="MarginContainer/VBoxContainer2/NextDayButton" to="." method="_on_next_day_button_mouse_exited"]
