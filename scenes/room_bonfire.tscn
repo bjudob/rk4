@@ -7,7 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://c0jpjjrmisdgp" path="res://assets/painting/1_1_lap.png" id="5_34li6"]
 [ext_resource type="PackedScene" uid="uid://bpm4fiuf77kxl" path="res://scenes/tarot.tscn" id="6_34li6"]
 [ext_resource type="PackedScene" uid="uid://ddd6t2m8tx8uo" path="res://scenes/scroll.tscn" id="7_udjmk"]
-[ext_resource type="Texture2D" uid="uid://btjdng8viutdr" path="res://assets/music_puzzle/metal_6.png" id="8_ccb0g"]
+[ext_resource type="Texture2D" uid="uid://bi7tr6k7too16" path="res://assets/music_puzzle/rocks_8.png" id="8_ccb0g"]
 [ext_resource type="Texture2D" uid="uid://dyvr6p50d3do2" path="res://assets/shapes/scroll_red.png" id="9_ccb0g"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_ane40"]

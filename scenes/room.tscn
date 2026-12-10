@@ -5,10 +5,10 @@
 [ext_resource type="PackedScene" uid="uid://cdeltu2a44kur" path="res://assets/HolidayKit/snow-flat.glb" id="5_ybpoa"]
 [ext_resource type="PackedScene" uid="uid://bpm4fiuf77kxl" path="res://scenes/tarot.tscn" id="6_jn645"]
 [ext_resource type="PackedScene" uid="uid://bh7kncctrm5fn" path="res://assets/HolidayKit/tree-decorated-snow.glb" id="6_qtoah"]
+[ext_resource type="Texture2D" uid="uid://j4t70lk1pao2" path="res://assets/shapes/scroll_square_8.png" id="7_w68ji"]
 [ext_resource type="PackedScene" uid="uid://ddd6t2m8tx8uo" path="res://scenes/scroll.tscn" id="8_tk5fv"]
 [ext_resource type="PackedScene" uid="uid://b8i82jwen2uxa" path="res://assets/Christmas/present_C_blue.gltf" id="9_eom3m"]
 [ext_resource type="PackedScene" uid="uid://bx4cl7djkqx7r" path="res://assets/Christmas/chair_large_red.gltf" id="9_qtoah"]
-[ext_resource type="Texture2D" uid="uid://y1llvtm36njw" path="res://assets/shapes/scroll_empty.png" id="9_ybpoa"]
 [ext_resource type="PackedScene" uid="uid://dkah87ysm1alf" path="res://assets/Christmas/present_B_blue.gltf" id="10_tk5fv"]
 [ext_resource type="Texture2D" uid="uid://bjn83nb1i6qi6" path="res://assets/painting/1_3_pok.png" id="11_tk5fv"]
 [ext_resource type="Texture2D" uid="uid://ckt1epg67xm40" path="res://assets/painting/1_3_apok.png" id="12_w68ji"]
@@ -16,6 +16,9 @@
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_14vil"]
 size = Vector3(0.41503906, 1, 1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_23wr2"]
+size = Vector3(2.286377, 0.803833, 1)
 
 [node name="RoomStart" type="Node3D" unique_id=564975233]
 script = ExtResource("1_14vil")
@@ -46,9 +49,15 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.19797254, 0.52427554, 1.73
 [node name="tree-decorated-snow2" parent="." unique_id=298356434 instance=ExtResource("6_qtoah")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.24704361, 0.61558723, 0.12566543)
 
+[node name="StaticBody3D" type="StaticBody3D" parent="tree-decorated-snow2" unique_id=538012161]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="tree-decorated-snow2/StaticBody3D" unique_id=42904757]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.26745605, -0.098083496, 0)
+shape = SubResource("BoxShape3D_23wr2")
+
 [node name="Scroll" parent="." unique_id=1912316633 instance=ExtResource("8_tk5fv")]
 transform = Transform3D(0.984622, 0.12271551, -0.124339804, 0.07183216, 0.36440268, 0.9284669, 0.15924706, -0.9231206, 0.349984, 1.0047529, 0.7831787, -0.056654453)
-scroll = ExtResource("9_ybpoa")
+scroll = ExtResource("7_w68ji")
 
 [node name="chair_large_red2" parent="." unique_id=1337422052 instance=ExtResource("9_qtoah")]
 transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, 0.95488834, 0.51542556, -0.016972065)
