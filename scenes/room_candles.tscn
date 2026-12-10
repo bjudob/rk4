@@ -1,52 +1,135 @@
 [gd_scene format=3 uid="uid://bv4dfi8ql4u5x"]
 
-[ext_resource type="PackedScene" uid="uid://dpjwqdpxrr8ux" path="res://assets/HolidayKit/hanukkah-dreidel.glb" id="1_3n4jx"]
-[ext_resource type="Script" uid="uid://ggcai01d3e17" path="res://scenes/room.gd" id="1_tb5ne"]
+[ext_resource type="Script" uid="uid://craqu38hkkcy8" path="res://scenes/room_candles.gd" id="1_o088l"]
 [ext_resource type="PackedScene" uid="uid://c1fkwkipuff65" path="res://assets/HolidayKit/hanukkah-menorah-candles.glb" id="2_tb5ne"]
-[ext_resource type="Texture2D" uid="uid://blqnepmc2qf20" path="res://assets/room_icons/candles.png" id="2_w71fb"]
-[ext_resource type="PackedScene" uid="uid://b0ejf0y2c38nx" path="res://assets/HolidayKit/hanukkah-menorah.glb" id="3_w71fb"]
 [ext_resource type="PackedScene" uid="uid://b0etr43rakk0e" path="res://assets/HolidayKit/wreath-decorated.glb" id="6_utbj8"]
 [ext_resource type="PackedScene" uid="uid://cbyiytw2cv8si" path="res://assets/HolidayKit/lantern-hanging.glb" id="7_54epk"]
 [ext_resource type="PackedScene" uid="uid://dxkcf0lhrkmyq" path="res://assets/HolidayKit/festivus-pole.glb" id="8_bnlbi"]
+[ext_resource type="PackedScene" uid="uid://dy28b8yy4b0nv" path="res://scenes/lock6.tscn" id="8_utbj8"]
+[ext_resource type="PackedScene" uid="uid://bpm4fiuf77kxl" path="res://scenes/tarot.tscn" id="9_54epk"]
 [ext_resource type="PackedScene" uid="uid://b312xpmhfan6i" path="res://assets/HolidayKit/bench.glb" id="9_56d6v"]
 [ext_resource type="Texture2D" uid="uid://b16ywxw0m1gb7" path="res://assets/painting/4_1_ar.png" id="10_54epk"]
+[ext_resource type="PackedScene" uid="uid://ddd6t2m8tx8uo" path="res://scenes/scroll.tscn" id="10_bnlbi"]
+[ext_resource type="Texture2D" uid="uid://caulwbg30m121" path="res://assets/shapes/scroll_triangle_1.png" id="11_56d6v"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_o088l"]
+size = Vector3(1.6152344, 0.6534424, 0.8858032)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_utbj8"]
+size = Vector3(0.5283203, 1, 3.751709)
 
 [node name="RoomCandles" type="Node3D" unique_id=2056734870]
-script = ExtResource("1_tb5ne")
-room_name = "candles"
-image = ExtResource("2_w71fb")
+script = ExtResource("1_o088l")
 
 [node name="Ground" type="CSGBox3D" parent="." unique_id=959945205]
 size = Vector3(10, 1, 10)
 
-[node name="hanukkah-dreidel2" parent="." unique_id=1818754585 instance=ExtResource("1_3n4jx")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.05707407, 0.7270069, 0.36684275)
+[node name="Assets" type="Node3D" parent="." unique_id=1587912565]
 
-[node name="hanukkah-menorah-candles2" parent="." unique_id=373819340 instance=ExtResource("2_tb5ne")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.19469702, 0.5061871, 1.6226637)
+[node name="hanukkah-menorah-candles2" parent="Assets" unique_id=373819340 instance=ExtResource("2_tb5ne")]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 1.1672173, 0.5187923, 0.086282015)
 
-[node name="hanukkah-menorah2" parent="." unique_id=826509829 instance=ExtResource("3_w71fb")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.14273286, 0.5474851, 2.3124123)
+[node name="hanukkah-menorah-candles3" parent="Assets" unique_id=1680790292 instance=ExtResource("2_tb5ne")]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 1.1672173, 0.5187923, 0.6121168)
 
-[node name="hanukkah-menorah3" parent="." unique_id=788236597 instance=ExtResource("3_w71fb")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.2240709, 0.4776832, 1.3002689)
+[node name="hanukkah-menorah-candles4" parent="Assets" unique_id=498059237 instance=ExtResource("2_tb5ne")]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 1.1672173, 0.5187923, 1.0883918)
 
-[node name="wreath-decorated2" parent="." unique_id=983568120 instance=ExtResource("6_utbj8")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1954993, 0, 2.1806824)
+[node name="hanukkah-menorah-candles8" parent="Assets" unique_id=24897434 instance=ExtResource("2_tb5ne")]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 1.1672173, 0.5187923, 1.5574927)
 
-[node name="lantern-hanging2" parent="." unique_id=817691075 instance=ExtResource("7_54epk")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.63108087, 1.1679468, 1.464062)
+[node name="hanukkah-menorah-candles9" parent="Assets" unique_id=2006920229 instance=ExtResource("2_tb5ne")]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 1.1672173, 0.5187923, -2.1455643)
 
-[node name="festivus-pole2" parent="." unique_id=1190590949 instance=ExtResource("8_bnlbi")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.0142822, 0.65250593, 0.9886792)
+[node name="hanukkah-menorah-candles5" parent="Assets" unique_id=650687550 instance=ExtResource("2_tb5ne")]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 1.1672173, 0.5187923, -0.43628335)
 
-[node name="bench2" parent="." unique_id=771825809 instance=ExtResource("9_56d6v")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.681551, 0.59736824, 0.5404651)
+[node name="hanukkah-menorah-candles6" parent="Assets" unique_id=1132725323 instance=ExtResource("2_tb5ne")]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 1.1672173, 0.5187923, -0.98681986)
+
+[node name="hanukkah-menorah-candles7" parent="Assets" unique_id=709431300 instance=ExtResource("2_tb5ne")]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 1.1672173, 0.5187923, -1.5839963)
+
+[node name="hanukkah-menorah-candles11" parent="Assets" unique_id=486293421 instance=ExtResource("2_tb5ne")]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -1.7772865, 0.5187923, 0.086282015)
+
+[node name="hanukkah-menorah-candles12" parent="Assets" unique_id=231593524 instance=ExtResource("2_tb5ne")]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -1.7772865, 0.5187923, 0.6121168)
+
+[node name="hanukkah-menorah-candles13" parent="Assets" unique_id=954752020 instance=ExtResource("2_tb5ne")]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -1.7772865, 0.5187923, 1.0883918)
+
+[node name="hanukkah-menorah-candles14" parent="Assets" unique_id=318840803 instance=ExtResource("2_tb5ne")]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -1.7772865, 0.5187923, 1.5574927)
+
+[node name="hanukkah-menorah-candles15" parent="Assets" unique_id=1978929793 instance=ExtResource("2_tb5ne")]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -1.7772865, 0.5187923, -2.1455643)
+
+[node name="hanukkah-menorah-candles16" parent="Assets" unique_id=413569578 instance=ExtResource("2_tb5ne")]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -1.7772865, 0.5187923, -0.43628335)
+
+[node name="hanukkah-menorah-candles17" parent="Assets" unique_id=882588827 instance=ExtResource("2_tb5ne")]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -1.7772865, 0.5187923, -0.98681986)
+
+[node name="hanukkah-menorah-candles18" parent="Assets" unique_id=1782953320 instance=ExtResource("2_tb5ne")]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -1.7772865, 0.5187923, -1.5839963)
+
+[node name="hanukkah-menorah-candles10" parent="Assets" unique_id=1340865787 instance=ExtResource("2_tb5ne")]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -0.10342336, 0.5187923, -2.1455643)
+
+[node name="wreath-decorated2" parent="Assets" unique_id=983568120 instance=ExtResource("6_utbj8")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -2.3339791, 1.1165278, -4.9362497)
+
+[node name="wreath-decorated3" parent="Assets" unique_id=1281720242 instance=ExtResource("6_utbj8")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 2.0867257, 1.1165278, -4.9362497)
+
+[node name="lantern-hanging2" parent="Assets" unique_id=817691075 instance=ExtResource("7_54epk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.16769612, 2.3268, -4.901493)
+
+[node name="lantern-hanging3" parent="Assets" unique_id=271789591 instance=ExtResource("7_54epk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.962844, 1.9357824, 0.13151371)
+
+[node name="festivus-pole2" parent="Assets" unique_id=1190590949 instance=ExtResource("8_bnlbi")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8552153, 0.56234926, 0.0356158)
+
+[node name="bench2" parent="Assets" unique_id=771825809 instance=ExtResource("9_56d6v")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.010704488, 0.47104335, 0.18433344)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Assets/bench2" unique_id=2017318733]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Assets/bench2/StaticBody3D" unique_id=942360063]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.17653793, 0.014837623, -0.05709839)
+shape = SubResource("BoxShape3D_o088l")
+
+[node name="Lock" parent="." unique_id=932196067 instance=ExtResource("8_utbj8")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 4.956553, 2.0868218, 0.12795496)
+solution = "1 1 9 2 8 8 "
+
+[node name="Tarot" parent="." unique_id=1918866345 instance=ExtResource("9_54epk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.0078015, 0.25226355)
+number = 11
 
 [node name="Painting1" type="Sprite3D" parent="." unique_id=1637635839]
-transform = Transform3D(0.05, 0, 0, 0, 0.05, 0, 0, 0, 0.05, 3.4715433, 2.9943378, -4.7406707)
+transform = Transform3D(0.05, 0, 0, 0, 0.05, 0, 0, 0, 0.05, -0.3932302, 2.4612443, -4.7406707)
 texture = ExtResource("10_54epk")
 
 [node name="Painting2" type="Sprite3D" parent="." unique_id=941797669]
-transform = Transform3D(0.05, 0, 0, 0, 0.05, 0, 0, 0, 0.05, 2.1468408, 2.9943378, -4.726794)
+transform = Transform3D(0.05, 0, 0, 0, 0.05, 0, 0, 0, 0.05, 0.7535367, 2.469197, -4.726794)
 texture = ExtResource("10_54epk")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=892003739]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=371139359]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.8793467, 1.2430592, -0.08850098)
+shape = SubResource("BoxShape3D_utbj8")
+
+[node name="StaticBody3D2" type="StaticBody3D" parent="." unique_id=223727264]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.2255857, 0, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D2" unique_id=1964102942]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.001412, 1.2430592, -0.08850098)
+shape = SubResource("BoxShape3D_utbj8")
+
+[node name="Scroll" parent="." unique_id=1912316633 instance=ExtResource("10_bnlbi")]
+transform = Transform3D(1, 0, 0, 0, 0.23106869, 0.97293746, 0, -0.97293746, 0.23106869, 0, 0.57701504, -0.8116034)
+scroll = ExtResource("11_56d6v")

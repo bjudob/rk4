@@ -79,7 +79,7 @@ scroll = ExtResource("7_wbpds")
 
 [node name="Lock" parent="." unique_id=932196067 instance=ExtResource("8_1kbx4")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 4.755036, 2.017558, -1.6563563)
-solution = "6 1 4 8 "
+solution = "8 4 1 6 FW"
 
 [node name="Tarot" parent="." unique_id=1918866345 instance=ExtResource("9_4oslu")]
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 3.6281385, 1.4179547, -3.6984937)

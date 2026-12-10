@@ -53,6 +53,7 @@
 [ext_resource type="PackedScene" uid="uid://bv30mdkue1tiw" path="res://scenes/room_plush.tscn" id="43_458eo"]
 [ext_resource type="PackedScene" uid="uid://d3oy7v7kcsnqi" path="res://scenes/room_dices.tscn" id="43_q8j3a"]
 [ext_resource type="Texture2D" uid="uid://c1xtlybgx4gha" path="res://assets/blueprints_new/blueprint_kulcs_bolt.png" id="44_7ixpq"]
+[ext_resource type="Texture2D" uid="uid://dka47o040adb3" path="res://assets/blueprints_new/blueprint_gyertya_szoba.png" id="46_1yg85"]
 [ext_resource type="Texture2D" uid="uid://bq7my2bmvy0fh" path="res://assets/blueprints_new/blueprint_dobokocka_bolt.png" id="46_bk1p3"]
 [ext_resource type="Texture2D" uid="uid://1uhr5o7fnufn" path="res://assets/blueprints_new/blueprint_piheno_szoba.png" id="49_bk1p3"]
 [ext_resource type="Texture2D" uid="uid://ci5xeksuknee6" path="res://assets/blueprints_new/blueprint_muhely.png" id="51_66xif"]
@@ -1054,8 +1055,9 @@ rarity = 10
 
 [node name="RoomCandles" parent="Rooms" unique_id=2056734870 instance=ExtResource("14_trtic")]
 room_name = "Candles"
-wall_type = 3
-rarity = 1
+wall_type = 5
+image = ExtResource("46_1yg85")
+rarity = 10
 
 [node name="RoomRest" parent="Rooms" unique_id=1819664826 instance=ExtResource("16_rysoc")]
 room_name = "piheno_szoba"

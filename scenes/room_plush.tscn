@@ -11,6 +11,7 @@
 [ext_resource type="Texture2D" uid="uid://dlrtg4v42rvsn" path="res://assets/papers/piece_1.png" id="9_lidlr"]
 [ext_resource type="PackedScene" uid="uid://cr1okuslol7d0" path="res://scenes/lock_abc.tscn" id="10_tmmr1"]
 [ext_resource type="PackedScene" uid="uid://bpm4fiuf77kxl" path="res://scenes/tarot.tscn" id="11_f56ji"]
+[ext_resource type="Texture2D" uid="uid://btjdng8viutdr" path="res://assets/music_puzzle/metal_6.png" id="12_swxl8"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_8w4pk"]
 size = Vector3(1.4800415, 1.3466797, 2.9245605)
@@ -39,7 +40,7 @@ transform = Transform3D(0.4, 0, 0, 0, 0.03480665, 0.39848277, 0, -0.39848277, 0.
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.1439179, 0.63960576)
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Assets/StaticBody3D" unique_id=287487025]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.035491943, -0.17333984, -0.41589355)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.035491943, -0.6988239, -0.41589355)
 shape = SubResource("BoxShape3D_8w4pk")
 
 [node name="Painting1" type="Sprite3D" parent="." unique_id=294293099]
@@ -61,3 +62,7 @@ transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0.12
 [node name="Tarot" parent="." unique_id=1918866345 instance=ExtResource("11_f56ji")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.59795463, 1.4464219, -0.60829914)
 number = 1
+
+[node name="Scroll2" parent="." unique_id=634385616 instance=ExtResource("8_v064f")]
+transform = Transform3D(1, 0, 0, 0, 0.38822344, 0.9215653, 0, -0.9215653, 0.38822344, 0.6685789, 1.3228235, 1.0653671)
+scroll = ExtResource("12_swxl8")
