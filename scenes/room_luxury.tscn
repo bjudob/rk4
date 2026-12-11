@@ -1,9 +1,59 @@
 [gd_scene format=3 uid="uid://c0sem06370wca"]
 
 [ext_resource type="Script" uid="uid://ggcai01d3e17" path="res://scenes/room.gd" id="1_cm771"]
+[ext_resource type="Texture2D" uid="uid://3jv8kiqhly7b" path="res://assets/boudoir/boudoir_wall.png" id="2_u71jn"]
+[ext_resource type="PackedScene" uid="uid://cwxunyg7gkurc" path="res://assets/boudoir/boudoir_sign.glb" id="3_pos1q"]
+[ext_resource type="PackedScene" uid="uid://od25nhvsvbgl" path="res://assets/boudoir/taska_tarto.glb" id="4_0h0mu"]
+[ext_resource type="PackedScene" uid="uid://cc2jbo8us1nb5" path="res://assets/boudoir/taska_1.glb" id="5_b00te"]
+[ext_resource type="PackedScene" uid="uid://cuhhptyxcea0p" path="res://assets/boudoir/taska_2.glb" id="6_1ofnt"]
+[ext_resource type="PackedScene" uid="uid://bo5ipseinfhj7" path="res://assets/boudoir/taska_3.glb" id="7_qw57d"]
+[ext_resource type="PackedScene" uid="uid://cyn6p1k7yaggn" path="res://assets/boudoir/taska_4.glb" id="8_1qkwx"]
+[ext_resource type="PackedScene" uid="uid://bpm4fiuf77kxl" path="res://scenes/tarot.tscn" id="9_youmu"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_3dywt"]
+albedo_texture = ExtResource("2_u71jn")
 
 [node name="RoomLuxury" type="Node3D" unique_id=1243410315]
 script = ExtResource("1_cm771")
 
 [node name="Ground" type="CSGBox3D" parent="." unique_id=1828498112]
+material_override = SubResource("StandardMaterial3D_3dywt")
 size = Vector3(10, 1, 10)
+
+[node name="Sprite3D" type="Sprite3D" parent="." unique_id=573293551]
+transform = Transform3D(0.8, 0, 0, 0, 0.8, 0, 0, 0, 0.8, 0, 2.5550935, -4.9161305)
+texture = ExtResource("2_u71jn")
+
+[node name="boudoir_sign" parent="." unique_id=490024046 instance=ExtResource("3_pos1q")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.02373457, 4.2377424, -4.8340225)
+
+[node name="taska_tarto" parent="." unique_id=256406456 instance=ExtResource("4_0h0mu")]
+transform = Transform3D(-6.556708e-08, 0, 1.5, 0, 1.5, 0, -1.5, 0, -6.556708e-08, -2.5273762, 1.8721173, 1.3425972)
+
+[node name="taska_tarto3" parent="." unique_id=1478897763 instance=ExtResource("4_0h0mu")]
+transform = Transform3D(-6.556708e-08, 0, -1.5, 0, 1.5, 0, 1.5, 0, -6.556708e-08, 2.537668, 1.8721173, 1.3425972)
+
+[node name="taska_tarto2" parent="." unique_id=835394794 instance=ExtResource("4_0h0mu")]
+transform = Transform3D(-6.556708e-08, 0, 1.5, 0, 1.5, 0, -1.5, 0, -6.556708e-08, -2.5741963, 1.8721173, -2.01907)
+
+[node name="taska_tarto4" parent="." unique_id=1117447627 instance=ExtResource("4_0h0mu")]
+transform = Transform3D(-6.556708e-08, 0, -1.5, 0, 1.5, 0, 1.5, 0, -6.556708e-08, 2.6090207, 1.8721173, -2.01907)
+
+[node name="taska_tarto5" parent="." unique_id=1759289825 instance=ExtResource("4_0h0mu")]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -0.021581173, 1.8721173, -4.1843014)
+
+[node name="taska_1" parent="." unique_id=126321132 instance=ExtResource("5_b00te")]
+transform = Transform3D(-2.1855694e-08, 0, 0.5, 0, 0.5, 0, -0.5, 0, -2.1855694e-08, -2.4687498, 1.5808554, 1.2803631)
+
+[node name="taska_2" parent="." unique_id=150943419 instance=ExtResource("6_1ofnt")]
+transform = Transform3D(-2.1855694e-08, 0, 0.5, 0, 0.5, 0, -0.5, 0, -2.1855694e-08, -2.524928, 1.6241548, -2.0159922)
+
+[node name="taska_3" parent="." unique_id=144026359 instance=ExtResource("7_qw57d")]
+transform = Transform3D(-2.1855694e-08, 0, -0.5, 0, 0.5, 0, 0.5, 0, -2.1855694e-08, 2.588344, 1.616176, -2.0043457)
+
+[node name="taska_4" parent="." unique_id=2106144234 instance=ExtResource("8_1qkwx")]
+transform = Transform3D(-2.1855694e-08, 0, -0.5, 0, 0.5, 0, 0.5, 0, -2.1855694e-08, 2.5574596, 1.6252794, 1.4019041)
+
+[node name="Tarot" parent="." unique_id=1918866345 instance=ExtResource("9_youmu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5310575, -4.063374)
+number = 17
