@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://c0sem06370wca"]
+
+[ext_resource type="Script" uid="uid://ggcai01d3e17" path="res://scenes/room.gd" id="1_cm771"]
+
+[node name="RoomLuxury" type="Node3D" unique_id=1243410315]
+script = ExtResource("1_cm771")
+
+[node name="Ground" type="CSGBox3D" parent="." unique_id=1828498112]
+size = Vector3(10, 1, 10)
