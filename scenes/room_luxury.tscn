@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://c0sem06370wca"]
 
-[ext_resource type="Script" uid="uid://ggcai01d3e17" path="res://scenes/room.gd" id="1_cm771"]
+[ext_resource type="Script" uid="uid://dm518atmkf8o" path="res://scenes/room_luxury.gd" id="1_0h0mu"]
 [ext_resource type="Texture2D" uid="uid://3jv8kiqhly7b" path="res://assets/boudoir/boudoir_wall.png" id="2_u71jn"]
 [ext_resource type="PackedScene" uid="uid://cwxunyg7gkurc" path="res://assets/boudoir/boudoir_sign.glb" id="3_pos1q"]
 [ext_resource type="PackedScene" uid="uid://od25nhvsvbgl" path="res://assets/boudoir/taska_tarto.glb" id="4_0h0mu"]
@@ -26,7 +26,7 @@ albedo_texture = ExtResource("2_u71jn")
 size = Vector3(1, 0.3441162, 1)
 
 [node name="RoomLuxury" type="Node3D" unique_id=1243410315]
-script = ExtResource("1_cm771")
+script = ExtResource("1_0h0mu")
 
 [node name="Ground" type="CSGBox3D" parent="." unique_id=1828498112]
 material_override = SubResource("StandardMaterial3D_3dywt")

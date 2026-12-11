@@ -48,6 +48,7 @@ var save_data = {
 	"room_gingerbread_lock": false,
 	"room_kings_bed_lock": false,
 	"room_plush_lock": false,
+	"room_luxury_drafted": false,
 	"tarots": [],
 	"paper_pieces": [false, false, false, false],
 	"tetris_solved": [false, false, false, false, false]
@@ -233,6 +234,7 @@ func save():
 	save_data.room_gingerbread_lock = room_gingerbread.lock_solved
 	save_data.room_kings_bed_lock = room_kings_bed.lock_solved
 	save_data.room_plush_lock = room_plush.lock_solved
+	save_data.room_luxury_drafted = room_luxury.drafted
 
 	save_file.store_var(save_data.duplicate())
 	save_file.close()
@@ -259,6 +261,7 @@ func load_save():
 	room_gingerbread.solve_lock(save_d.room_gingerbread_lock)
 	room_kings_bed.solve_lock(save_d.room_kings_bed_lock)
 	room_plush.solve_lock(save_d.room_plush_lock)
+	room_luxury.draft(save_d.room_luxury_drafted)
 
 func start(load_save: bool):
 	game_ui.visible = true

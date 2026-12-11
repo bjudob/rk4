@@ -1164,7 +1164,8 @@ room_name = "luxus_szoba"
 room_color = 2
 wall_type = 3
 image = ExtResource("74_dku7i")
-candy_cost = 1
+rarity = 8
+candy_cost = 15
 
 [node name="Walls" type="Node3D" parent="." unique_id=1946072825]
 

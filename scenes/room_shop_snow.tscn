@@ -111,6 +111,36 @@ transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 2.84
 [node name="Candy6" parent="Assets/Melted" unique_id=494705197 instance=ExtResource("4_rkojw")]
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 3.3888178, 0.5603708, 2.4963653)
 
+[node name="Candy7" parent="Assets/Melted" unique_id=315659271 instance=ExtResource("4_rkojw")]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 3.145243, 0.56037074, 3.388706)
+
+[node name="Candy8" parent="Assets/Melted" unique_id=43703100 instance=ExtResource("4_rkojw")]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 3.5686653, 0.56037074, 3.388706)
+
+[node name="Candy9" parent="Assets/Melted" unique_id=1108887361 instance=ExtResource("4_rkojw")]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 3.5686653, 0.56037074, 2.9437997)
+
+[node name="Candy10" parent="Assets/Melted" unique_id=811651229 instance=ExtResource("4_rkojw")]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 3.9774115, 0.56037074, 2.9437997)
+
+[node name="Candy11" parent="Assets/Melted" unique_id=391687986 instance=ExtResource("4_rkojw")]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 2.9722736, 0.56037074, 2.9437997)
+
+[node name="Candy12" parent="Assets/Melted" unique_id=1295658607 instance=ExtResource("4_rkojw")]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 2.4806886, 0.56037074, 2.9437997)
+
+[node name="Candy13" parent="Assets/Melted" unique_id=606530331 instance=ExtResource("4_rkojw")]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 2.4806886, 0.56037074, 1.4369426)
+
+[node name="Candy14" parent="Assets/Melted" unique_id=1065397679 instance=ExtResource("4_rkojw")]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 3.2094831, 0.56037074, 1.4369426)
+
+[node name="Candy15" parent="Assets/Melted" unique_id=1254480707 instance=ExtResource("4_rkojw")]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 3.7771544, 0.56037074, 1.4369426)
+
+[node name="Candy16" parent="Assets/Melted" unique_id=971834366 instance=ExtResource("4_rkojw")]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 3.7771544, 0.56037074, 2.0368204)
+
 [node name="Painting1" type="Sprite3D" parent="." unique_id=1114951261]
 transform = Transform3D(0.05, 0, 0, 0, 0.05, 0, 0, 0, 0.05, -0.3718047, 2.1773388, -4.701297)
 texture = ExtResource("7_s82b6")
