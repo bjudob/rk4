@@ -9,9 +9,21 @@
 [ext_resource type="PackedScene" uid="uid://bo5ipseinfhj7" path="res://assets/boudoir/taska_3.glb" id="7_qw57d"]
 [ext_resource type="PackedScene" uid="uid://cyn6p1k7yaggn" path="res://assets/boudoir/taska_4.glb" id="8_1qkwx"]
 [ext_resource type="PackedScene" uid="uid://bpm4fiuf77kxl" path="res://scenes/tarot.tscn" id="9_youmu"]
+[ext_resource type="Texture2D" uid="uid://br4gp5enpulih" path="res://assets/painting/1_1_alap.png" id="10_0h0mu"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_3dywt"]
 albedo_texture = ExtResource("2_u71jn")
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_0h0mu"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_b00te"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_1ofnt"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_qw57d"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_1qkwx"]
+size = Vector3(1, 0.3441162, 1)
 
 [node name="RoomLuxury" type="Node3D" unique_id=1243410315]
 script = ExtResource("1_cm771")
@@ -30,17 +42,43 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.02373457, 4.2377424, -4.834
 [node name="taska_tarto" parent="." unique_id=256406456 instance=ExtResource("4_0h0mu")]
 transform = Transform3D(-6.556708e-08, 0, 1.5, 0, 1.5, 0, -1.5, 0, -6.556708e-08, -2.5273762, 1.8721173, 1.3425972)
 
+[node name="StaticBody3D" type="StaticBody3D" parent="taska_tarto" unique_id=2042276785]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="taska_tarto/StaticBody3D" unique_id=63269868]
+shape = SubResource("BoxShape3D_0h0mu")
+
 [node name="taska_tarto3" parent="." unique_id=1478897763 instance=ExtResource("4_0h0mu")]
 transform = Transform3D(-6.556708e-08, 0, -1.5, 0, 1.5, 0, 1.5, 0, -6.556708e-08, 2.537668, 1.8721173, 1.3425972)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="taska_tarto3" unique_id=1523464265]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="taska_tarto3/StaticBody3D" unique_id=1805010268]
+shape = SubResource("BoxShape3D_b00te")
 
 [node name="taska_tarto2" parent="." unique_id=835394794 instance=ExtResource("4_0h0mu")]
 transform = Transform3D(-6.556708e-08, 0, 1.5, 0, 1.5, 0, -1.5, 0, -6.556708e-08, -2.5741963, 1.8721173, -2.01907)
 
+[node name="StaticBody3D" type="StaticBody3D" parent="taska_tarto2" unique_id=1310925467]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="taska_tarto2/StaticBody3D" unique_id=573161870]
+shape = SubResource("BoxShape3D_1ofnt")
+
 [node name="taska_tarto4" parent="." unique_id=1117447627 instance=ExtResource("4_0h0mu")]
 transform = Transform3D(-6.556708e-08, 0, -1.5, 0, 1.5, 0, 1.5, 0, -6.556708e-08, 2.6090207, 1.8721173, -2.01907)
 
+[node name="StaticBody3D" type="StaticBody3D" parent="taska_tarto4" unique_id=659647984]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="taska_tarto4/StaticBody3D" unique_id=905564853]
+shape = SubResource("BoxShape3D_qw57d")
+
 [node name="taska_tarto5" parent="." unique_id=1759289825 instance=ExtResource("4_0h0mu")]
 transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -0.021581173, 1.8721173, -4.1843014)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="taska_tarto5" unique_id=945676319]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="taska_tarto5/StaticBody3D" unique_id=586296751]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.56378174, 0)
+shape = SubResource("BoxShape3D_1qkwx")
 
 [node name="taska_1" parent="." unique_id=126321132 instance=ExtResource("5_b00te")]
 transform = Transform3D(-2.1855694e-08, 0, 0.5, 0, 0.5, 0, -0.5, 0, -2.1855694e-08, -2.4687498, 1.5808554, 1.2803631)
@@ -57,3 +95,11 @@ transform = Transform3D(-2.1855694e-08, 0, -0.5, 0, 0.5, 0, 0.5, 0, -2.1855694e-
 [node name="Tarot" parent="." unique_id=1918866345 instance=ExtResource("9_youmu")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5310575, -4.063374)
 number = 17
+
+[node name="Painting1" type="Sprite3D" parent="." unique_id=88570714]
+transform = Transform3D(-2.1855695e-09, 0, 0.05, 0, 0.05, 0, -0.05, 0, -2.1855695e-09, 3.387982, 1.7340527, -2.0621853)
+texture = ExtResource("10_0h0mu")
+
+[node name="Painting2" type="Sprite3D" parent="." unique_id=286064858]
+transform = Transform3D(-2.1855695e-09, 0, 0.05, 0, 0.05, 0, -0.05, 0, -2.1855695e-09, -3.3311334, 1.7340527, -2.0621853)
+texture = ExtResource("10_0h0mu")

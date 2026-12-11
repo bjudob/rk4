@@ -37,6 +37,7 @@ var player_starting_pos
 @onready var room_hallway_front = $Rooms/RoomHallwayFront
 @onready var room_hallway_left = $Rooms/RoomHallwayLeft
 @onready var room_hallway_right = $Rooms/RoomHallwayRight
+@onready var room_luxury = $Rooms/RoomLuxury
 
 const save_file_path = "user://rk.json"
 var save_data = {
@@ -105,6 +106,7 @@ func _ready() -> void:
 		room_hallway_front.room_name: room_hallway_front,
 		room_hallway_left.room_name: room_hallway_left,
 		room_hallway_right.room_name: room_hallway_right,
+		room_luxury.room_name: room_luxury,
 	}
 	for room_name in rooms:
 		room_total_weights = room_total_weights + rooms[room_name].rarity

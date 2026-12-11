@@ -78,6 +78,7 @@
 [ext_resource type="Texture2D" uid="uid://7cnai8878nw4" path="res://assets/blueprints_new/blueprint_mezei_folyoso_left.png" id="69_753oq"]
 [ext_resource type="Texture2D" uid="uid://bc65udug508ym" path="res://assets/blueprints_new/blueprint_mezei_folyoso_right.png" id="71_3x338"]
 [ext_resource type="PackedScene" uid="uid://c0sem06370wca" path="res://scenes/room_luxury.tscn" id="73_fkywm"]
+[ext_resource type="Texture2D" uid="uid://dqc02g4igvdpy" path="res://assets/blueprints_new/blueprint_luxus_szoba.png" id="74_dku7i"]
 [ext_resource type="Script" uid="uid://dpdi158ur4oeg" path="res://scenes/labyrinth.gd" id="78_4nbsr"]
 [ext_resource type="PackedScene" uid="uid://safrmh4pmnfm" path="res://assets/MeshyAI/cherry_blossom.glb" id="78_vgxg3"]
 [ext_resource type="PackedScene" uid="uid://ugwk2vcyunho" path="res://assets/MeshyAI/fountain.glb" id="79_4nbsr"]
@@ -1161,6 +1162,9 @@ rarity = 20
 [node name="RoomLuxury" parent="Rooms" unique_id=1243410315 instance=ExtResource("73_fkywm")]
 room_name = "luxus_szoba"
 room_color = 2
+wall_type = 3
+image = ExtResource("74_dku7i")
+candy_cost = 1
 
 [node name="Walls" type="Node3D" parent="." unique_id=1946072825]
 
