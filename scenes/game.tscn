@@ -77,6 +77,10 @@
 [ext_resource type="PackedScene" uid="uid://c33jgj2imefh3" path="res://scenes/room_hallway_right.tscn" id="69_7gkqi"]
 [ext_resource type="Texture2D" uid="uid://7cnai8878nw4" path="res://assets/blueprints_new/blueprint_mezei_folyoso_left.png" id="69_753oq"]
 [ext_resource type="Texture2D" uid="uid://bc65udug508ym" path="res://assets/blueprints_new/blueprint_mezei_folyoso_right.png" id="71_3x338"]
+[ext_resource type="Script" uid="uid://dpdi158ur4oeg" path="res://scenes/labyrinth.gd" id="78_4nbsr"]
+[ext_resource type="PackedScene" uid="uid://safrmh4pmnfm" path="res://assets/MeshyAI/cherry_blossom.glb" id="78_vgxg3"]
+[ext_resource type="PackedScene" uid="uid://ugwk2vcyunho" path="res://assets/MeshyAI/fountain.glb" id="79_4nbsr"]
+[ext_resource type="AudioStream" uid="uid://b81bmgh0v15gh" path="res://music/birdsong.wav" id="80_fkywm"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_uwrxv"]
 sky_top_color = Color(0.2543043, 0.42400897, 0.8124737, 1)
@@ -141,6 +145,15 @@ color_ramp = SubResource("GradientTexture1D_ms3bu")
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_3hbvx"]
 albedo_color = Color(1, 0.29803923, 0.23921569, 1)
 
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_1yg85"]
+albedo_color = Color(0, 1, 0, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_s0g06"]
+albedo_color = Color(0, 1, 0, 1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_dku7i"]
+size = Vector3(3.1767578, 2.2227783, 1.9836426)
+
 [node name="Game" type="Node3D" unique_id=427786463 groups=["game"]]
 script = ExtResource("1_vtaks")
 
@@ -187,6 +200,7 @@ visible = false
 [node name="KeyUI" parent="." unique_id=2125984063 instance=ExtResource("11_wljb1")]
 
 [node name="Ground" type="CSGBox3D" parent="." unique_id=986475359]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.024332047, -0.005091667, 0.032920837)
 use_collision = true
 size = Vector3(300, 1, 300)
 
@@ -1553,3 +1567,352 @@ transform = Transform3D(-1.3113416e-07, 0, -3, 0, 3, 0, 3, 0, -1.3113416e-07, 15
 [node name="Tarot" parent="Underground" unique_id=1918866345 instance=ExtResource("54_3hbvx")]
 transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0, -35.05841, 1.9351101)
 number = 21
+
+[node name="Labyrinth" type="Node3D" parent="." unique_id=1374156131]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -40)
+script = ExtResource("78_4nbsr")
+
+[node name="CSGCombiner3D" type="CSGCombiner3D" parent="Labyrinth" unique_id=907649479]
+use_collision = true
+
+[node name="EntranceLeft" type="CSGBox3D" parent="Labyrinth/CSGCombiner3D" unique_id=1865949463]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.08062, 4.6894, 1)
+size = Vector3(1, 10, 4)
+material = SubResource("StandardMaterial3D_1yg85")
+
+[node name="EntranceLeft2" type="CSGBox3D" parent="Labyrinth/CSGCombiner3D" unique_id=2000454836]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.5533168, 4.6894, -2.333374)
+size = Vector3(1, 10, 4)
+material = SubResource("StandardMaterial3D_1yg85")
+
+[node name="EntranceLeft8" type="CSGBox3D" parent="Labyrinth/CSGCombiner3D" unique_id=828447846]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.6489286, 4.6894, -3.267006)
+size = Vector3(1, 10, 6)
+material = SubResource("StandardMaterial3D_1yg85")
+
+[node name="EntranceLeft9" type="CSGBox3D" parent="Labyrinth/CSGCombiner3D" unique_id=341283386]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.188022, 4.6894, -2.333374)
+size = Vector3(1, 10, 4)
+material = SubResource("StandardMaterial3D_1yg85")
+
+[node name="EntranceLeft10" type="CSGBox3D" parent="Labyrinth/CSGCombiner3D" unique_id=671189206]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.999282, 4.6894, -5.2939796)
+size = Vector3(1, 10, 4)
+material = SubResource("StandardMaterial3D_1yg85")
+
+[node name="EntranceLeft11" type="CSGBox3D" parent="Labyrinth/CSGCombiner3D" unique_id=647397338]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.61575, 4.6894, -5.2939796)
+size = Vector3(1, 10, 4)
+material = SubResource("StandardMaterial3D_1yg85")
+
+[node name="EntranceLeft3" type="CSGBox3D" parent="Labyrinth/CSGCombiner3D" unique_id=323039926]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.0872564, 4.6894, -2.333374)
+size = Vector3(1, 10, 4)
+material = SubResource("StandardMaterial3D_1yg85")
+
+[node name="EntranceLeft7" type="CSGBox3D" parent="Labyrinth/CSGCombiner3D" unique_id=1328870001]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.3817196, 4.6894, -6.6422844)
+size = Vector3(1, 10, 5)
+material = SubResource("StandardMaterial3D_1yg85")
+
+[node name="EntranceLeft12" type="CSGBox3D" parent="Labyrinth/CSGCombiner3D" unique_id=1695999865]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.3817196, 4.6894, -15.091057)
+size = Vector3(1, 10, 6)
+material = SubResource("StandardMaterial3D_1yg85")
+
+[node name="EntranceLeft23" type="CSGBox3D" parent="Labyrinth/CSGCombiner3D" unique_id=1996369650]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.2425723, 4.6894, -16.644943)
+size = Vector3(1, 10, 4)
+material = SubResource("StandardMaterial3D_1yg85")
+
+[node name="EntranceLeft24" type="CSGBox3D" parent="Labyrinth/CSGCombiner3D" unique_id=1824337251]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.361109, 4.6894, -22.52758)
+size = Vector3(1, 10, 4)
+material = SubResource("StandardMaterial3D_1yg85")
+
+[node name="EntranceLeft25" type="CSGBox3D" parent="Labyrinth/CSGCombiner3D" unique_id=2017749402]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.705712, 4.6894, -22.52758)
+size = Vector3(1, 10, 4)
+material = SubResource("StandardMaterial3D_1yg85")
+
+[node name="EntranceLeft26" type="CSGBox3D" parent="Labyrinth/CSGCombiner3D" unique_id=1456893517]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.2311342, 4.6894, -24.435791)
+size = Vector3(1, 10, 7)
+material = SubResource("StandardMaterial3D_1yg85")
+
+[node name="EntranceLeft28" type="CSGBox3D" parent="Labyrinth/CSGCombiner3D" unique_id=148593750]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.3365223, 4.6894, -28.241096)
+size = Vector3(1, 10, 9.940918)
+material = SubResource("StandardMaterial3D_1yg85")
+
+[node name="EntranceLeft18" type="CSGBox3D" parent="Labyrinth/CSGCombiner3D" unique_id=460709531]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.330388, 4.6894, -13.834415)
+size = Vector3(1, 10, 4)
+material = SubResource("StandardMaterial3D_1yg85")
+
+[node name="EntranceLeft22" type="CSGBox3D" parent="Labyrinth/CSGCombiner3D" unique_id=392402924]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.114771, 4.6894, -16.305355)
+size = Vector3(1, 10, 5)
+material = SubResource("StandardMaterial3D_1yg85")
+
+[node name="EntranceLeft19" type="CSGBox3D" parent="Labyrinth/CSGCombiner3D" unique_id=530472985]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.57803, 4.6894, -16.722427)
+size = Vector3(1, 10, 10)
+material = SubResource("StandardMaterial3D_1yg85")
+
+[node name="EntranceLeft20" type="CSGBox3D" parent="Labyrinth/CSGCombiner3D" unique_id=880021931]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17.062666, 4.6894, -16.746033)
+size = Vector3(1, 10, 10)
+material = SubResource("StandardMaterial3D_1yg85")
+
+[node name="EntranceLeft13" type="CSGBox3D" parent="Labyrinth/CSGCombiner3D" unique_id=2037143641]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.4623866, 4.6894, -13.902142)
+size = Vector3(1, 10, 4)
+material = SubResource("StandardMaterial3D_1yg85")
+
+[node name="EntranceLeft14" type="CSGBox3D" parent="Labyrinth/CSGCombiner3D" unique_id=1222825595]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.432253, 4.6894, -13.902142)
+size = Vector3(1, 10, 4)
+material = SubResource("StandardMaterial3D_1yg85")
+
+[node name="EntranceLeft21" type="CSGBox3D" parent="Labyrinth/CSGCombiner3D" unique_id=1118603938]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.432253, 4.6894, -20.173119)
+size = Vector3(1, 10, 4)
+material = SubResource("StandardMaterial3D_1yg85")
+
+[node name="EntranceLeft27" type="CSGBox3D" parent="Labyrinth/CSGCombiner3D" unique_id=669427332]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.821329, 4.6894, -29.23996)
+size = Vector3(1, 10, 15)
+material = SubResource("StandardMaterial3D_1yg85")
+
+[node name="EntranceLeft15" type="CSGBox3D" parent="Labyrinth/CSGCombiner3D" unique_id=209612279]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.934448, 4.6894, -15.710686)
+size = Vector3(1, 10, 7)
+material = SubResource("StandardMaterial3D_1yg85")
+
+[node name="EntranceLeft16" type="CSGBox3D" parent="Labyrinth/CSGCombiner3D" unique_id=1592569835]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17.81107, 4.6894, -13.902142)
+size = Vector3(1, 10, 4)
+material = SubResource("StandardMaterial3D_1yg85")
+
+[node name="EntranceLeft17" type="CSGBox3D" parent="Labyrinth/CSGCombiner3D" unique_id=2021313473]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15.175493, 4.6894, -18.291626)
+size = Vector3(1, 10, 6)
+material = SubResource("StandardMaterial3D_1yg85")
+
+[node name="EntranceLeft4" type="CSGBox3D" parent="Labyrinth/CSGCombiner3D" unique_id=1983275561]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.347784, 4.6894, -2.333374)
+size = Vector3(1, 10, 4)
+material = SubResource("StandardMaterial3D_1yg85")
+
+[node name="EntranceLeft5" type="CSGBox3D" parent="Labyrinth/CSGCombiner3D" unique_id=843272488]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.624406, 4.6894, -6.4301605)
+size = Vector3(1, 10, 10)
+material = SubResource("StandardMaterial3D_1yg85")
+
+[node name="EntranceLeft6" type="CSGBox3D" parent="Labyrinth/CSGCombiner3D" unique_id=1668776383]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.033123, 4.6894, -3.3542442)
+size = Vector3(1, 10, 6)
+material = SubResource("StandardMaterial3D_1yg85")
+
+[node name="EntranceRight" type="CSGBox3D" parent="Labyrinth/CSGCombiner3D" unique_id=1437676278]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.7246716, 4.6894, 1)
+size = Vector3(1, 10, 4)
+material = SubResource("StandardMaterial3D_1yg85")
+
+[node name="EntranceRight2" type="CSGBox3D" parent="Labyrinth/CSGCombiner3D" unique_id=540230633]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.2235682, 4.6894, -3.8209572)
+size = Vector3(1, 10, 8)
+material = SubResource("StandardMaterial3D_1yg85")
+
+[node name="EntranceRight9" type="CSGBox3D" parent="Labyrinth/CSGCombiner3D" unique_id=1052057866]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -9.020784, 4.6894, -6.7948914)
+size = Vector3(1, 10, 8)
+material = SubResource("StandardMaterial3D_1yg85")
+
+[node name="EntranceRight10" type="CSGBox3D" parent="Labyrinth/CSGCombiner3D" unique_id=1198792722]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -14.183194, 4.6894, -3.7867851)
+size = Vector3(1, 10, 6)
+material = SubResource("StandardMaterial3D_1yg85")
+
+[node name="EntranceRight5" type="CSGBox3D" parent="Labyrinth/CSGCombiner3D" unique_id=1552953482]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 4.2562475, 4.6894, -6.519844)
+size = Vector3(1, 10, 8)
+material = SubResource("StandardMaterial3D_1yg85")
+
+[node name="EntranceRight12" type="CSGBox3D" parent="Labyrinth/CSGCombiner3D" unique_id=1191345257]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 5.0179653, 4.6894, -11.842545)
+size = Vector3(1, 10, 8)
+material = SubResource("StandardMaterial3D_1yg85")
+
+[node name="EntranceRight18" type="CSGBox3D" parent="Labyrinth/CSGCombiner3D" unique_id=1395594770]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 5.0179653, 4.6894, -15.98724)
+size = Vector3(1, 10, 8)
+material = SubResource("StandardMaterial3D_1yg85")
+
+[node name="EntranceRight19" type="CSGBox3D" parent="Labyrinth/CSGCombiner3D" unique_id=1602986705]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 3.5157657, 4.6894, -18.525208)
+size = Vector3(1, 10, 11)
+material = SubResource("StandardMaterial3D_1yg85")
+
+[node name="EntranceRight13" type="CSGBox3D" parent="Labyrinth/CSGCombiner3D" unique_id=764735970]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -4.805868, 4.6894, -11.842545)
+size = Vector3(1, 10, 8)
+material = SubResource("StandardMaterial3D_1yg85")
+
+[node name="EntranceRight17" type="CSGBox3D" parent="Labyrinth/CSGCombiner3D" unique_id=188903223]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -13.592548, 4.6894, -12.251358)
+size = Vector3(1, 10, 7)
+material = SubResource("StandardMaterial3D_1yg85")
+
+[node name="EntranceRight20" type="CSGBox3D" parent="Labyrinth/CSGCombiner3D" unique_id=1651957602]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -13.592548, 4.6894, -21.268745)
+size = Vector3(1, 10, 7)
+material = SubResource("StandardMaterial3D_1yg85")
+
+[node name="EntranceRight23" type="CSGBox3D" parent="Labyrinth/CSGCombiner3D" unique_id=28395799]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -8.526102, 4.6894, -18.335033)
+size = Vector3(1.0566406, 10, 4)
+material = SubResource("StandardMaterial3D_1yg85")
+
+[node name="EntranceRight25" type="CSGBox3D" parent="Labyrinth/CSGCombiner3D" unique_id=1432361319]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -6.2398605, 4.6894, -21.25999)
+size = Vector3(1.0566406, 10, 4)
+material = SubResource("StandardMaterial3D_1yg85")
+
+[node name="EntranceRight28" type="CSGBox3D" parent="Labyrinth/CSGCombiner3D" unique_id=1500283169]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -8.22186, 4.6894, -27.36525)
+size = Vector3(1.057, 10, 15)
+material = SubResource("StandardMaterial3D_1yg85")
+
+[node name="EntranceRight29" type="CSGBox3D" parent="Labyrinth/CSGCombiner3D" unique_id=2052305249]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -8.22186, 4.6894, -32.428696)
+size = Vector3(1.057, 10, 15)
+material = SubResource("StandardMaterial3D_1yg85")
+
+[node name="EntranceRight30" type="CSGBox3D" parent="Labyrinth/CSGCombiner3D" unique_id=643062740]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -8.22186, 4.6894, -29.98175)
+size = Vector3(1.057, 10, 15)
+material = SubResource("StandardMaterial3D_1yg85")
+
+[node name="EntranceRight26" type="CSGBox3D" parent="Labyrinth/CSGCombiner3D" unique_id=896276395]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.9243355, 4.6894, -21.490429)
+size = Vector3(1.057, 10, 4)
+material = SubResource("StandardMaterial3D_1yg85")
+
+[node name="EntranceRight24" type="CSGBox3D" parent="Labyrinth/CSGCombiner3D" unique_id=1722366356]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -2.7837667, 4.6894, -14.330273)
+size = Vector3(1.057, 10, 2)
+material = SubResource("StandardMaterial3D_1yg85")
+
+[node name="EntranceRight22" type="CSGBox3D" parent="Labyrinth/CSGCombiner3D" unique_id=1333498681]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -14.477651, 4.6894, -23.999504)
+size = Vector3(1, 10, 12)
+material = SubResource("StandardMaterial3D_1yg85")
+
+[node name="EntranceRight6" type="CSGBox3D" parent="Labyrinth/CSGCombiner3D" unique_id=1030680495]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 2.1588616, 4.6894, -8.915104)
+size = Vector3(1, 10, 8)
+material = SubResource("StandardMaterial3D_1yg85")
+
+[node name="EntranceRight21" type="CSGBox3D" parent="Labyrinth/CSGCombiner3D" unique_id=966737467]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 2.1588616, 4.6894, -8.915104)
+size = Vector3(1, 10, 8)
+material = SubResource("StandardMaterial3D_1yg85")
+
+[node name="EntranceRight8" type="CSGBox3D" parent="Labyrinth/CSGCombiner3D" unique_id=677839470]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -13.751782, 4.6894, -0.90223694)
+size = Vector3(1, 10, 12)
+material = SubResource("StandardMaterial3D_1yg85")
+
+[node name="EntranceRight11" type="CSGBox3D" parent="Labyrinth/CSGCombiner3D" unique_id=471742317]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -10.852401, 4.6894, -8.923458)
+size = Vector3(1, 10, 18)
+material = SubResource("StandardMaterial3D_1yg85")
+
+[node name="EntranceRight3" type="CSGBox3D" parent="Labyrinth/CSGCombiner3D" unique_id=402124251]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 9.656535, 4.6894, -1.0071945)
+size = Vector3(1, 10, 7)
+material = SubResource("StandardMaterial3D_1yg85")
+
+[node name="EntranceRight7" type="CSGBox3D" parent="Labyrinth/CSGCombiner3D" unique_id=157193402]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 12.152139, 4.6894, -3.8933754)
+size = Vector3(1, 10, 2)
+material = SubResource("StandardMaterial3D_1yg85")
+
+[node name="EntranceRight4" type="CSGBox3D" parent="Labyrinth/CSGCombiner3D" unique_id=1224230279]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 15.441701, 4.6894, -6.818577)
+size = Vector3(1, 10, 10)
+material = SubResource("StandardMaterial3D_1yg85")
+
+[node name="EntranceRight14" type="CSGBox3D" parent="Labyrinth/CSGCombiner3D" unique_id=1511272644]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 13.213511, 4.6894, -9.742313)
+size = Vector3(1, 10, 10)
+material = SubResource("StandardMaterial3D_1yg85")
+
+[node name="EntranceRight15" type="CSGBox3D" parent="Labyrinth/CSGCombiner3D" unique_id=1435121784]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 14.847042, 4.6894, -12.524979)
+size = Vector3(1, 10, 7)
+material = SubResource("StandardMaterial3D_1yg85")
+
+[node name="EntranceRight16" type="CSGBox3D" parent="Labyrinth/CSGCombiner3D" unique_id=1886715101]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 14.599907, 4.6894, -21.741581)
+size = Vector3(1, 10, 12)
+material = SubResource("StandardMaterial3D_1yg85")
+
+[node name="EntranceRight27" type="CSGBox3D" parent="Labyrinth/CSGCombiner3D" unique_id=368505578]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 11.369244, 4.6894, -25.20626)
+size = Vector3(1, 10, 12)
+material = SubResource("StandardMaterial3D_1yg85")
+
+[node name="WallLeft" type="CSGBox3D" parent="Labyrinth/CSGCombiner3D" unique_id=2001133054]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.38369, 4.6894, -16.93214)
+size = Vector3(1, 10, 40)
+material = SubResource("StandardMaterial3D_1yg85")
+
+[node name="WallRight" type="CSGBox3D" parent="Labyrinth/CSGCombiner3D" unique_id=1753820051]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20.826767, 4.6894, -16.93214)
+size = Vector3(1, 10, 40)
+material = SubResource("StandardMaterial3D_1yg85")
+
+[node name="WallBack" type="CSGBox3D" parent="Labyrinth/CSGCombiner3D" unique_id=2007660457]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.24976063, 4.6894, -36.491158)
+size = Vector3(42, 10, 1)
+material = SubResource("StandardMaterial3D_s0g06")
+
+[node name="WallFrontLeft" type="CSGBox3D" parent="Labyrinth/CSGCombiner3D" unique_id=152513722]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.587487, 4.6894, 2.4558792)
+size = Vector3(20, 10, 1)
+material = SubResource("StandardMaterial3D_s0g06")
+
+[node name="WallFrontRight" type="CSGBox3D" parent="Labyrinth/CSGCombiner3D" unique_id=2080188908]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.587487, 4.6894, 2.4558792)
+size = Vector3(20, 10, 1)
+material = SubResource("StandardMaterial3D_s0g06")
+
+[node name="WallFrontRight2" type="CSGBox3D" parent="Labyrinth/CSGCombiner3D" unique_id=34656457]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.225426, 4.6894, 2.4558792)
+size = Vector3(20, 10, 1)
+material = SubResource("StandardMaterial3D_s0g06")
+
+[node name="Tarot" parent="Labyrinth" unique_id=120740360 instance=ExtResource("54_3hbvx")]
+transform = Transform3D(1.4142135, 0, 1.4142135, 0, 2, 0, -1.4142135, 0, 1.4142135, 16.57975, 2.2578127, -31.175972)
+number = 20
+
+[node name="cherry_blossom" parent="Labyrinth" unique_id=120013971 instance=ExtResource("78_vgxg3")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 12.779207, 2.2802434, -30.986702)
+
+[node name="fountain" parent="Labyrinth" unique_id=2037904803 instance=ExtResource("79_4nbsr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.732052, 1.410032, -31.076485)
+
+[node name="BirdSong" type="AudioStreamPlayer3D" parent="Labyrinth" unique_id=1859131078]
+stream = ExtResource("80_fkywm")
+
+[node name="Area3D" type="Area3D" parent="Labyrinth" unique_id=706358134]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18.093159, 0, -23.43795)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Labyrinth/Area3D" unique_id=1635462362]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.0883789, 2.0370889, -0.10436249)
+shape = SubResource("BoxShape3D_dku7i")
+
+[connection signal="body_entered" from="Labyrinth/Area3D" to="Labyrinth" method="_on_area_3d_body_entered"]
