@@ -61,8 +61,10 @@
 [ext_resource type="PackedScene" uid="uid://drnjesthnya30" path="res://assets/MeshyAI/cat_devil.glb" id="53_o8ni1"]
 [ext_resource type="PackedScene" uid="uid://bpm4fiuf77kxl" path="res://scenes/tarot.tscn" id="54_3hbvx"]
 [ext_resource type="PackedScene" uid="uid://d2ck6uyeld7v2" path="res://scenes/room_shop_snow.tscn" id="54_n8ral"]
+[ext_resource type="PackedScene" uid="uid://dyugvyak18hhe" path="res://scenes/room_hallway_mega.tscn" id="55_okmmv"]
 [ext_resource type="Texture2D" uid="uid://cmytdip8qnmff" path="res://assets/blueprints_new/blueprint_hofedte_bolt.png" id="55_yd4ix"]
 [ext_resource type="PackedScene" uid="uid://cql8dutetpk5l" path="res://scenes/room_tetris.tscn" id="56_bnuda"]
+[ext_resource type="Texture2D" uid="uid://cau5u36p1olfr" path="res://assets/blueprints_new/blueprint_mega_folyoso.png" id="56_ja1h7"]
 [ext_resource type="Texture2D" uid="uid://uuxfs6vgquah" path="res://assets/blueprints_new/blueprint_tetris_szoba.png" id="57_0rmfi"]
 [ext_resource type="PackedScene" uid="uid://df5l072fa1xm1" path="res://scenes/room_kings_bed.tscn" id="59_xbak0"]
 [ext_resource type="Texture2D" uid="uid://crwoolqxlx4ys" path="res://assets/blueprints_new/blueprint_kiralyi_halo.png" id="60_3x28f"]
@@ -1114,6 +1116,13 @@ room_color = 4
 wall_type = 6
 image = ExtResource("71_3x338")
 rarity = 20
+
+[node name="RoomHallwayMega" parent="Rooms" unique_id=513154603 instance=ExtResource("55_okmmv")]
+room_name = "mega_folyoso"
+room_color = 4
+image = ExtResource("56_ja1h7")
+rarity = 15
+candy_cost = 1
 
 [node name="RoomKingsBed" parent="Rooms" unique_id=423830566 instance=ExtResource("59_xbak0")]
 room_name = "kiralyi_halo"

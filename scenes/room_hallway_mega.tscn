@@ -1,0 +1,83 @@
+[gd_scene format=3 uid="uid://dyugvyak18hhe"]
+
+[ext_resource type="PackedScene" uid="uid://2v8a7rqsi7dk" path="res://scenes/key.tscn" id="1_65nne"]
+[ext_resource type="Script" uid="uid://c85xphsh3daet" path="res://scenes/room_hallway.gd" id="1_u6hta"]
+[ext_resource type="Texture2D" uid="uid://br4gp5enpulih" path="res://assets/painting/1_1_alap.png" id="2_i7e7s"]
+[ext_resource type="PackedScene" uid="uid://ddd6t2m8tx8uo" path="res://scenes/scroll.tscn" id="4_meesx"]
+[ext_resource type="Texture2D" uid="uid://dn0awusonxrq" path="res://assets/shapes/scroll_mezei_folyoso.png" id="5_6cupv"]
+[ext_resource type="PackedScene" uid="uid://bpm4fiuf77kxl" path="res://scenes/tarot.tscn" id="6_meesx"]
+[ext_resource type="AudioStream" uid="uid://dm5na30vcj5fo" path="res://music/sound_mezei.wav" id="7_6cupv"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_8ino1"]
+albedo_color = Color(0.5882353, 0.3764706, 0.11764706, 1)
+
+[node name="RoomHallwayMega" type="Node3D" unique_id=513154603]
+script = ExtResource("1_u6hta")
+
+[node name="Ground" type="CSGBox3D" parent="." unique_id=1152922308]
+size = Vector3(10, 1, 10)
+material = SubResource("StandardMaterial3D_8ino1")
+
+[node name="Assets" type="Node3D" parent="." unique_id=1352272852]
+
+[node name="CSGBox3D" type="CSGBox3D" parent="Assets" unique_id=488312829]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 2, 3.25)
+size = Vector3(1, 5, 3.5)
+material = SubResource("StandardMaterial3D_8ino1")
+
+[node name="CSGBox3D2" type="CSGBox3D" parent="Assets" unique_id=1733853383]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 2, 3.25)
+size = Vector3(1, 5, 3.5)
+material = SubResource("StandardMaterial3D_8ino1")
+
+[node name="CSGBox3D3" type="CSGBox3D" parent="Assets" unique_id=999147223]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.9941916, 2, -3.2496338)
+size = Vector3(1, 5, 3.5)
+material = SubResource("StandardMaterial3D_8ino1")
+
+[node name="CSGBox3D4" type="CSGBox3D" parent="Assets" unique_id=575232177]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.0058084, 2, -3.2496338)
+size = Vector3(1, 5, 3.5)
+material = SubResource("StandardMaterial3D_8ino1")
+
+[node name="CSGBox3D5" type="CSGBox3D" parent="Assets" unique_id=1551146397]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -3.2280862, 2, -1.5119528)
+size = Vector3(1, 5, 3.5)
+material = SubResource("StandardMaterial3D_8ino1")
+
+[node name="CSGBox3D6" type="CSGBox3D" parent="Assets" unique_id=1958486739]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -3.2280862, 2, 1.5836736)
+size = Vector3(1, 5, 3.5)
+material = SubResource("StandardMaterial3D_8ino1")
+
+[node name="CSGBox3D7" type="CSGBox3D" parent="Assets" unique_id=1840758127]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 3.2297623, 2, -1.5119528)
+size = Vector3(1, 5, 3.5)
+material = SubResource("StandardMaterial3D_8ino1")
+
+[node name="CSGBox3D8" type="CSGBox3D" parent="Assets" unique_id=123385982]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 3.2297623, 2, 1.5836736)
+size = Vector3(1, 5, 3.5)
+material = SubResource("StandardMaterial3D_8ino1")
+
+[node name="Key" parent="." unique_id=1194844630 instance=ExtResource("1_65nne")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.2688639, 0)
+
+[node name="Painting1" type="Sprite3D" parent="." unique_id=482908577]
+transform = Transform3D(0.05, 0, 0, 0, 0.05, 0, 0, 0, 0.05, -2.0922108, 1.8229003, -0.99472994)
+texture = ExtResource("2_i7e7s")
+
+[node name="Painting2" type="Sprite3D" parent="." unique_id=74548844]
+transform = Transform3D(0.05, 0, 0, 0, 0.05, 0, 0, 0, 0.05, -2.9005532, 1.8229003, -0.99472994)
+texture = ExtResource("2_i7e7s")
+
+[node name="Scroll" parent="." unique_id=1912316633 instance=ExtResource("4_meesx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.3561001, 0.7435014, -0.8995758)
+scroll = ExtResource("5_6cupv")
+
+[node name="Tarot" parent="." unique_id=1918866345 instance=ExtResource("6_meesx")]
+transform = Transform3D(1.4142135, 0, 1.4142135, 0, 2, 0, -1.4142135, 0, 1.4142135, 0, 1.3187218, 0)
+number = 9
+
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="." unique_id=771730896]
+stream = ExtResource("7_6cupv")

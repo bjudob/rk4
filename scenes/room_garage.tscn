@@ -15,6 +15,7 @@
 [ext_resource type="PackedScene" uid="uid://bpm4fiuf77kxl" path="res://scenes/tarot.tscn" id="13_b0gek"]
 [ext_resource type="PackedScene" uid="uid://ddd6t2m8tx8uo" path="res://scenes/scroll.tscn" id="14_7tofh"]
 [ext_resource type="Texture2D" uid="uid://d3vgkpoewd0qg" path="res://assets/shapes/scroll_renszarvas.png" id="15_eqqxh"]
+[ext_resource type="PackedScene" uid="uid://ci4atq7uiwj2h" path="res://scenes/dice.tscn" id="16_235wh"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_0q57g"]
 albedo_texture = ExtResource("2_2pc7s")
@@ -141,3 +142,6 @@ number = 7
 [node name="Scroll" parent="." unique_id=1912316633 instance=ExtResource("14_7tofh")]
 transform = Transform3D(0.3056761, -0.9321311, 0.1941488, 0.06049778, -0.18448244, -0.9809721, 0.95021164, 0.3116053, -1.3620701e-08, 0, 1.4452803, -3.4458587)
 scroll = ExtResource("15_eqqxh")
+
+[node name="Dice" parent="." unique_id=939750161 instance=ExtResource("16_235wh")]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0.73373973, 1.426515, -3.537075)
