@@ -10,6 +10,9 @@
 [ext_resource type="PackedScene" uid="uid://2v8a7rqsi7dk" path="res://scenes/key.tscn" id="8_lueir"]
 [ext_resource type="Texture2D" uid="uid://br4gp5enpulih" path="res://assets/painting/1_1_alap.png" id="9_lueir"]
 [ext_resource type="Script" uid="uid://ccxq85vxkwxxo" path="res://scenes/mirror.gd" id="10_0q57g"]
+[ext_resource type="Script" uid="uid://d22w5ku04hd8p" path="res://scenes/mirror_interactable.gd" id="11_lyc7u"]
+[ext_resource type="PackedScene" uid="uid://bvlxm8u40dhoj" path="res://assets/MeshyAI/reindeer.glb" id="12_oh6n8"]
+[ext_resource type="PackedScene" uid="uid://bpm4fiuf77kxl" path="res://scenes/tarot.tscn" id="13_b0gek"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_0q57g"]
 albedo_texture = ExtResource("2_2pc7s")
@@ -28,6 +31,9 @@ size = Vector3(1.762207, 0.5102539, 1)
 
 [sub_resource type="QuadMesh" id="QuadMesh_lueir"]
 size = Vector2(4, 2)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_oh6n8"]
+size = Vector3(0.095825195, 1.8365479, 3.6993408)
 
 [node name="RoomGarage" type="Node3D" unique_id=1405944246]
 script = ExtResource("1_pkmas")
@@ -93,14 +99,6 @@ transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 2.91
 [node name="Key3" parent="." unique_id=308785781 instance=ExtResource("8_lueir")]
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 3.139427, 1.4730257, -3.12883)
 
-[node name="Painting1" type="Sprite3D" parent="." unique_id=431226057]
-transform = Transform3D(-2.1855695e-09, 0, 0.05, 0, 0.05, 0, -0.05, 0, -2.1855695e-09, 4.834611, 1.9842851, 3.2721527)
-texture = ExtResource("9_lueir")
-
-[node name="Painting2" type="Sprite3D" parent="." unique_id=1123330436]
-transform = Transform3D(-2.1855695e-09, 0, 0.05, 0, 0.05, 0, -0.05, 0, -2.1855695e-09, 4.834611, 1.9842851, 4.207735)
-texture = ExtResource("9_lueir")
-
 [node name="Mirror" type="Node3D" parent="." unique_id=440663484]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 4.7903953, 2.1474707, 0.26096362)
 script = ExtResource("10_0q57g")
@@ -114,3 +112,26 @@ render_target_update_mode = 4
 
 [node name="Camera3D" type="Camera3D" parent="Mirror/SubViewport" unique_id=2138145356]
 current = true
+
+[node name="Painting1" type="Sprite3D" parent="." unique_id=431226057]
+transform = Transform3D(-2.1855695e-09, 0, 0.05, 0, 0.05, 0, -0.05, 0, -2.1855695e-09, 4.834611, 1.9842851, 3.2721527)
+texture = ExtResource("9_lueir")
+
+[node name="Painting2" type="Sprite3D" parent="." unique_id=1123330436]
+transform = Transform3D(-2.1855695e-09, 0, 0.05, 0, 0.05, 0, -0.05, 0, -2.1855695e-09, 4.834611, 1.9842851, 4.207735)
+texture = ExtResource("9_lueir")
+
+[node name="MirrorInteractable" type="StaticBody3D" parent="." unique_id=154685644 groups=["interactable"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.153473, 2.3809788, 1.2280278)
+script = ExtResource("11_lyc7u")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="MirrorInteractable" unique_id=346683773]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.4520874, -0.1906128, -0.9979558)
+shape = SubResource("BoxShape3D_oh6n8")
+
+[node name="reindeer" parent="." unique_id=2031169955 instance=ExtResource("12_oh6n8")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.14643574, 1.5763078, -1.1245667)
+
+[node name="Tarot" parent="." unique_id=1918866345 instance=ExtResource("13_b0gek")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.27628565, 1.5098903, -1.0868373)
+number = 7
