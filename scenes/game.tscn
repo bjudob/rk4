@@ -89,6 +89,8 @@
 [ext_resource type="PackedScene" uid="uid://cvexjxn1scdnn" path="res://scenes/room_garage.tscn" id="79_veukt"]
 [ext_resource type="AudioStream" uid="uid://b81bmgh0v15gh" path="res://music/birdsong.wav" id="80_fkywm"]
 [ext_resource type="Texture2D" uid="uid://dbq7pcida21xr" path="res://assets/blueprints_new/blueprint_garazs.png" id="80_nbjts"]
+[ext_resource type="PackedScene" uid="uid://dmjvaq1vfhmbc" path="res://scenes/room_plant.tscn" id="81_i1hsc"]
+[ext_resource type="Texture2D" uid="uid://be4aavm7g7iny" path="res://assets/blueprints_new/blueprint_noveny_szoba.png" id="82_ounyb"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_uwrxv"]
 sky_top_color = Color(0.2543043, 0.42400897, 0.8124737, 1)
@@ -1195,6 +1197,12 @@ rarity = 10
 room_name = "garazs"
 wall_type = 5
 image = ExtResource("80_nbjts")
+rarity = 10
+
+[node name="RoomPlant" parent="Rooms" unique_id=455199285 instance=ExtResource("81_i1hsc")]
+room_name = "noveny_szoba"
+wall_type = 2
+image = ExtResource("82_ounyb")
 rarity = 10
 
 [node name="Walls" type="Node3D" parent="." unique_id=1946072825]

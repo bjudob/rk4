@@ -16,6 +16,7 @@
 [ext_resource type="PackedScene" uid="uid://dncniyaikisyd" path="res://assets/Fantasy/Bench.gltf" id="12_0hdry"]
 [ext_resource type="PackedScene" uid="uid://ddd6t2m8tx8uo" path="res://scenes/scroll.tscn" id="12_4gds8"]
 [ext_resource type="Texture2D" uid="uid://ddfr8p280t58d" path="res://assets/music_puzzle/rap_2.png" id="16_nxioy"]
+[ext_resource type="Texture2D" uid="uid://d4c6qpfnm0ubj" path="res://assets/shapes/scroll_muhely.png" id="17_0hdry"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ttg80"]
 albedo_texture = ExtResource("3_35rc5")
@@ -108,3 +109,7 @@ texture = ExtResource("9_cyw86")
 [node name="Scroll" parent="." unique_id=1912316633 instance=ExtResource("12_4gds8")]
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 3.473258, 0.60783887, -3.2649748)
 scroll = ExtResource("16_nxioy")
+
+[node name="Scroll2" parent="." unique_id=734176080 instance=ExtResource("12_4gds8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.6539637, 1.5854111, -0.15699983)
+scroll = ExtResource("17_0hdry")

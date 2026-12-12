@@ -46,14 +46,17 @@ const save_file_path = "user://rk.json"
 var save_data = {
 	"days": 1,
 	"room_start_lock": false,
+	"room_plush_lock": false,
+	"room_math_1_lock": false,
+	"room_rest_lock": false,
+	"room_kings_bed_lock": false,
+	"room_math_2_lock": false,
 	"room_mini_buildings_lock": false,
+	"room_train_lock": false,
+	"room_candles_lock": false,
 	"room_library_lock": false,
 	"room_gingerbread_lock": false,
-	"room_kings_bed_lock": false,
-	"room_plush_lock": false,
-	"room_train_lock": false,
-	"room_math_1_lock": false,
-	"room_math_2_lock": false,
+	
 	"room_luxury_drafted": false,
 	"tarots": [],
 	"paper_pieces": [false, false, false, false],
@@ -238,14 +241,17 @@ func save():
 
 	# locks
 	save_data.room_start_lock = room_start.lock_solved
+	save_data.room_plush_lock = room_plush.lock_solved
+	save_data.room_math_1_lock = room_math_1.lock_solved
+	save_data.room_rest_lock = room_rest.lock_solved
+	save_data.room_kings_bed_lock = room_kings_bed.lock_solved
+	save_data.room_math_2_lock = room_math_2.lock_solved
 	save_data.room_mini_buildings_lock = room_mini_buildings.lock_solved
+	save_data.room_train_lock = room_train.lock_solved
+	save_data.room_candles_lock = room_candles.lock_solved
 	save_data.room_library_lock = room_library.lock_solved
 	save_data.room_gingerbread_lock = room_gingerbread.lock_solved
-	save_data.room_kings_bed_lock = room_kings_bed.lock_solved
-	save_data.room_plush_lock = room_plush.lock_solved
-	save_data.room_train_lock = room_train.lock_solved
-	save_data.room_math_1_lock = room_math_1.lock_solved
-	save_data.room_math_2_lock = room_math_2.lock_solved
+	
 	save_data.room_luxury_drafted = room_luxury.drafted
 
 	save_file.store_var(save_data.duplicate())
@@ -268,14 +274,17 @@ func load_save():
 
 	# locks
 	room_start.solve_lock(save_d.room_start_lock)
+	room_plush.solve_lock(save_d.room_plush_lock)
+	room_math_1.solve_lock(save_d.room_math_1_lock)
+	room_rest.solve_lock(save_d.room_rest_lock)
+	room_kings_bed.solve_lock(save_d.room_kings_bed_lock)
+	room_math_2.solve_lock(save_d.room_math_2_lock)
 	room_mini_buildings.solve_lock(save_d.room_mini_buildings_lock)
+	room_train.solve_lock(save_d.room_train_lock)
+	room_candles.solve_lock(save_d.room_candles_lock)
 	room_library.solve_lock(save_d.room_library_lock)
 	room_gingerbread.solve_lock(save_d.room_gingerbread_lock)
-	room_kings_bed.solve_lock(save_d.room_kings_bed_lock)
-	room_plush.solve_lock(save_d.room_plush_lock)
-	room_train.solve_lock(save_d.room_train_lock)
-	room_math_1.solve_lock(save_d.room_math_1_lock)
-	room_math_2.solve_lock(save_d.room_math_2_lock)
+	
 	room_luxury.draft(save_d.room_luxury_drafted)
 
 func start(load_save: bool):

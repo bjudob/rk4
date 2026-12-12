@@ -1,0 +1,59 @@
+[gd_scene format=3 uid="uid://dmjvaq1vfhmbc"]
+
+[ext_resource type="Script" uid="uid://ggcai01d3e17" path="res://scenes/room.gd" id="1_jer86"]
+[ext_resource type="Texture2D" uid="uid://bcg8hobowjks4" path="res://assets/floors/floor_carpet_blue.png" id="2_qbj27"]
+[ext_resource type="PackedScene" uid="uid://b2mlw86o24wjg" path="res://assets/plants/plant_1.glb" id="3_2dljk"]
+[ext_resource type="PackedScene" uid="uid://datbwwkan8fmm" path="res://assets/plants/plant_2.glb" id="4_lff45"]
+[ext_resource type="PackedScene" uid="uid://dpw2w85xtt04y" path="res://assets/plants/plant_3.glb" id="5_nvd1o"]
+[ext_resource type="PackedScene" uid="uid://cfis8f02bw0yq" path="res://assets/plants/plant_4.glb" id="6_kq1n3"]
+[ext_resource type="PackedScene" uid="uid://bqewx4eknb5qg" path="res://assets/plants/plant_hanging.glb" id="7_wux16"]
+[ext_resource type="PackedScene" uid="uid://c6ehh2yy70w6g" path="res://assets/plants/plant_purple.glb" id="8_mef8m"]
+[ext_resource type="PackedScene" uid="uid://ddd6t2m8tx8uo" path="res://scenes/scroll.tscn" id="9_lff45"]
+[ext_resource type="Texture2D" uid="uid://b4lwf0idcnv8" path="res://assets/music_puzzle/folk_3.png" id="10_nvd1o"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_gi2np"]
+albedo_texture = ExtResource("2_qbj27")
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_yaopt"]
+size = Vector3(0.73254395, 1, 0.7944336)
+
+[node name="RoomPlant" type="Node3D" unique_id=455199285]
+script = ExtResource("1_jer86")
+
+[node name="Ground" type="CSGBox3D" parent="." unique_id=1301228402]
+material_override = SubResource("StandardMaterial3D_gi2np")
+size = Vector3(10, 1, 10)
+
+[node name="plant_1" parent="." unique_id=707931121 instance=ExtResource("3_2dljk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.008594, 0.90456915, 2.0301008)
+
+[node name="plant_6" parent="." unique_id=1585569045 instance=ExtResource("3_2dljk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.20731997, 0.90456915, -3.210679)
+
+[node name="plant_2" parent="." unique_id=320225361 instance=ExtResource("4_lff45")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.31225955, 1.3456812, 2.1323237)
+
+[node name="plant_5" parent="." unique_id=1669921106 instance=ExtResource("4_lff45")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.2539434, 1.3456812, -2.371069)
+
+[node name="plant_3" parent="." unique_id=1119396029 instance=ExtResource("5_nvd1o")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.813072, 1.3138843, 0.34668195)
+
+[node name="plant_4" parent="." unique_id=1872298194 instance=ExtResource("6_kq1n3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.1304793, 1.416574, -2.559421)
+
+[node name="plant_hanging" parent="." unique_id=772715741 instance=ExtResource("7_wux16")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.2615614, 3.4536052, 1.4675975)
+
+[node name="plant_purple" parent="." unique_id=1164710332 instance=ExtResource("8_mef8m")]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -0.24507356, 1.8285298, 0.21611118)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="plant_purple" unique_id=748611611]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="plant_purple/StaticBody3D" unique_id=788712556]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.04351811, 0, -0.012939453)
+shape = SubResource("BoxShape3D_yaopt")
+
+[node name="Scroll" parent="." unique_id=1912316633 instance=ExtResource("9_lff45")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.02119863, 0.89265287, -2.5991025)
+scroll = ExtResource("10_nvd1o")
