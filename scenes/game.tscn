@@ -93,6 +93,15 @@
 [ext_resource type="Texture2D" uid="uid://dbq7pcida21xr" path="res://assets/blueprints_new/blueprint_garazs.png" id="80_nbjts"]
 [ext_resource type="PackedScene" uid="uid://dmjvaq1vfhmbc" path="res://scenes/room_plant.tscn" id="81_i1hsc"]
 [ext_resource type="Texture2D" uid="uid://be4aavm7g7iny" path="res://assets/blueprints_new/blueprint_noveny_szoba.png" id="82_ounyb"]
+[ext_resource type="Texture2D" uid="uid://bd7mn4e6p21vp" path="res://assets/cat_crazy.png" id="88_p4npv"]
+[ext_resource type="PackedScene" uid="uid://b6y7jspd1dhok" path="res://assets/MeshyAI/cica_allvany.glb" id="89_tc8uq"]
+[ext_resource type="Script" uid="uid://cowa1vppowd85" path="res://assets/MeshyAI/cat_devil.gd" id="90_tc8uq"]
+[ext_resource type="AudioStream" uid="uid://1sr64je2fnsr" path="res://music/meow.mp3" id="91_xjcjm"]
+[ext_resource type="AudioStream" uid="uid://3a8t3ftt1rpu" path="res://music/victory.mp3" id="93_s33c4"]
+[ext_resource type="PackedScene" uid="uid://cr1okuslol7d0" path="res://scenes/lock_abc.tscn" id="93_xbifu"]
+[ext_resource type="Texture2D" uid="uid://bvu32ftf35c7i" path="res://assets/cat_devil_gyere_vissza.png" id="94_gdf8r"]
+[ext_resource type="PackedScene" uid="uid://kjc83plbnqrt" path="res://assets/MeshyAI/hell_face.glb" id="94_h5tdf"]
+[ext_resource type="PackedScene" uid="uid://dhsjma6o7qwr1" path="res://assets/MeshyAI/blue_crown.glb" id="97_x8trd"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_uwrxv"]
 sky_top_color = Color(0.2543043, 0.42400897, 0.8124737, 1)
@@ -156,6 +165,21 @@ color_ramp = SubResource("GradientTexture1D_ms3bu")
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_3hbvx"]
 albedo_color = Color(1, 0.29803923, 0.23921569, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_tc8uq"]
+albedo_texture = ExtResource("88_p4npv")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_h5tdf"]
+albedo_texture = ExtResource("88_p4npv")
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_s33c4"]
+size = Vector3(1, 1.2597656, 1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_xbifu"]
+size = Vector3(1, 1.3491211, 1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_x8trd"]
+size = Vector3(3.5305176, 1, 5.8465576)
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_1yg85"]
 albedo_color = Color(0, 1, 0, 1)
@@ -1616,15 +1640,75 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.2681904, -303.39746, 2.376
 
 [node name="Ground" type="CSGBox3D" parent="Underground" unique_id=38583352]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -38.614136, 1.9254704)
+material_override = SubResource("StandardMaterial3D_tc8uq")
 use_collision = true
 size = Vector3(70, 1, 30)
 
+[node name="CSGBox3D" type="CSGBox3D" parent="Underground" unique_id=1198310719]
+transform = Transform3D(0.03964789, -0.010743204, 0.999156, 0.9003216, 0.4341155, -0.03105828, -0.43341538, 0.9007932, 0.026884101, 2.7394133, -34.06433, -7.5266933)
+material_override = SubResource("StandardMaterial3D_h5tdf")
+size = Vector3(10, 1, 60)
+
+[node name="CSGBox3D2" type="CSGBox3D" parent="Underground" unique_id=770846398]
+transform = Transform3D(0.039647892, -0.010743204, 0.9991561, 0.89983237, -0.43436345, -0.04037699, 0.43443048, 0.9006737, -0.0075545125, 2.7394133, -34.06433, 10.816354)
+material_override = SubResource("StandardMaterial3D_h5tdf")
+size = Vector3(10, 1, 60)
+
+[node name="cica_allvany" parent="Underground" unique_id=376050575 instance=ExtResource("89_tc8uq")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 9.3317585, -37.287933, 1.9141951)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Underground/cica_allvany" unique_id=1293109675]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Underground/cica_allvany/StaticBody3D" unique_id=895690519]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.12988281, 0)
+shape = SubResource("BoxShape3D_s33c4")
+
 [node name="cat_devil" parent="Underground" unique_id=1162064692 instance=ExtResource("53_o8ni1")]
 transform = Transform3D(-1.3113416e-07, 0, -3, 0, 3, 0, 3, 0, -1.3113416e-07, 15.423576, -35.310425, 1.4228458)
+script = ExtResource("90_tc8uq")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Underground/cat_devil" unique_id=980803219]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Underground/cat_devil/StaticBody3D" unique_id=1522407857]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.17456055, 0)
+shape = SubResource("BoxShape3D_xbifu")
+
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="Underground/cat_devil" unique_id=1137173616]
+stream = ExtResource("91_xjcjm")
+max_db = 6.0
+autoplay = true
+max_distance = 200.0
+panning_strength = 1.23
+
+[node name="VictoryMusic" type="AudioStreamPlayer3D" parent="Underground/cat_devil" unique_id=581691877]
+transform = Transform3D(0.33333334, 0, 0, 0, 0.33333334, 0, 0, 0, 0.33333334, 0, 0, 0)
+stream = ExtResource("93_s33c4")
+
+[node name="Lock" parent="Underground/cat_devil" unique_id=932196067 instance=ExtResource("93_xbifu")]
+transform = Transform3D(-4.3711392e-08, -0.29210466, 0.9563863, -1.1842379e-15, 0.9563863, 0.29210466, -1, 1.2768308e-08, -4.1804974e-08, -2.2990856, -0.5234451, 3.0002346)
+solution = "t a r r o t "
+
+[node name="Clue" type="Sprite3D" parent="Underground/cat_devil" unique_id=1532259191]
+transform = Transform3D(-1.7484553e-09, -0.012967264, 0.037839793, 0, 0.037839793, 0.012967264, -0.04, 5.6681715e-10, -1.6540299e-09, -2.4577994, -0.108924866, 3.0213194)
+texture = ExtResource("94_gdf8r")
+
+[node name="Area3D" type="Area3D" parent="Underground/cat_devil" unique_id=1642221295]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 1.1916134)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Underground/cat_devil/Area3D" unique_id=509042200]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.45227098, 0, 0.2924193)
+shape = SubResource("BoxShape3D_x8trd")
 
 [node name="Tarot" parent="Underground" unique_id=1918866345 instance=ExtResource("54_3hbvx")]
-transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0, -35.05841, 1.9351101)
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 9.189869, -36.080444, 1.9351101)
 number = 21
+
+[node name="hell_face" parent="Underground" unique_id=1543582321 instance=ExtResource("94_h5tdf")]
+transform = Transform3D(-2.550943e-07, -1.393747, 5.835878, -6.092261e-08, 5.835878, 1.393747, -6, 0, -2.6226832e-07, -21.366518, -32.24942, 0.926033)
+
+[node name="blue_crown" parent="Underground" unique_id=1843606869 instance=ExtResource("97_x8trd")]
+transform = Transform3D(-3.059797e-08, 0, 0.7, 0, 0.7, 0, -0.7, 0, -3.059797e-08, 9.538951, -36.06906, 1.8796744)
+visible = false
 
 [node name="Labyrinth" type="Node3D" parent="." unique_id=1374156131]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -40)
@@ -1973,4 +2057,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18.093159, 0, -23.43795)
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.0883789, 2.0370889, -0.10436249)
 shape = SubResource("BoxShape3D_dku7i")
 
+[connection signal="finished" from="Underground/cat_devil/AudioStreamPlayer3D" to="Underground/cat_devil" method="_on_audio_stream_player_3d_finished"]
+[connection signal="body_entered" from="Underground/cat_devil/Area3D" to="Underground/cat_devil" method="_on_area_3d_body_entered"]
 [connection signal="body_entered" from="Labyrinth/Area3D" to="Labyrinth" method="_on_area_3d_body_entered"]
