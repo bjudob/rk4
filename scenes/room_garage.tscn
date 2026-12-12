@@ -13,6 +13,8 @@
 [ext_resource type="Script" uid="uid://d22w5ku04hd8p" path="res://scenes/mirror_interactable.gd" id="11_lyc7u"]
 [ext_resource type="PackedScene" uid="uid://bvlxm8u40dhoj" path="res://assets/MeshyAI/reindeer.glb" id="12_oh6n8"]
 [ext_resource type="PackedScene" uid="uid://bpm4fiuf77kxl" path="res://scenes/tarot.tscn" id="13_b0gek"]
+[ext_resource type="PackedScene" uid="uid://ddd6t2m8tx8uo" path="res://scenes/scroll.tscn" id="14_7tofh"]
+[ext_resource type="Texture2D" uid="uid://d3vgkpoewd0qg" path="res://assets/shapes/scroll_renszarvas.png" id="15_eqqxh"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_0q57g"]
 albedo_texture = ExtResource("2_2pc7s")
@@ -135,3 +137,7 @@ transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.1
 [node name="Tarot" parent="." unique_id=1918866345 instance=ExtResource("13_b0gek")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.27628565, 1.5098903, -1.0868373)
 number = 7
+
+[node name="Scroll" parent="." unique_id=1912316633 instance=ExtResource("14_7tofh")]
+transform = Transform3D(0.3056761, -0.9321311, 0.1941488, 0.06049778, -0.18448244, -0.9809721, 0.95021164, 0.3116053, -1.3620701e-08, 0, 1.4452803, -3.4458587)
+scroll = ExtResource("15_eqqxh")
