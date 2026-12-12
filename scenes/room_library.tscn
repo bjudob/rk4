@@ -2,9 +2,12 @@
 
 [ext_resource type="Script" uid="uid://ggcai01d3e17" path="res://scenes/room.gd" id="1_y6sta"]
 [ext_resource type="Texture2D" uid="uid://tgrht3gptb7d" path="res://assets/room_icons/library.png" id="2_sdjvv"]
+[ext_resource type="Texture2D" uid="uid://c8hhyyadco1k6" path="res://assets/floors/floor_wood.png" id="3_g6yxr"]
+[ext_resource type="PackedScene" uid="uid://cculpw0t41omw" path="res://assets/Fantasy/Table_Large.gltf" id="7_tsp6b"]
 [ext_resource type="PackedScene" uid="uid://dpd1fsqjex8w" path="res://assets/MeshyAI/bookcase1.glb" id="7_w7lgh"]
 [ext_resource type="PackedScene" uid="uid://dh828iavaqxjr" path="res://assets/Fantasy/BookStand.gltf" id="8_6j8il"]
 [ext_resource type="PackedScene" uid="uid://bk58st7t1yvr5" path="res://scenes/phonograph.tscn" id="8_gifs6"]
+[ext_resource type="PackedScene" uid="uid://g4rgf3q4upt1" path="res://assets/Fantasy/BookGroup_Medium_2.gltf" id="8_khsef"]
 [ext_resource type="AudioStream" uid="uid://nspxah7nce5w" path="res://music/Zenepuzzle.mp3" id="9_5fo13"]
 [ext_resource type="PackedScene" uid="uid://ddd6t2m8tx8uo" path="res://scenes/scroll.tscn" id="9_dpjdo"]
 [ext_resource type="Texture2D" uid="uid://dpbnwox2kirme" path="res://assets/music_puzzle/country_4.png" id="10_5fo13"]
@@ -13,8 +16,14 @@
 [ext_resource type="PackedScene" uid="uid://bpm4fiuf77kxl" path="res://scenes/tarot.tscn" id="13_epi3p"]
 [ext_resource type="Texture2D" uid="uid://b16ywxw0m1gb7" path="res://assets/painting/4_1_ar.png" id="13_g6yxr"]
 
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_epi3p"]
+albedo_texture = ExtResource("3_g6yxr")
+
 [sub_resource type="BoxShape3D" id="BoxShape3D_owiib"]
 size = Vector3(9.364502, 1, 1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_6j8il"]
+size = Vector3(2.5444336, 1, 1)
 
 [node name="RoomLibrary" type="Node3D" unique_id=1547982564]
 script = ExtResource("1_y6sta")
@@ -22,6 +31,7 @@ room_name = "Library"
 image = ExtResource("2_sdjvv")
 
 [node name="Ground" type="CSGBox3D" parent="." unique_id=150972203]
+material_override = SubResource("StandardMaterial3D_epi3p")
 size = Vector3(10, 1, 10)
 
 [node name="Assets" type="Node3D" parent="." unique_id=1366571740]
@@ -31,6 +41,9 @@ transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -2.4289732, 2.3264208, -4.493
 
 [node name="bookcase2" parent="Assets" unique_id=1341281013 instance=ExtResource("7_w7lgh")]
 transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 3.1774237, 2.3315995, -4.493925)
+
+[node name="bookcase3" parent="Assets" unique_id=1605338259 instance=ExtResource("7_w7lgh")]
+transform = Transform3D(-8.742278e-08, 0, 2, 0, 2, 0, -2, 0, -8.742278e-08, -3.8225763, 2.3315995, 0.8981962)
 
 [node name="BookStand2" parent="Assets" unique_id=2104117319 instance=ExtResource("8_6j8il")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.48654282, 0, -2.4288697)
@@ -44,6 +57,18 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.7052073, -4.58953)
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Assets/StaticBody3D" unique_id=1709885661]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.7508545, 0, 0)
 shape = SubResource("BoxShape3D_owiib")
+
+[node name="Table_Large2" parent="Assets" unique_id=1166392214 instance=ExtResource("7_tsp6b")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6917114, 0.5298648, -0.26789618)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Assets/Table_Large2" unique_id=2087496606]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Assets/Table_Large2/StaticBody3D" unique_id=1224308151]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.007080078, 0, 0)
+shape = SubResource("BoxShape3D_6j8il")
+
+[node name="BookGroup_Medium_22" parent="Assets/Table_Large2/StaticBody3D" unique_id=203081303 instance=ExtResource("8_khsef")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.21314144, 0.7720667, -0.22555661)
 
 [node name="Phonograph" parent="." unique_id=839195699 instance=ExtResource("8_gifs6")]
 transform = Transform3D(0.864617, 0, 0.5024315, 0, 1, 0, -0.5024315, 0, 0.864617, -2.8140385, 1.4434214, -2.9985082)

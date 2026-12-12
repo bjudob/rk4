@@ -4,6 +4,7 @@
 [ext_resource type="Script" uid="uid://ggcai01d3e17" path="res://scenes/room.gd" id="1_ggp3i"]
 [ext_resource type="Texture2D" uid="uid://brb8abmlunha0" path="res://assets/room_icons/trains.png" id="2_t07gh"]
 [ext_resource type="PackedScene" uid="uid://b4u2qsfksragk" path="res://assets/HolidayKit/trainset-rail-detailed-straight.glb" id="3_ffmpk"]
+[ext_resource type="Texture2D" uid="uid://bcg8hobowjks4" path="res://assets/floors/floor_carpet_blue.png" id="3_lahti"]
 [ext_resource type="PackedScene" uid="uid://brljfq6k8wh6q" path="res://scenes/candy.tscn" id="3_yjuv5"]
 [ext_resource type="PackedScene" uid="uid://ci4atq7uiwj2h" path="res://scenes/dice.tscn" id="4_7nt65"]
 [ext_resource type="PackedScene" uid="uid://c4mfngnnhrdkf" path="res://assets/HolidayKit/train-tender.glb" id="4_njowa"]
@@ -20,6 +21,9 @@
 [ext_resource type="Texture2D" uid="uid://c4hi4djbs2vp6" path="res://assets/music_puzzle/jazz_5.png" id="18_qfssg"]
 [ext_resource type="Texture2D" uid="uid://b16ywxw0m1gb7" path="res://assets/painting/4_1_ar.png" id="29_7nt65"]
 
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_hsd0t"]
+albedo_texture = ExtResource("3_lahti")
+
 [sub_resource type="BoxShape3D" id="BoxShape3D_qfssg"]
 size = Vector3(0.27471924, 1, 0.5430908)
 
@@ -29,6 +33,7 @@ room_name = "train"
 image = ExtResource("2_t07gh")
 
 [node name="Ground" type="CSGBox3D" parent="." unique_id=1761677655]
+material_override = SubResource("StandardMaterial3D_hsd0t")
 size = Vector3(10, 1, 10)
 
 [node name="Assets" type="Node3D" parent="." unique_id=1940618009]

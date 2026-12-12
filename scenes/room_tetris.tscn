@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://cql8dutetpk5l"]
 
 [ext_resource type="Script" uid="uid://ckeut7al7bwio" path="res://scenes/room_tetris.gd" id="1_3iqk0"]
+[ext_resource type="Texture2D" uid="uid://bcg8hobowjks4" path="res://assets/floors/floor_carpet_blue.png" id="2_5ppob"]
 [ext_resource type="PackedScene" uid="uid://df8ru5ys3umxf" path="res://assets/tetris/tetris_box.glb" id="2_46r00"]
 [ext_resource type="PackedScene" uid="uid://cmm11bc3oqbad" path="res://assets/tetris/tetris_l.glb" id="3_v48xv"]
 [ext_resource type="PackedScene" uid="uid://di0ganei24lc5" path="res://assets/tetris/tetris_line.glb" id="4_aewfb"]
@@ -8,6 +9,9 @@
 [ext_resource type="PackedScene" uid="uid://ttore4fc8mvf" path="res://assets/tetris/tetris_z.glb" id="6_yryk5"]
 [ext_resource type="Texture2D" uid="uid://br4gp5enpulih" path="res://assets/painting/1_1_alap.png" id="7_v48xv"]
 [ext_resource type="PackedScene" uid="uid://bpm4fiuf77kxl" path="res://scenes/tarot.tscn" id="8_aewfb"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_yryk5"]
+albedo_texture = ExtResource("2_5ppob")
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_v48xv"]
 size = Vector3(0.5991211, 1, 0.47314453)
@@ -28,6 +32,7 @@ size = Vector3(1.2463379, 1, 0.44018555)
 script = ExtResource("1_3iqk0")
 
 [node name="Ground" type="CSGBox3D" parent="." unique_id=2073764707]
+material_override = SubResource("StandardMaterial3D_yryk5")
 size = Vector3(10, 1, 10)
 
 [node name="tetris_l" parent="." unique_id=2110281494 instance=ExtResource("3_v48xv")]
