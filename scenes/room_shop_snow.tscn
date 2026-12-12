@@ -38,7 +38,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.67034185, 0)
 shape = SubResource("BoxShape3D_s82b6")
 
 [node name="Snow" type="Node3D" parent="Assets" unique_id=1497646126]
-visible = false
 
 [node name="snow-flat-large2" parent="Assets/Snow" unique_id=1306275708 instance=ExtResource("1_t2rjm")]
 transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -3.337678, 0.5676081, 3.0699697)
@@ -59,6 +58,7 @@ transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 1.9499063, 0.5676081, 0.01345
 transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 1.9499063, 0.5676081, 2.9454045)
 
 [node name="Melted" type="Node3D" parent="Assets" unique_id=556486072]
+visible = false
 
 [node name="Dice" parent="Assets/Melted" unique_id=1982259726 instance=ExtResource("2_inux5")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6777426, -2.2734928)

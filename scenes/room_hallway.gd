@@ -30,3 +30,5 @@ func _process(delta: float):
 		t_found = true
 		completedSound.play()
 		tarot.enable()
+	if hallways != 2:
+		tarot.disable()

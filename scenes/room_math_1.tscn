@@ -1,0 +1,94 @@
+[gd_scene format=3 uid="uid://b0bwttiuf06ia"]
+
+[ext_resource type="Script" uid="uid://ggcai01d3e17" path="res://scenes/room.gd" id="1_ifmge"]
+[ext_resource type="PackedScene" uid="uid://c2ncjqlxb87s4" path="res://assets/MeshyAI/matek_1.glb" id="2_nnnsf"]
+[ext_resource type="PackedScene" uid="uid://uddutjg8aryb" path="res://assets/MeshyAI/school_desk.glb" id="3_ei6e6"]
+[ext_resource type="PackedScene" uid="uid://ci4atq7uiwj2h" path="res://scenes/dice.tscn" id="4_5wcoi"]
+[ext_resource type="PackedScene" uid="uid://wgkwmiacqwlu" path="res://scenes/lock.tscn" id="5_nnnsf"]
+[ext_resource type="Texture2D" uid="uid://br4gp5enpulih" path="res://assets/painting/1_1_alap.png" id="6_ei6e6"]
+[ext_resource type="PackedScene" uid="uid://bpm4fiuf77kxl" path="res://scenes/tarot.tscn" id="7_5wcoi"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_dup5e"]
+size = Vector3(1.1950684, 0.921875, 1.1508789)
+
+[node name="RoomMath1" type="Node3D" unique_id=204711682]
+script = ExtResource("1_ifmge")
+
+[node name="Ground" type="CSGBox3D" parent="." unique_id=661270590]
+size = Vector3(10, 1, 10)
+
+[node name="matek_1" parent="." unique_id=2106179304 instance=ExtResource("2_nnnsf")]
+transform = Transform3D(-6.556708e-08, 0, 1.5, 0, 1.5, 0, -1.5, 0, -6.556708e-08, -4.7924404, 2.4219778, -0.056023955)
+
+[node name="school_desk" parent="." unique_id=1229181053 instance=ExtResource("3_ei6e6")]
+transform = Transform3D(-3.059797e-08, 0, -0.7, 0, 0.7, 0, 0.7, 0, -3.059797e-08, -1.1949158, 1.179872, 1.900239)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="school_desk" unique_id=1893772071]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="school_desk/StaticBody3D" unique_id=1349712248]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.01867652, -0.0390625, 0.008544922)
+shape = SubResource("BoxShape3D_dup5e")
+
+[node name="school_desk2" parent="." unique_id=1748460692 instance=ExtResource("3_ei6e6")]
+transform = Transform3D(-3.059797e-08, 0, -0.7, 0, 0.7, 0, 0.7, 0, -3.059797e-08, -1.1949158, 1.179872, -0.013423324)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="school_desk2" unique_id=1742787098]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="school_desk2/StaticBody3D" unique_id=2079490329]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.01867652, -0.0390625, 0.008544922)
+shape = SubResource("BoxShape3D_dup5e")
+
+[node name="school_desk3" parent="." unique_id=955111292 instance=ExtResource("3_ei6e6")]
+transform = Transform3D(-3.059797e-08, 0, -0.7, 0, 0.7, 0, 0.7, 0, -3.059797e-08, -1.1949158, 1.179872, -2.0318685)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="school_desk3" unique_id=555792909]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="school_desk3/StaticBody3D" unique_id=785291595]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.01867652, -0.0390625, 0.008544922)
+shape = SubResource("BoxShape3D_dup5e")
+
+[node name="school_desk4" parent="." unique_id=459059900 instance=ExtResource("3_ei6e6")]
+transform = Transform3D(-3.059797e-08, 0, -0.7, 0, 0.7, 0, 0.7, 0, -3.059797e-08, 0.8926561, 1.179872, 1.900239)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="school_desk4" unique_id=1202772724]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="school_desk4/StaticBody3D" unique_id=1377555765]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.01867652, -0.0390625, 0.008544922)
+shape = SubResource("BoxShape3D_dup5e")
+
+[node name="school_desk5" parent="." unique_id=1205517489 instance=ExtResource("3_ei6e6")]
+transform = Transform3D(-3.059797e-08, 0, -0.7, 0, 0.7, 0, 0.7, 0, -3.059797e-08, 0.8926561, 1.179872, -0.013423324)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="school_desk5" unique_id=617533649]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="school_desk5/StaticBody3D" unique_id=1216557932]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.01867652, -0.0390625, 0.008544922)
+shape = SubResource("BoxShape3D_dup5e")
+
+[node name="school_desk6" parent="." unique_id=1010535468 instance=ExtResource("3_ei6e6")]
+transform = Transform3D(-3.059797e-08, 0, -0.7, 0, 0.7, 0, 0.7, 0, -3.059797e-08, 0.8926561, 1.179872, -2.0318685)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="school_desk6" unique_id=796218451]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="school_desk6/StaticBody3D" unique_id=363358478]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.01867652, -0.0390625, 0.008544922)
+shape = SubResource("BoxShape3D_dup5e")
+
+[node name="Dice" parent="." unique_id=939750161 instance=ExtResource("4_5wcoi")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.54487944, 1.6946086, 0)
+
+[node name="Lock" parent="." unique_id=932196067 instance=ExtResource("5_nnnsf")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -4.882416, 2.072604, -2.4069371)
+solution = "9 2 3 0 "
+
+[node name="Tarot" parent="." unique_id=1918866345 instance=ExtResource("7_5wcoi")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -4.598054, 2.2089484, -2.309774)
+number = 2
+
+[node name="Painting1" type="Sprite3D" parent="." unique_id=604959678]
+transform = Transform3D(-2.1855695e-09, 0, 0.05, 0, 0.05, 0, -0.05, 0, -2.1855695e-09, -4.9174795, 2.2445145, 3.600186)
+texture = ExtResource("6_ei6e6")
+
+[node name="Painting2" type="Sprite3D" parent="." unique_id=548046709]
+transform = Transform3D(-2.1855695e-09, 0, 0.05, 0, 0.05, 0, -0.05, 0, -2.1855695e-09, -4.9174795, 2.2445145, 2.7401755)
+texture = ExtResource("6_ei6e6")

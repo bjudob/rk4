@@ -79,7 +79,11 @@
 [ext_resource type="Texture2D" uid="uid://bc65udug508ym" path="res://assets/blueprints_new/blueprint_mezei_folyoso_right.png" id="71_3x338"]
 [ext_resource type="PackedScene" uid="uid://c0sem06370wca" path="res://scenes/room_luxury.tscn" id="73_fkywm"]
 [ext_resource type="Texture2D" uid="uid://dqc02g4igvdpy" path="res://assets/blueprints_new/blueprint_luxus_szoba.png" id="74_dku7i"]
+[ext_resource type="PackedScene" uid="uid://b0bwttiuf06ia" path="res://scenes/room_math_1.tscn" id="75_veaf0"]
+[ext_resource type="Texture2D" uid="uid://dmumxsv20ivlb" path="res://assets/blueprints_new/blueprint_matek_1.png" id="76_84hbc"]
+[ext_resource type="PackedScene" uid="uid://rkdve3lxlltc" path="res://scenes/room_math_2.tscn" id="76_flw08"]
 [ext_resource type="Script" uid="uid://dpdi158ur4oeg" path="res://scenes/labyrinth.gd" id="78_4nbsr"]
+[ext_resource type="Texture2D" uid="uid://bm4jp3kdljx03" path="res://assets/blueprints_new/blueprint_matek_2.png" id="78_15b3c"]
 [ext_resource type="PackedScene" uid="uid://safrmh4pmnfm" path="res://assets/MeshyAI/cherry_blossom.glb" id="78_vgxg3"]
 [ext_resource type="PackedScene" uid="uid://ugwk2vcyunho" path="res://assets/MeshyAI/fountain.glb" id="79_4nbsr"]
 [ext_resource type="AudioStream" uid="uid://b81bmgh0v15gh" path="res://music/birdsong.wav" id="80_fkywm"]
@@ -1166,6 +1170,18 @@ wall_type = 3
 image = ExtResource("74_dku7i")
 rarity = 8
 candy_cost = 15
+
+[node name="RoomMath1" parent="Rooms" unique_id=204711682 instance=ExtResource("75_veaf0")]
+room_name = "matek_1"
+wall_type = 2
+image = ExtResource("76_84hbc")
+rarity = 10
+
+[node name="RoomMath2" parent="Rooms" unique_id=1218614091 instance=ExtResource("76_flw08")]
+room_name = "matek_2"
+wall_type = 1
+image = ExtResource("78_15b3c")
+rarity = 10
 
 [node name="Walls" type="Node3D" parent="." unique_id=1946072825]
 
