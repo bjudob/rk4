@@ -9,6 +9,7 @@
 [ext_resource type="PackedScene" uid="uid://od26d7oexi23" path="res://assets/Fantasy/Workbench_Drawers.gltf" id="6_2pc7s"]
 [ext_resource type="PackedScene" uid="uid://2v8a7rqsi7dk" path="res://scenes/key.tscn" id="8_lueir"]
 [ext_resource type="Texture2D" uid="uid://br4gp5enpulih" path="res://assets/painting/1_1_alap.png" id="9_lueir"]
+[ext_resource type="Script" uid="uid://ccxq85vxkwxxo" path="res://scenes/mirror.gd" id="10_0q57g"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_0q57g"]
 albedo_texture = ExtResource("2_2pc7s")
@@ -24,6 +25,9 @@ size = Vector3(1.6425171, 1, 1)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_lyc7u"]
 size = Vector3(1.762207, 0.5102539, 1)
+
+[sub_resource type="QuadMesh" id="QuadMesh_lueir"]
+size = Vector2(2, 1)
 
 [node name="RoomGarage" type="Node3D" unique_id=1405944246]
 script = ExtResource("1_pkmas")
@@ -90,9 +94,22 @@ transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 2.91
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 3.139427, 1.4730257, -3.12883)
 
 [node name="Painting1" type="Sprite3D" parent="." unique_id=431226057]
-transform = Transform3D(-2.1855695e-09, 0, 0.05, 0, 0.05, 0, -0.05, 0, -2.1855695e-09, 4.834611, 1.3435037, -0.2087876)
+transform = Transform3D(-2.1855695e-09, 0, 0.05, 0, 0.05, 0, -0.05, 0, -2.1855695e-09, 4.834611, 1.9842851, 3.2721527)
 texture = ExtResource("9_lueir")
 
 [node name="Painting2" type="Sprite3D" parent="." unique_id=1123330436]
-transform = Transform3D(-2.1855695e-09, 0, 0.05, 0, 0.05, 0, -0.05, 0, -2.1855695e-09, 4.834611, 1.3435037, 0.7267946)
+transform = Transform3D(-2.1855695e-09, 0, 0.05, 0, 0.05, 0, -0.05, 0, -2.1855695e-09, 4.834611, 1.9842851, 4.207735)
 texture = ExtResource("9_lueir")
+
+[node name="Mirror" type="Node3D" parent="." unique_id=440663484]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 4.6099253, 1.7851214, 0.26096362)
+script = ExtResource("10_0q57g")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Mirror" unique_id=749700255]
+mesh = SubResource("QuadMesh_lueir")
+
+[node name="SubViewport" type="SubViewport" parent="Mirror" unique_id=1499818313]
+render_target_update_mode = 4
+
+[node name="Camera3D" type="Camera3D" parent="Mirror/SubViewport" unique_id=2138145356]
+projection = 2

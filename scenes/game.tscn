@@ -1197,7 +1197,7 @@ rarity = 10
 room_name = "garazs"
 wall_type = 5
 image = ExtResource("80_nbjts")
-rarity = 10
+rarity = 100
 
 [node name="RoomPlant" parent="Rooms" unique_id=455199285 instance=ExtResource("81_i1hsc")]
 room_name = "noveny_szoba"
