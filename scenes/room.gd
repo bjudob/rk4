@@ -26,6 +26,7 @@ enum RoomColor {
 	YELLOW,
 	WHITE,
 	BROWN,
+	PURPLE,
 }
 
 enum EntryDirection {

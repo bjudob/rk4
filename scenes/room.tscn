@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://dl7hgxfcu67s4"]
 
 [ext_resource type="Script" uid="uid://ggcai01d3e17" path="res://scenes/room.gd" id="1_14vil"]
+[ext_resource type="Texture2D" uid="uid://b3u2ah7yb8on6" path="res://assets/floors/floor_snow.jpg" id="2_23wr2"]
 [ext_resource type="PackedScene" uid="uid://wgkwmiacqwlu" path="res://scenes/lock.tscn" id="5_jxe34"]
 [ext_resource type="PackedScene" uid="uid://cdeltu2a44kur" path="res://assets/HolidayKit/snow-flat.glb" id="5_ybpoa"]
 [ext_resource type="PackedScene" uid="uid://bpm4fiuf77kxl" path="res://scenes/tarot.tscn" id="6_jn645"]
@@ -14,6 +15,9 @@
 [ext_resource type="Texture2D" uid="uid://ckt1epg67xm40" path="res://assets/painting/1_3_apok.png" id="12_w68ji"]
 [ext_resource type="Texture2D" uid="uid://1n0tsspnnuy6" path="res://assets/lock_helpers/lock_1_1.png" id="13_w68ji"]
 
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_3j2fx"]
+albedo_texture = ExtResource("2_23wr2")
+
 [sub_resource type="BoxShape3D" id="BoxShape3D_14vil"]
 size = Vector3(0.41503906, 1, 1)
 
@@ -24,6 +28,7 @@ size = Vector3(2.286377, 0.803833, 1)
 script = ExtResource("1_14vil")
 
 [node name="Ground" type="CSGBox3D" parent="." unique_id=1897413087]
+material_override = SubResource("StandardMaterial3D_3j2fx")
 size = Vector3(10, 1, 10)
 
 [node name="Area3D" type="Area3D" parent="." unique_id=1724207648]

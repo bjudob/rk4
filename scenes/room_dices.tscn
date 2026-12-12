@@ -1,9 +1,13 @@
 [gd_scene format=3 uid="uid://d3oy7v7kcsnqi"]
 
 [ext_resource type="Script" uid="uid://ggcai01d3e17" path="res://scenes/room.gd" id="1_6i827"]
+[ext_resource type="Texture2D" uid="uid://c7ubyescbdvlr" path="res://assets/floors/floor_carpet_yellow.png" id="2_4efbl"]
 [ext_resource type="PackedScene" uid="uid://duuxx27aj4tl4" path="res://assets/MeshyAI/shop_dices.glb" id="2_k7k6e"]
 [ext_resource type="PackedScene" uid="uid://ci4atq7uiwj2h" path="res://scenes/dice.tscn" id="3_dscs4"]
 [ext_resource type="Texture2D" uid="uid://br4gp5enpulih" path="res://assets/painting/1_1_alap.png" id="4_dscs4"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_sm15q"]
+albedo_texture = ExtResource("2_4efbl")
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_dscs4"]
 size = Vector3(1, 0.18359375, 1)
@@ -12,6 +16,7 @@ size = Vector3(1, 0.18359375, 1)
 script = ExtResource("1_6i827")
 
 [node name="Ground" type="CSGBox3D" parent="." unique_id=1543135253]
+material_override = SubResource("StandardMaterial3D_sm15q")
 size = Vector3(10, 1, 10)
 
 [node name="shop_dices" parent="." unique_id=854094888 instance=ExtResource("2_k7k6e")]

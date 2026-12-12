@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://ctabxv8kgt1i7" path="res://scenes/room_plush.gd" id="1_m81t7"]
 [ext_resource type="PackedScene" uid="uid://jhqfxss32raa" path="res://assets/Fantasy/Bed_Twin2.gltf" id="1_pt3w0"]
+[ext_resource type="Texture2D" uid="uid://dpqabhxoj6nbn" path="res://assets/floors/floor_carpet_pink.png" id="2_68cew"]
 [ext_resource type="PackedScene" uid="uid://b2oawuj31pfxs" path="res://assets/MeshyAI/toto.glb" id="3_m81t7"]
 [ext_resource type="PackedScene" uid="uid://c1gc55inxtavp" path="res://assets/MeshyAI/pufi.glb" id="4_txu8y"]
 [ext_resource type="PackedScene" uid="uid://duwadlf2w4lyh" path="res://assets/MeshyAI/goni.glb" id="5_8w4pk"]
@@ -13,6 +14,9 @@
 [ext_resource type="PackedScene" uid="uid://bpm4fiuf77kxl" path="res://scenes/tarot.tscn" id="11_f56ji"]
 [ext_resource type="Texture2D" uid="uid://btjdng8viutdr" path="res://assets/music_puzzle/metal_6.png" id="12_swxl8"]
 
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_3jj6y"]
+albedo_texture = ExtResource("2_68cew")
+
 [sub_resource type="BoxShape3D" id="BoxShape3D_8w4pk"]
 size = Vector3(1.4800415, 1.3466797, 2.9245605)
 
@@ -20,6 +24,7 @@ size = Vector3(1.4800415, 1.3466797, 2.9245605)
 script = ExtResource("1_m81t7")
 
 [node name="Ground" type="CSGBox3D" parent="." unique_id=1574660211]
+material_override = SubResource("StandardMaterial3D_3jj6y")
 size = Vector3(10, 1, 10)
 
 [node name="Assets" type="Node3D" parent="." unique_id=524176114]

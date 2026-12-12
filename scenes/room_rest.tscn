@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://butx0s0sjimwx" path="res://scenes/room_rest.gd" id="1_r8jad"]
 [ext_resource type="PackedScene" uid="uid://b312xpmhfan6i" path="res://assets/HolidayKit/bench.glb" id="1_vxlmp"]
 [ext_resource type="PackedScene" uid="uid://dragf3vt32cku" path="res://assets/HolidayKit/bench-short.glb" id="2_6fdgs"]
+[ext_resource type="Texture2D" uid="uid://dpqabhxoj6nbn" path="res://assets/floors/floor_carpet_pink.png" id="2_81s6r"]
 [ext_resource type="PackedScene" uid="uid://q2nyd60foqml" path="res://assets/HolidayKit/floor-wood-snow.glb" id="3_r8jad"]
 [ext_resource type="Texture2D" uid="uid://b16ywxw0m1gb7" path="res://assets/painting/4_1_ar.png" id="5_r8jad"]
 [ext_resource type="PackedScene" uid="uid://ddd6t2m8tx8uo" path="res://scenes/scroll.tscn" id="6_hyry1"]
@@ -11,6 +12,9 @@
 [ext_resource type="PackedScene" uid="uid://bpm4fiuf77kxl" path="res://scenes/tarot.tscn" id="9_4oslu"]
 [ext_resource type="Texture2D" uid="uid://dfl5bug7ohx0e" path="res://assets/shapes/shapes_1.png" id="10_g6dvo"]
 
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_cydnk"]
+albedo_texture = ExtResource("2_81s6r")
+
 [sub_resource type="BoxShape3D" id="BoxShape3D_r8jad"]
 size = Vector3(0.46862793, 1, 3.9797363)
 
@@ -18,6 +22,7 @@ size = Vector3(0.46862793, 1, 3.9797363)
 script = ExtResource("1_r8jad")
 
 [node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=1900656012]
+material_override = SubResource("StandardMaterial3D_cydnk")
 size = Vector3(10, 1, 10)
 
 [node name="Assets" type="Node3D" parent="." unique_id=1524403987]

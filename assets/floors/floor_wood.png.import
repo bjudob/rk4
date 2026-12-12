@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://c8hhyyadco1k6"
-path.s3tc="res://.godot/imported/garage_floor.png-8cdda658c9983b90f8399df2aaf616a9.s3tc.ctex"
+path.s3tc="res://.godot/imported/floor_wood.png-666c604feb4710ec3755e45c8e3ba128.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -11,8 +11,8 @@ metadata={
 
 [deps]
 
-source_file="res://assets/boudoir/garage_floor.png"
-dest_files=["res://.godot/imported/garage_floor.png-8cdda658c9983b90f8399df2aaf616a9.s3tc.ctex"]
+source_file="res://assets/floors/floor_wood.png"
+dest_files=["res://.godot/imported/floor_wood.png-666c604feb4710ec3755e45c8e3ba128.s3tc.ctex"]
 
 [params]
 

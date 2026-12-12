@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://ggcai01d3e17" path="res://scenes/room.gd" id="1_pkmas"]
 [ext_resource type="PackedScene" uid="uid://dnmm71wqh7xxy" path="res://assets/MeshyAI/sleigh.glb" id="2_1np6t"]
-[ext_resource type="Texture2D" uid="uid://c8hhyyadco1k6" path="res://assets/boudoir/garage_floor.png" id="2_2pc7s"]
+[ext_resource type="Texture2D" uid="uid://c8hhyyadco1k6" path="res://assets/floors/floor_wood.png" id="2_2pc7s"]
 [ext_resource type="PackedScene" uid="uid://bdhxh70p3v1do" path="res://assets/MeshyAI/szanko.glb" id="3_ix6vi"]
 [ext_resource type="PackedScene" uid="uid://ddiko4v6y4erl" path="res://assets/Fantasy/Workbench.gltf" id="4_3ynq7"]
 [ext_resource type="PackedScene" uid="uid://b5d1nqyp7xvxj" path="res://assets/MeshyAI/workbench.glb" id="5_rnblw"]

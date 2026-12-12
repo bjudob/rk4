@@ -2,8 +2,12 @@
 
 [ext_resource type="Script" uid="uid://ggcai01d3e17" path="res://scenes/room.gd" id="1_ilhaw"]
 [ext_resource type="PackedScene" uid="uid://dujvmh1fokw3t" path="res://assets/HolidayKit/tree.glb" id="2_6g166"]
+[ext_resource type="Texture2D" uid="uid://db1hmwmeeqdkw" path="res://assets/floors/floor_carpet_red.jpg" id="2_kvnwj"]
 [ext_resource type="PackedScene" uid="uid://f6bjubackfqy" path="res://assets/MeshyAI/bush.glb" id="3_kvnwj"]
 [ext_resource type="Texture2D" uid="uid://br4gp5enpulih" path="res://assets/painting/1_1_alap.png" id="4_kdcxu"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_kdcxu"]
+albedo_texture = ExtResource("2_kvnwj")
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_6g166"]
 size = Vector3(2.1906738, 2.1064453, 1)
@@ -13,6 +17,7 @@ script = ExtResource("1_ilhaw")
 wall_type = 7
 
 [node name="ground" type="CSGBox3D" parent="." unique_id=1033388636]
+material_override = SubResource("StandardMaterial3D_kdcxu")
 size = Vector3(10, 1, 10)
 
 [node name="Assets" type="Node3D" parent="." unique_id=1786941787]

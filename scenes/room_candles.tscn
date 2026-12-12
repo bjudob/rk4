@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://bv4dfi8ql4u5x"]
 
 [ext_resource type="Script" uid="uid://craqu38hkkcy8" path="res://scenes/room_candles.gd" id="1_o088l"]
+[ext_resource type="Texture2D" uid="uid://dpqabhxoj6nbn" path="res://assets/floors/floor_carpet_pink.png" id="2_56d6v"]
 [ext_resource type="PackedScene" uid="uid://c1fkwkipuff65" path="res://assets/HolidayKit/hanukkah-menorah-candles.glb" id="2_tb5ne"]
 [ext_resource type="PackedScene" uid="uid://b0etr43rakk0e" path="res://assets/HolidayKit/wreath-decorated.glb" id="6_utbj8"]
 [ext_resource type="PackedScene" uid="uid://cbyiytw2cv8si" path="res://assets/HolidayKit/lantern-hanging.glb" id="7_54epk"]
@@ -11,6 +12,10 @@
 [ext_resource type="Texture2D" uid="uid://b16ywxw0m1gb7" path="res://assets/painting/4_1_ar.png" id="10_54epk"]
 [ext_resource type="PackedScene" uid="uid://ddd6t2m8tx8uo" path="res://scenes/scroll.tscn" id="10_bnlbi"]
 [ext_resource type="Texture2D" uid="uid://caulwbg30m121" path="res://assets/shapes/scroll_triangle_1.png" id="11_56d6v"]
+[ext_resource type="Texture2D" uid="uid://cs4maod1c0pwp" path="res://assets/shapes/counting_puzzle_clue.png" id="13_ngbjp"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ngbjp"]
+albedo_texture = ExtResource("2_56d6v")
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_o088l"]
 size = Vector3(1.6152344, 0.6534424, 0.8858032)
@@ -22,6 +27,7 @@ size = Vector3(0.5283203, 1, 3.751709)
 script = ExtResource("1_o088l")
 
 [node name="Ground" type="CSGBox3D" parent="." unique_id=959945205]
+material_override = SubResource("StandardMaterial3D_ngbjp")
 size = Vector3(10, 1, 10)
 
 [node name="Assets" type="Node3D" parent="." unique_id=1587912565]
@@ -133,3 +139,7 @@ shape = SubResource("BoxShape3D_utbj8")
 [node name="Scroll" parent="." unique_id=1912316633 instance=ExtResource("10_bnlbi")]
 transform = Transform3D(1, 0, 0, 0, 0.23106869, 0.97293746, 0, -0.97293746, 0.23106869, 0, 0.57701504, -0.8116034)
 scroll = ExtResource("11_56d6v")
+
+[node name="Sprite3D" type="Sprite3D" parent="." unique_id=1867032943]
+transform = Transform3D(-1.7484555e-09, 0, -0.04, 0, 0.04, 0, 0.04, 0, -1.7484555e-09, 4.941504, 2.5155776, 0.13059008)
+texture = ExtResource("13_ngbjp")

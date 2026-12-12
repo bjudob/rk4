@@ -2,6 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://dwtfongwnddvm" path="res://assets/MeshyAI/red_button.glb" id="1_nbeet"]
 [ext_resource type="Script" uid="uid://ggcai01d3e17" path="res://scenes/room.gd" id="1_tejfj"]
+[ext_resource type="Texture2D" uid="uid://db1hmwmeeqdkw" path="res://assets/floors/floor_carpet_red.jpg" id="2_s088g"]
 [ext_resource type="Script" uid="uid://btog1euv555xn" path="res://scenes/red_button.gd" id="2_x8sfy"]
 [ext_resource type="PackedScene" uid="uid://ddd6t2m8tx8uo" path="res://scenes/scroll.tscn" id="5_jdt4i"]
 [ext_resource type="Texture2D" uid="uid://brusj11g8m8x0" path="res://assets/shapes/scroll_hexa_6.png" id="6_3vnu2"]
@@ -10,6 +11,9 @@
 [ext_resource type="Texture2D" uid="uid://b16ywxw0m1gb7" path="res://assets/painting/4_1_ar.png" id="9_yoxb2"]
 [ext_resource type="Texture2D" uid="uid://dqfcgyr5d8lch" path="res://assets/painting/4_1_var.png" id="10_eku5b"]
 [ext_resource type="PackedScene" uid="uid://bpm4fiuf77kxl" path="res://scenes/tarot.tscn" id="10_s088g"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_aoake"]
+albedo_texture = ExtResource("2_s088g")
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_nbeet"]
 albedo_color = Color(1, 0, 0, 1)
@@ -82,6 +86,7 @@ candy_cost = null
 manual_tarot_unlock = null
 
 [node name="Ground" type="CSGBox3D" parent="." unique_id=695176550]
+material_override = SubResource("StandardMaterial3D_aoake")
 size = Vector3(10, 1, 10)
 
 [node name="RedWall" type="CSGBox3D" parent="." unique_id=35108997]

@@ -12,6 +12,9 @@
 [ext_resource type="PackedScene" uid="uid://ddd6t2m8tx8uo" path="res://scenes/scroll.tscn" id="10_7bag5"]
 [ext_resource type="Texture2D" uid="uid://2jpqvoebn6v4" path="res://assets/shapes/scroll_penta_7.png" id="11_688hq"]
 
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_688hq"]
+albedo_texture = ExtResource("9_p76nv")
+
 [sub_resource type="BoxShape3D" id="BoxShape3D_1sfxc"]
 size = Vector3(1, 0.5809326, 1.7090149)
 
@@ -28,6 +31,7 @@ size = Vector3(1, 1, 1.0025024)
 script = ExtResource("1_6uq1v")
 
 [node name="Ground" type="CSGBox3D" parent="." unique_id=1453440813]
+material_override = SubResource("StandardMaterial3D_688hq")
 size = Vector3(10, 1, 10)
 
 [node name="Assets" type="Node3D" parent="." unique_id=1736721700]

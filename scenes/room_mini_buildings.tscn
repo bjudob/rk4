@@ -3,6 +3,7 @@
 [ext_resource type="PackedScene" uid="uid://chrv208f8054" path="res://assets/buildings/building_acropolis.glb" id="1_asf5b"]
 [ext_resource type="Script" uid="uid://ggcai01d3e17" path="res://scenes/room.gd" id="1_pnq4s"]
 [ext_resource type="PackedScene" uid="uid://cmniqa0mvse0s" path="res://assets/buildings/building_aya_sofia.glb" id="2_2rjwm"]
+[ext_resource type="Texture2D" uid="uid://bcg8hobowjks4" path="res://assets/floors/floor_carpet_blue.png" id="2_egf8l"]
 [ext_resource type="PackedScene" uid="uid://bpm4fiuf77kxl" path="res://scenes/tarot.tscn" id="2_ofky1"]
 [ext_resource type="PackedScene" uid="uid://bwwe06mfo6tsh" path="res://assets/buildings/building_big_ben.glb" id="3_ni2t3"]
 [ext_resource type="PackedScene" uid="uid://co0x53aeb7yww" path="res://assets/buildings/building_colosseum.glb" id="4_uio2g"]
@@ -18,10 +19,14 @@
 [ext_resource type="Texture2D" uid="uid://c0jpjjrmisdgp" path="res://assets/painting/1_1_lap.png" id="15_h4cre"]
 [ext_resource type="PackedScene" uid="uid://dy28b8yy4b0nv" path="res://scenes/lock6.tscn" id="16_h4cre"]
 
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_rikfi"]
+albedo_texture = ExtResource("2_egf8l")
+
 [node name="RoomMiniBuildings" type="Node3D" unique_id=1967786906]
 script = ExtResource("1_pnq4s")
 
 [node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=2001474093]
+material_override = SubResource("StandardMaterial3D_rikfi")
 size = Vector3(10, 1, 10)
 
 [node name="Lock" parent="." unique_id=932196067 instance=ExtResource("16_h4cre")]

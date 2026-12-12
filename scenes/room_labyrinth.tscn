@@ -2,9 +2,13 @@
 
 [ext_resource type="Script" uid="uid://ggcai01d3e17" path="res://scenes/room.gd" id="1_43bap"]
 [ext_resource type="Texture2D" uid="uid://br4gp5enpulih" path="res://assets/painting/1_1_alap.png" id="2_0yfg5"]
+[ext_resource type="Texture2D" uid="uid://db1hmwmeeqdkw" path="res://assets/floors/floor_carpet_red.jpg" id="2_jixeu"]
 [ext_resource type="PackedScene" uid="uid://ddd6t2m8tx8uo" path="res://scenes/scroll.tscn" id="3_rtxhg"]
 [ext_resource type="Texture2D" uid="uid://cwubhv4b0hja8" path="res://assets/shapes/scroll_labyrinth.png" id="4_u22sv"]
 [ext_resource type="PackedScene" uid="uid://2v8a7rqsi7dk" path="res://scenes/key.tscn" id="5_ebrmd"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ik4tk"]
+albedo_texture = ExtResource("2_jixeu")
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_43bap"]
 albedo_color = Color(0.35686275, 0.39215687, 0.39215687, 1)
@@ -19,6 +23,7 @@ albedo_color = Color(0.58899254, 0.60317564, 0.60316926, 1)
 script = ExtResource("1_43bap")
 
 [node name="Ground" type="CSGBox3D" parent="." unique_id=2028006018]
+material_override = SubResource("StandardMaterial3D_ik4tk")
 size = Vector3(10, 1, 10)
 material = SubResource("StandardMaterial3D_43bap")
 

@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://bjkcmcw0jbods"]
 
 [ext_resource type="Script" uid="uid://dsh5mho5mfp4h" path="res://scenes/room_bonfire.gd" id="1_xse67"]
+[ext_resource type="Texture2D" uid="uid://db1hmwmeeqdkw" path="res://assets/floors/floor_carpet_red.jpg" id="2_60sls"]
 [ext_resource type="PackedScene" uid="uid://dyaupbvmgklil" path="res://assets/MeshyAI/bonfire.glb" id="2_xse67"]
 [ext_resource type="AudioStream" uid="uid://dso5qogpqhtkc" path="res://music/bonfire.wav" id="3_35xgh"]
 [ext_resource type="Texture2D" uid="uid://br4gp5enpulih" path="res://assets/painting/1_1_alap.png" id="4_ane40"]
@@ -10,6 +11,9 @@
 [ext_resource type="Texture2D" uid="uid://bi7tr6k7too16" path="res://assets/music_puzzle/rocks_8.png" id="8_ccb0g"]
 [ext_resource type="Texture2D" uid="uid://dyvr6p50d3do2" path="res://assets/shapes/scroll_red.png" id="9_ccb0g"]
 
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_yjiut"]
+albedo_texture = ExtResource("2_60sls")
+
 [sub_resource type="BoxShape3D" id="BoxShape3D_ane40"]
 size = Vector3(1, 1.4208984, 0.4901123)
 
@@ -17,6 +21,7 @@ size = Vector3(1, 1.4208984, 0.4901123)
 script = ExtResource("1_xse67")
 
 [node name="Ground" type="CSGBox3D" parent="." unique_id=1721124331]
+material_override = SubResource("StandardMaterial3D_yjiut")
 size = Vector3(10, 1, 10)
 
 [node name="bonfire" parent="." unique_id=1387297006 instance=ExtResource("2_xse67")]

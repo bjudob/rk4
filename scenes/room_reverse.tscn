@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://cbl43c1887x0s"]
 
 [ext_resource type="Script" uid="uid://bw2xtebw3wuul" path="res://scenes/room_reverse.gd" id="1_14rir"]
+[ext_resource type="Texture2D" uid="uid://db1hmwmeeqdkw" path="res://assets/floors/floor_carpet_red.jpg" id="2_e7gqi"]
 [ext_resource type="PackedScene" uid="uid://b6q14bnuywkbd" path="res://assets/Fantasy/Bed_Twin1.gltf" id="2_i3ab1"]
 [ext_resource type="PackedScene" uid="uid://dwlcho1sxkv67" path="res://assets/HolidayKit/tree-decorated.glb" id="3_oe5r4"]
 [ext_resource type="PackedScene" uid="uid://ci3ktpuxq322p" path="res://assets/HolidayKit/sock-green.glb" id="4_ov25y"]
@@ -12,14 +13,22 @@
 [ext_resource type="PackedScene" uid="uid://ddd6t2m8tx8uo" path="res://scenes/scroll.tscn" id="10_6e8rk"]
 [ext_resource type="Texture2D" uid="uid://sc5mb0g4vh2f" path="res://assets/papers/combined.png" id="11_j4v2o"]
 
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_4kkjh"]
+albedo_texture = ExtResource("2_e7gqi")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_2aj03"]
+albedo_texture = ExtResource("2_e7gqi")
+
 [node name="RoomReverse" type="Node3D" unique_id=368277754 groups=["reverse_room"]]
 script = ExtResource("1_14rir")
 
 [node name="Ground" type="CSGBox3D" parent="." unique_id=672190787]
+material_override = SubResource("StandardMaterial3D_4kkjh")
 size = Vector3(10, 1, 10)
 
 [node name="GroundUp" type="CSGBox3D" parent="." unique_id=924940377]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 5, 0)
+material_override = SubResource("StandardMaterial3D_2aj03")
 size = Vector3(10, 1, 10)
 
 [node name="BookStand" parent="." unique_id=2104117319 instance=ExtResource("9_pn8kd")]
