@@ -76,12 +76,12 @@ var room_total_weights = 0
 var days = 1
 var steps_default = 30
 var steps = 30
-var candies = 10
-var candies_default = 10
-var keys = 31
-var keys_default = 31
-var dices = 100
-var dices_default = 100
+var candies = 0
+var candies_default = 0
+var keys = 0
+var keys_default = 0
+var dices = 5
+var dices_default = 5
 
 # preload
 const door_scene = preload("door.tscn")
