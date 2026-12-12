@@ -1,11 +1,12 @@
 [gd_scene format=3 uid="uid://dkmf2q0bdlj1k"]
 
-[ext_resource type="Script" uid="uid://ggcai01d3e17" path="res://scenes/room.gd" id="1_3e8lf"]
+[ext_resource type="Script" uid="uid://cjtd8fmuh2fkv" path="res://scenes/room_trees.gd" id="1_bv7tp"]
 [ext_resource type="PackedScene" uid="uid://recuaeph8s8d" path="res://assets/HolidayKit/tree-snow-a.glb" id="1_rsp8f"]
 [ext_resource type="PackedScene" uid="uid://bjrfahcivy2ik" path="res://assets/HolidayKit/tree-snow-b.glb" id="2_3e8lf"]
-[ext_resource type="Texture2D" uid="uid://bgrahxmanddwv" path="res://assets/room_icons/tree.png" id="2_aoftf"]
+[ext_resource type="PackedScene" uid="uid://cf1jsfp5yo6kx" path="res://assets/HolidayKit/snow-flat-large.glb" id="2_l7ac2"]
 [ext_resource type="PackedScene" uid="uid://dm7ijqguc1qe8" path="res://assets/HolidayKit/tree-snow-c.glb" id="3_aoftf"]
 [ext_resource type="Texture2D" uid="uid://b16ywxw0m1gb7" path="res://assets/painting/4_1_ar.png" id="6_aoftf"]
+[ext_resource type="PackedScene" uid="uid://cqu6um20didye" path="res://assets/MeshyAI/flower_pink.glb" id="6_l7ac2"]
 [ext_resource type="PackedScene" uid="uid://ddd6t2m8tx8uo" path="res://scenes/scroll.tscn" id="7_bv7tp"]
 [ext_resource type="Texture2D" uid="uid://b8837qbtmo5wh" path="res://assets/papers/piece_3.png" id="8_l7ac2"]
 
@@ -16,110 +17,162 @@ size = Vector3(0.8899536, 1, 3.8770142)
 size = Vector3(3.2387695, 1, 0.41064453)
 
 [node name="RoomTrees" type="Node3D" unique_id=92647697]
-script = ExtResource("1_3e8lf")
-room_name = "trees"
-image = ExtResource("2_aoftf")
+script = ExtResource("1_bv7tp")
 
 [node name="Ground" type="CSGBox3D" parent="." unique_id=136571297]
 size = Vector3(10, 1, 10)
 
-[node name="Trees" type="Node3D" parent="." unique_id=1217661644]
+[node name="Assets" type="Node3D" parent="." unique_id=1217661644]
 
-[node name="tree-snow-b3" parent="Trees" unique_id=149384742 instance=ExtResource("2_3e8lf")]
-transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -1.4398173, 0.5722225, 4.778218)
+[node name="Snow" type="Node3D" parent="Assets" unique_id=1581642826]
 
-[node name="tree-snow-a5" parent="Trees" unique_id=1283218055 instance=ExtResource("1_rsp8f")]
+[node name="snow-flat-large2" parent="Assets/Snow" unique_id=1306275708 instance=ExtResource("2_l7ac2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.24693775, 0.49714947, 0.057523847)
+
+[node name="snow-flat-large10" parent="Assets/Snow" unique_id=1038681536 instance=ExtResource("2_l7ac2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.1242564, 0.49714947, 0.057523847)
+
+[node name="snow-flat-large11" parent="Assets/Snow" unique_id=829533562 instance=ExtResource("2_l7ac2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.4101412, 0.49714947, 0.057523847)
+
+[node name="snow-flat-large8" parent="Assets/Snow" unique_id=1243385921 instance=ExtResource("2_l7ac2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.5454133, 0.49714947, 0.057523847)
+
+[node name="snow-flat-large9" parent="Assets/Snow" unique_id=720659720 instance=ExtResource("2_l7ac2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.331795, 0.49714947, 0.057523847)
+
+[node name="snow-flat-large3" parent="Assets/Snow" unique_id=1523604563 instance=ExtResource("2_l7ac2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.24693775, 0.49714947, -1.7526594)
+
+[node name="snow-flat-large4" parent="Assets/Snow" unique_id=1705966549 instance=ExtResource("2_l7ac2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.24693775, 0.49714947, 3.6097484)
+
+[node name="snow-flat-large5" parent="Assets/Snow" unique_id=26685261 instance=ExtResource("2_l7ac2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.24693775, 0.49714947, 1.799565)
+
+[node name="snow-flat-large6" parent="Assets/Snow" unique_id=424105216 instance=ExtResource("2_l7ac2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.24693775, 0.49714947, -2.116293)
+
+[node name="snow-flat-large7" parent="Assets/Snow" unique_id=1829345017 instance=ExtResource("2_l7ac2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.24693775, 0.49714947, -3.9264765)
+
+[node name="Melted" type="Node3D" parent="Assets" unique_id=1097494885]
+
+[node name="flower_pink" parent="Assets/Melted" unique_id=1583198815 instance=ExtResource("6_l7ac2")]
+transform = Transform3D(0.3, 0, 0, 0, 0.3, 0, 0, 0, 0.3, -0.024973273, 0.7749995, -0.1173546)
+
+[node name="flower_pink5" parent="Assets/Melted" unique_id=1186440163 instance=ExtResource("6_l7ac2")]
+transform = Transform3D(0.3, 0, 0, 0, 0.3, 0, 0, 0, 0.3, -0.43477178, 0.7749995, -1.0494323)
+
+[node name="flower_pink6" parent="Assets/Melted" unique_id=928570501 instance=ExtResource("6_l7ac2")]
+transform = Transform3D(0.29067752, -3.1124564e-05, -0.074206226, 1.7598646e-05, 0.29999998, -5.689329e-05, 0.074206226, 5.0772236e-05, 0.29067752, 0.10319066, 0.7749995, -2.6171143)
+
+[node name="flower_pink2" parent="Assets/Melted" unique_id=295899822 instance=ExtResource("6_l7ac2")]
+transform = Transform3D(0.28868535, 0, -0.08161353, 0, 0.29999998, 0, 0.08161353, 0, 0.28868535, -0.35551757, 0.7749995, 0.85874844)
+
+[node name="flower_pink3" parent="Assets/Melted" unique_id=774359107 instance=ExtResource("6_l7ac2")]
+transform = Transform3D(0.20757489, 0, 0.21659328, 0, 0.29999998, 0, -0.21659328, 0, 0.20757489, 0.15464222, 0.7749995, 1.9197204)
+
+[node name="flower_pink4" parent="Assets/Melted" unique_id=272176148 instance=ExtResource("6_l7ac2")]
+transform = Transform3D(0.28252402, 0, -0.10089685, 0, 0.29999998, 0, 0.10089685, 0, 0.28252402, -0.29396808, 0.7749995, 3.334637)
+
+[node name="Trees" type="Node3D" parent="Assets" unique_id=1343996271]
+
+[node name="tree-snow-a5" parent="Assets/Trees" unique_id=1283218055 instance=ExtResource("1_rsp8f")]
 transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -1.406228, 0.44840944, 3.549044)
 
-[node name="tree-snow-b4" parent="Trees" unique_id=877904562 instance=ExtResource("2_3e8lf")]
+[node name="tree-snow-b4" parent="Assets/Trees" unique_id=877904562 instance=ExtResource("2_3e8lf")]
 transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -1.4544463, 0.40977246, 2.3203697)
 
-[node name="tree-snow-c2" parent="Trees" unique_id=665969864 instance=ExtResource("3_aoftf")]
+[node name="tree-snow-c2" parent="Assets/Trees" unique_id=665969864 instance=ExtResource("3_aoftf")]
 transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -1.3951184, 0.44864142, 1.27882)
 
-[node name="tree-snow-b5" parent="Trees" unique_id=616160586 instance=ExtResource("2_3e8lf")]
+[node name="tree-snow-b5" parent="Assets/Trees" unique_id=616160586 instance=ExtResource("2_3e8lf")]
 transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 1.30433, 0.5722225, 4.778218)
 
-[node name="tree-snow-a6" parent="Trees" unique_id=1922761847 instance=ExtResource("1_rsp8f")]
+[node name="tree-snow-a6" parent="Assets/Trees" unique_id=1922761847 instance=ExtResource("1_rsp8f")]
 transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 1.3379194, 0.44840944, 3.549044)
 
-[node name="tree-snow-b6" parent="Trees" unique_id=1780392366 instance=ExtResource("2_3e8lf")]
+[node name="tree-snow-b6" parent="Assets/Trees" unique_id=1780392366 instance=ExtResource("2_3e8lf")]
 transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 1.289701, 0.40977246, 2.3203697)
 
-[node name="tree-snow-c3" parent="Trees" unique_id=2122096469 instance=ExtResource("3_aoftf")]
+[node name="tree-snow-c3" parent="Assets/Trees" unique_id=2122096469 instance=ExtResource("3_aoftf")]
 transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 1.349029, 0.44864142, 1.27882)
 
-[node name="tree-snow-b7" parent="Trees" unique_id=541382442 instance=ExtResource("2_3e8lf")]
+[node name="tree-snow-b7" parent="Assets/Trees" unique_id=541382442 instance=ExtResource("2_3e8lf")]
 transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 1.30433, 0.5722225, 4.778218)
 
-[node name="tree-snow-a7" parent="Trees" unique_id=632927856 instance=ExtResource("1_rsp8f")]
+[node name="tree-snow-a7" parent="Assets/Trees" unique_id=632927856 instance=ExtResource("1_rsp8f")]
 transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 1.3379194, 0.44840944, 3.549044)
 
-[node name="tree-snow-b8" parent="Trees" unique_id=1459198302 instance=ExtResource("2_3e8lf")]
+[node name="tree-snow-b8" parent="Assets/Trees" unique_id=1459198302 instance=ExtResource("2_3e8lf")]
 transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 1.289701, 0.40977246, 2.3203697)
 
-[node name="tree-snow-c4" parent="Trees" unique_id=962158296 instance=ExtResource("3_aoftf")]
+[node name="tree-snow-c4" parent="Assets/Trees" unique_id=962158296 instance=ExtResource("3_aoftf")]
 transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 1.349029, 0.44864142, 1.27882)
 
-[node name="tree-snow-b9" parent="Trees" unique_id=969410106 instance=ExtResource("2_3e8lf")]
+[node name="tree-snow-b9" parent="Assets/Trees" unique_id=969410106 instance=ExtResource("2_3e8lf")]
 transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 1.30433, 0.5722225, -1.0011048)
 
-[node name="tree-snow-a8" parent="Trees" unique_id=753018632 instance=ExtResource("1_rsp8f")]
+[node name="tree-snow-a8" parent="Assets/Trees" unique_id=753018632 instance=ExtResource("1_rsp8f")]
 transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 1.3379194, 0.44840944, -2.2302787)
 
-[node name="tree-snow-b10" parent="Trees" unique_id=627687821 instance=ExtResource("2_3e8lf")]
+[node name="tree-snow-b10" parent="Assets/Trees" unique_id=627687821 instance=ExtResource("2_3e8lf")]
 transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 1.289701, 0.40977246, -3.458953)
 
-[node name="tree-snow-c5" parent="Trees" unique_id=668337394 instance=ExtResource("3_aoftf")]
+[node name="tree-snow-c5" parent="Assets/Trees" unique_id=668337394 instance=ExtResource("3_aoftf")]
 transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 1.349029, 0.44864142, -4.5005026)
 
-[node name="tree-snow-b11" parent="Trees" unique_id=2075824357 instance=ExtResource("2_3e8lf")]
+[node name="tree-snow-b11" parent="Assets/Trees" unique_id=2075824357 instance=ExtResource("2_3e8lf")]
 transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -1.4224976, 0.5722225, -1.0011048)
 
-[node name="tree-snow-a9" parent="Trees" unique_id=2042041435 instance=ExtResource("1_rsp8f")]
+[node name="tree-snow-a9" parent="Assets/Trees" unique_id=2042041435 instance=ExtResource("1_rsp8f")]
 transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -1.3889083, 0.44840944, -2.2302787)
 
-[node name="tree-snow-b12" parent="Trees" unique_id=1469881581 instance=ExtResource("2_3e8lf")]
+[node name="tree-snow-b12" parent="Assets/Trees" unique_id=1469881581 instance=ExtResource("2_3e8lf")]
 transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -1.4371266, 0.40977246, -3.458953)
 
-[node name="tree-snow-c6" parent="Trees" unique_id=1768061568 instance=ExtResource("3_aoftf")]
+[node name="tree-snow-c6" parent="Assets/Trees" unique_id=1768061568 instance=ExtResource("3_aoftf")]
 transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -1.3777987, 0.44864142, -4.5005026)
 
-[node name="tree-snow-b13" parent="Trees" unique_id=1645885589 instance=ExtResource("2_3e8lf")]
+[node name="tree-snow-b13" parent="Assets/Trees" unique_id=1645885589 instance=ExtResource("2_3e8lf")]
 transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 2.4482546, 0.5722225, 1.2626569)
 
-[node name="tree-snow-a10" parent="Trees" unique_id=1781008045 instance=ExtResource("1_rsp8f")]
+[node name="tree-snow-a10" parent="Assets/Trees" unique_id=1781008045 instance=ExtResource("1_rsp8f")]
 transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 3.491045, 0.44840944, 1.342639)
 
-[node name="tree-snow-c7" parent="Trees" unique_id=1005432018 instance=ExtResource("3_aoftf")]
+[node name="tree-snow-c7" parent="Assets/Trees" unique_id=1005432018 instance=ExtResource("3_aoftf")]
 transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 4.436626, 0.44864142, 1.3258862)
 
-[node name="tree-snow-b14" parent="Trees" unique_id=1770256606 instance=ExtResource("2_3e8lf")]
+[node name="tree-snow-b14" parent="Assets/Trees" unique_id=1770256606 instance=ExtResource("2_3e8lf")]
 transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -4.349479, 0.5722225, -1.2110713)
 
-[node name="tree-snow-a11" parent="Trees" unique_id=1475848899 instance=ExtResource("1_rsp8f")]
+[node name="tree-snow-a11" parent="Assets/Trees" unique_id=1475848899 instance=ExtResource("1_rsp8f")]
 transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -3.3066888, 0.44840944, -1.1310892)
 
-[node name="tree-snow-c8" parent="Trees" unique_id=2105878599 instance=ExtResource("3_aoftf")]
+[node name="tree-snow-c8" parent="Assets/Trees" unique_id=2105878599 instance=ExtResource("3_aoftf")]
 transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -2.3611078, 0.44864142, -1.1478419)
 
-[node name="tree-snow-b15" parent="Trees" unique_id=1265701038 instance=ExtResource("2_3e8lf")]
+[node name="tree-snow-b15" parent="Assets/Trees" unique_id=1265701038 instance=ExtResource("2_3e8lf")]
 transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -4.349479, 0.5722225, 1.2492373)
 
-[node name="tree-snow-a12" parent="Trees" unique_id=1734373316 instance=ExtResource("1_rsp8f")]
+[node name="tree-snow-a12" parent="Assets/Trees" unique_id=1734373316 instance=ExtResource("1_rsp8f")]
 transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -3.3066888, 0.44840944, 1.3292193)
 
-[node name="tree-snow-c9" parent="Trees" unique_id=1784890427 instance=ExtResource("3_aoftf")]
+[node name="tree-snow-c9" parent="Assets/Trees" unique_id=1784890427 instance=ExtResource("3_aoftf")]
 transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -2.3611078, 0.44864142, 1.3124666)
 
-[node name="tree-snow-b16" parent="Trees" unique_id=1963907832 instance=ExtResource("2_3e8lf")]
+[node name="tree-snow-b16" parent="Assets/Trees" unique_id=1963907832 instance=ExtResource("2_3e8lf")]
 transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 2.4635925, 0.5722225, -0.9681392)
 
-[node name="tree-snow-a13" parent="Trees" unique_id=1259627649 instance=ExtResource("1_rsp8f")]
+[node name="tree-snow-a13" parent="Assets/Trees" unique_id=1259627649 instance=ExtResource("1_rsp8f")]
 transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 3.506383, 0.44840944, -0.8881571)
 
-[node name="tree-snow-c10" parent="Trees" unique_id=614919487 instance=ExtResource("3_aoftf")]
+[node name="tree-snow-c10" parent="Assets/Trees" unique_id=614919487 instance=ExtResource("3_aoftf")]
 transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 4.451964, 0.44864142, -0.90490985)
+
+[node name="tree-snow-b3" parent="Assets/Trees" unique_id=149384742 instance=ExtResource("2_3e8lf")]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -1.4398173, 0.5722225, 4.778218)
 
 [node name="StaticBody3D5" type="StaticBody3D" parent="." unique_id=1934035504]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.3947668, 0.7308445, -2.9980457)
@@ -177,6 +230,11 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.8759987, 0, -1.1480634)
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.11779046, 0.9739201, 0.31286657)
 shape = SubResource("BoxShape3D_aoftf")
 
+[node name="Scroll" parent="." unique_id=1912316633 groups=["room_reverse"] instance=ExtResource("7_bv7tp")]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 0, 4.9, 0)
+paper_piece = 2
+scroll = ExtResource("8_l7ac2")
+
 [node name="Painting1" type="Sprite3D" parent="." unique_id=1673258016]
 transform = Transform3D(-2.1855695e-09, 0, 0.05, 0, 0.05, 0, -0.05, 0, -2.1855695e-09, 4.8934264, 1.5200136, 3.358394)
 texture = ExtResource("6_aoftf")
@@ -184,8 +242,3 @@ texture = ExtResource("6_aoftf")
 [node name="Painting2" type="Sprite3D" parent="." unique_id=1360233935]
 transform = Transform3D(-2.1855695e-09, 0, 0.05, 0, 0.05, 0, -0.05, 0, -2.1855695e-09, 4.8934264, 1.5200136, -3.053726)
 texture = ExtResource("6_aoftf")
-
-[node name="Scroll" parent="." unique_id=1912316633 groups=["room_reverse"] instance=ExtResource("7_bv7tp")]
-transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 0, 4.9, 0)
-paper_piece = 2
-scroll = ExtResource("8_l7ac2")
