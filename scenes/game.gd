@@ -73,12 +73,12 @@ var room_total_weights = 0
 
 # resources
 var days = 1
-var steps_default = 20
-var steps = 20
+var steps_default = 30
+var steps = 30
 var candies = 10
 var candies_default = 10
-var keys = 3
-var keys_default = 3
+var keys = 31
+var keys_default = 31
 var dices = 100
 var dices_default = 100
 
@@ -228,6 +228,13 @@ func spawn_room(place: Vector2, room: Room, entry_direction: Room.EntryDirection
 	var rooms_to_draw = rooms.values()
 	rooms_to_draw.append(room_start)
 	blueprint_ui.draw_rooms(rooms_to_draw)
+	
+	var r_nr = 0
+	for room_name in rooms:
+		if rooms[room_name].spawned():
+			r_nr = r_nr + 1
+	if r_nr == 24:
+		tarot_ui.new_tarot(12)
 
 	for door in get_tree().get_nodes_in_group("door"):
 		door.on_room_spawn(rooms.values())

@@ -7,6 +7,7 @@
 [ext_resource type="PackedScene" uid="uid://dy28b8yy4b0nv" path="res://scenes/lock6.tscn" id="3_pnwbl"]
 [ext_resource type="Texture2D" uid="uid://br4gp5enpulih" path="res://assets/painting/1_1_alap.png" id="4_b1c24"]
 [ext_resource type="PackedScene" uid="uid://bpm4fiuf77kxl" path="res://scenes/tarot.tscn" id="5_tihxb"]
+[ext_resource type="PackedScene" uid="uid://ci4atq7uiwj2h" path="res://scenes/dice.tscn" id="8_a4rj8"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_a4rj8"]
 albedo_texture = ExtResource("2_g6lem")
@@ -93,3 +94,9 @@ texture = ExtResource("4_b1c24")
 [node name="Painting2" type="Sprite3D" parent="." unique_id=1272137444]
 transform = Transform3D(-2.1855695e-09, 0, 0.05, 0, 0.05, 0, -0.05, 0, -2.1855695e-09, 4.8946815, 1.9422593, -2.8880794)
 texture = ExtResource("4_b1c24")
+
+[node name="Dice" parent="." unique_id=939750161 instance=ExtResource("8_a4rj8")]
+transform = Transform3D(0.9999092, 0, 0.013473534, 0, 1, 0, -0.013473534, 0, 0.9999092, -0.8305535, 1.6933322, 0)
+
+[node name="Dice2" parent="." unique_id=122323219 instance=ExtResource("8_a4rj8")]
+transform = Transform3D(0.9999092, 0, 0.013473534, 0, 1, 0, -0.013473534, 0, 0.9999092, 1.5420009, 1.7229156, -1.8767588)
