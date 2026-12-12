@@ -26,3 +26,7 @@ func reset():
 	super.reset()
 	melted.visible = false
 	snow.visible = true
+	
+	for item in melted.get_children():
+		if item is Interactable:
+			item.disable()

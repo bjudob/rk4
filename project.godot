@@ -14,6 +14,8 @@ config/name="rk4"
 run/main_scene="uid://cuwxn1ghfgdgf"
 config/features=PackedStringArray("4.6", "Forward Plus")
 run/max_fps=60
+boot_splash/image="uid://dshv250itsmue"
+config/icon="uid://dshv250itsmue"
 
 [display]
 

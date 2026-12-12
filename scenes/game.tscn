@@ -1026,8 +1026,8 @@ room_name = "piros_gomb"
 room_color = 1
 wall_type = 7
 image = ExtResource("22_7ixpq")
-rarity = 5
-candy_cost = 1
+rarity = 10
+candy_cost = 0
 manual_tarot_unlock = true
 
 [node name="RoomReverse" parent="Rooms" unique_id=368277754 instance=ExtResource("35_02fa5")]
@@ -1198,7 +1198,7 @@ candy_cost = 1
 
 [node name="RoomWorkshop" parent="Rooms" unique_id=1601642086 instance=ExtResource("20_37s47")]
 image = ExtResource("51_66xif")
-rarity = 1
+rarity = 10
 
 [node name="RoomCasino" parent="Rooms" unique_id=1401387191 instance=ExtResource("61_l6q63")]
 room_name = "kaszino"
@@ -1707,7 +1707,7 @@ number = 21
 transform = Transform3D(-2.550943e-07, -1.393747, 5.835878, -6.092261e-08, 5.835878, 1.393747, -6, 0, -2.6226832e-07, -21.366518, -32.24942, 0.926033)
 
 [node name="blue_crown" parent="Underground" unique_id=1843606869 instance=ExtResource("97_x8trd")]
-transform = Transform3D(-3.059797e-08, 0, 0.7, 0, 0.7, 0, -0.7, 0, -3.059797e-08, 9.538951, -36.06906, 1.8796744)
+transform = Transform3D(-3.059797e-08, 0, 0.7, 0, 0.7, 0, -0.7, 0, -3.059797e-08, 9.424914, -36.086212, 1.8796744)
 visible = false
 
 [node name="Labyrinth" type="Node3D" parent="." unique_id=1374156131]

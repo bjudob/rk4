@@ -20,9 +20,10 @@
 [ext_resource type="PackedScene" uid="uid://brljfq6k8wh6q" path="res://scenes/candy.tscn" id="18_dcox2"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_1c2tc"]
-size = Vector3(1, 1.2459717, 1)
+size = Vector3(1, 1.2459717, 1.0908203)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_dcox2"]
+size = Vector3(1, 1, 0.78466797)
 
 [node name="RoomGingerbread" type="Node3D" unique_id=459795753]
 script = ExtResource("1_e0e7r")
@@ -76,7 +77,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.61547256, 0.454072, 0.98708
 [node name="StaticBody3D" type="StaticBody3D" parent="Assets/gingerbread_house2" unique_id=1792373509]
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Assets/gingerbread_house2/StaticBody3D" unique_id=1172615491]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.12298584, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.12298584, -0.045410156)
 shape = SubResource("BoxShape3D_1c2tc")
 
 [node name="gingerbread_house_decorated2" parent="Assets" unique_id=1302489185 instance=ExtResource("3_s3ewa")]
@@ -85,7 +86,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.2299564, 0.50965977, -0.70
 [node name="StaticBody3D" type="StaticBody3D" parent="Assets/gingerbread_house_decorated2" unique_id=1748193819]
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Assets/gingerbread_house_decorated2/StaticBody3D" unique_id=1912648445]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.31340396, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.31340396, -0.107666016)
 shape = SubResource("BoxShape3D_dcox2")
 
 [node name="gingerbread_man2" parent="Assets" unique_id=2124394280 instance=ExtResource("4_gdk4i")]
@@ -137,4 +138,4 @@ solution = "5 6 3 7 "
 transform = Transform3D(1, 0, 0, 0, 0.9988964, -0.046966977, 0, 0.046966977, 0.9988964, 0.66874886, 0.7107841, 1.53498)
 
 [node name="Candy2" parent="." unique_id=103946054 instance=ExtResource("18_dcox2")]
-transform = Transform3D(1, 0, 0, 0, 0.9988964, -0.046966977, 0, 0.046966977, 0.9988964, -1.3507326, 0.96360385, -0.4948439)
+transform = Transform3D(1, 0, 0, 0, 0.9988964, -0.046966977, 0, 0.046966977, 0.9988964, -1.3507326, 0.96360385, -0.24749994)
