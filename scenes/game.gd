@@ -40,6 +40,7 @@ var player_starting_pos
 @onready var room_luxury = $Rooms/RoomLuxury
 @onready var room_math_1 = $Rooms/RoomMath1
 @onready var room_math_2 = $Rooms/RoomMath2
+@onready var room_garage = $Rooms/RoomGarage
 
 const save_file_path = "user://rk.json"
 var save_data = {
@@ -115,6 +116,7 @@ func _ready() -> void:
 		room_luxury.room_name: room_luxury,
 		room_math_1.room_name: room_math_1,
 		room_math_2.room_name: room_math_2,
+		room_garage.room_name: room_garage,
 	}
 	for room_name in rooms:
 		room_total_weights = room_total_weights + rooms[room_name].rarity
@@ -272,8 +274,8 @@ func load_save():
 	room_kings_bed.solve_lock(save_d.room_kings_bed_lock)
 	room_plush.solve_lock(save_d.room_plush_lock)
 	room_train.solve_lock(save_d.room_train_lock)
-	room_math_1.solve_lock(save_d.room_math_1)
-	room_math_2.solve_lock(save_d.room_math_2)
+	room_math_1.solve_lock(save_d.room_math_1_lock)
+	room_math_2.solve_lock(save_d.room_math_2_lock)
 	room_luxury.draft(save_d.room_luxury_drafted)
 
 func start(load_save: bool):

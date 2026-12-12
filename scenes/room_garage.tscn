@@ -1,0 +1,98 @@
+[gd_scene format=3 uid="uid://cvexjxn1scdnn"]
+
+[ext_resource type="Script" uid="uid://ggcai01d3e17" path="res://scenes/room.gd" id="1_pkmas"]
+[ext_resource type="PackedScene" uid="uid://dnmm71wqh7xxy" path="res://assets/MeshyAI/sleigh.glb" id="2_1np6t"]
+[ext_resource type="Texture2D" uid="uid://c8hhyyadco1k6" path="res://assets/boudoir/garage_floor.png" id="2_2pc7s"]
+[ext_resource type="PackedScene" uid="uid://bdhxh70p3v1do" path="res://assets/MeshyAI/szanko.glb" id="3_ix6vi"]
+[ext_resource type="PackedScene" uid="uid://ddiko4v6y4erl" path="res://assets/Fantasy/Workbench.gltf" id="4_3ynq7"]
+[ext_resource type="PackedScene" uid="uid://b5d1nqyp7xvxj" path="res://assets/MeshyAI/workbench.glb" id="5_rnblw"]
+[ext_resource type="PackedScene" uid="uid://od26d7oexi23" path="res://assets/Fantasy/Workbench_Drawers.gltf" id="6_2pc7s"]
+[ext_resource type="PackedScene" uid="uid://2v8a7rqsi7dk" path="res://scenes/key.tscn" id="8_lueir"]
+[ext_resource type="Texture2D" uid="uid://br4gp5enpulih" path="res://assets/painting/1_1_alap.png" id="9_lueir"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_0q57g"]
+albedo_texture = ExtResource("2_2pc7s")
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_tdwa6"]
+size = Vector3(1.4136963, 0.49365234, 0.77301025)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_lueir"]
+size = Vector3(1, 1, 2.2939453)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_0q57g"]
+size = Vector3(1.6425171, 1, 1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_lyc7u"]
+size = Vector3(1.762207, 0.5102539, 1)
+
+[node name="RoomGarage" type="Node3D" unique_id=1405944246]
+script = ExtResource("1_pkmas")
+
+[node name="Ground" type="CSGBox3D" parent="." unique_id=1902562273]
+material_override = SubResource("StandardMaterial3D_0q57g")
+size = Vector3(10, 1, 10)
+
+[node name="sleigh" parent="." unique_id=1859948189 instance=ExtResource("2_1np6t")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -0.0019659996, 1.3000228, 0.5877824)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="sleigh" unique_id=853369556]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="sleigh/StaticBody3D" unique_id=916265270]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.012023926, -0.25317383, -0.04360962)
+shape = SubResource("BoxShape3D_tdwa6")
+
+[node name="szanko" parent="." unique_id=967535289 instance=ExtResource("3_ix6vi")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.2749863, 1.1134589, -3.4370527)
+
+[node name="szanko2" parent="." unique_id=1956688670 instance=ExtResource("3_ix6vi")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.2749863, 1.1134589, -2.3717692)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="szanko2" unique_id=913781819]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="szanko2/StaticBody3D" unique_id=1715695704]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.64697266)
+shape = SubResource("BoxShape3D_lueir")
+
+[node name="Workbench2" parent="." unique_id=62376842 instance=ExtResource("4_3ynq7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.13277286, 0.4640782, -3.6175528)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Workbench2" unique_id=1759207785]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Workbench2/StaticBody3D" unique_id=1500308129]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.118255615, 0, 0)
+shape = SubResource("BoxShape3D_0q57g")
+
+[node name="workbench" parent="." unique_id=301099213 instance=ExtResource("5_rnblw")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.0627522, 1.405905, -3.2439084)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="workbench" unique_id=179107354]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="workbench/StaticBody3D" unique_id=210054432]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.028564453, -0.24487305, 0)
+shape = SubResource("BoxShape3D_lyc7u")
+
+[node name="Workbench_Drawers2" parent="." unique_id=538034402 instance=ExtResource("6_2pc7s")]
+transform = Transform3D(-8.742278e-08, 0, -2, 0, 2, 0, 2, 0, -8.742278e-08, 3.9206538, -1.275652, -1.7371407)
+
+[node name="Workbench_Drawers3" parent="." unique_id=1846399727 instance=ExtResource("6_2pc7s")]
+transform = Transform3D(-8.742278e-08, 0, -2, 0, 2, 0, 2, 0, -8.742278e-08, 3.9206538, -1.275652, -0.796866)
+
+[node name="Workbench_Drawers4" parent="." unique_id=1506659442 instance=ExtResource("6_2pc7s")]
+transform = Transform3D(-8.742278e-08, 0, -2, 0, 2, 0, 2, 0, -8.742278e-08, 3.9206538, -1.275652, 0.14660138)
+
+[node name="Key" parent="." unique_id=1194844630 instance=ExtResource("8_lueir")]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 2.6819482, 1.4730257, -3.12883)
+
+[node name="Key2" parent="." unique_id=2003831135 instance=ExtResource("8_lueir")]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 2.9191053, 1.4730257, -3.12883)
+
+[node name="Key3" parent="." unique_id=308785781 instance=ExtResource("8_lueir")]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 3.139427, 1.4730257, -3.12883)
+
+[node name="Painting1" type="Sprite3D" parent="." unique_id=431226057]
+transform = Transform3D(-2.1855695e-09, 0, 0.05, 0, 0.05, 0, -0.05, 0, -2.1855695e-09, 4.834611, 1.3435037, -0.2087876)
+texture = ExtResource("9_lueir")
+
+[node name="Painting2" type="Sprite3D" parent="." unique_id=1123330436]
+transform = Transform3D(-2.1855695e-09, 0, 0.05, 0, 0.05, 0, -0.05, 0, -2.1855695e-09, 4.834611, 1.3435037, 0.7267946)
+texture = ExtResource("9_lueir")
