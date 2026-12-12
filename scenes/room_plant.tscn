@@ -8,8 +8,7 @@
 [ext_resource type="PackedScene" uid="uid://cfis8f02bw0yq" path="res://assets/plants/plant_4.glb" id="6_kq1n3"]
 [ext_resource type="PackedScene" uid="uid://bqewx4eknb5qg" path="res://assets/plants/plant_hanging.glb" id="7_wux16"]
 [ext_resource type="PackedScene" uid="uid://c6ehh2yy70w6g" path="res://assets/plants/plant_purple.glb" id="8_mef8m"]
-[ext_resource type="PackedScene" uid="uid://ddd6t2m8tx8uo" path="res://scenes/scroll.tscn" id="9_lff45"]
-[ext_resource type="Texture2D" uid="uid://b4lwf0idcnv8" path="res://assets/music_puzzle/folk_3.png" id="10_nvd1o"]
+[ext_resource type="Texture2D" uid="uid://br4gp5enpulih" path="res://assets/painting/1_1_alap.png" id="11_nvd1o"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_gi2np"]
 albedo_texture = ExtResource("2_qbj27")
@@ -43,7 +42,28 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.813072, 1.3138843, 0.346681
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.1304793, 1.416574, -2.559421)
 
 [node name="plant_hanging" parent="." unique_id=772715741 instance=ExtResource("7_wux16")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.2615614, 3.4536052, 1.4675975)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.279165, 3.4536052, 2.7877545)
+
+[node name="plant_hanging2" parent="." unique_id=1313192196 instance=ExtResource("7_wux16")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.279165, 3.4536052, 1.256695)
+
+[node name="plant_hanging3" parent="." unique_id=1375932861 instance=ExtResource("7_wux16")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.279165, 3.4536052, 0.0028324127)
+
+[node name="plant_hanging4" parent="." unique_id=1106992864 instance=ExtResource("7_wux16")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.279165, 3.4536052, -1.5514166)
+
+[node name="plant_hanging5" parent="." unique_id=1240415732 instance=ExtResource("7_wux16")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.4985514, 3.4536052, 2.7877545)
+
+[node name="plant_hanging6" parent="." unique_id=292314814 instance=ExtResource("7_wux16")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.4985514, 3.4536052, 1.256695)
+
+[node name="plant_hanging7" parent="." unique_id=709292856 instance=ExtResource("7_wux16")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.4985514, 3.4536052, 0.0028324127)
+
+[node name="plant_hanging8" parent="." unique_id=1884995498 instance=ExtResource("7_wux16")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.4985514, 3.4536052, -1.5514166)
 
 [node name="plant_purple" parent="." unique_id=1164710332 instance=ExtResource("8_mef8m")]
 transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -0.24507356, 1.8285298, 0.21611118)
@@ -54,6 +74,10 @@ transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -0.24507356, 1.8285298,
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.04351811, 0, -0.012939453)
 shape = SubResource("BoxShape3D_yaopt")
 
-[node name="Scroll" parent="." unique_id=1912316633 instance=ExtResource("9_lff45")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.02119863, 0.89265287, -2.5991025)
-scroll = ExtResource("10_nvd1o")
+[node name="Painting1" type="Sprite3D" parent="." unique_id=1817224619]
+transform = Transform3D(-2.1855695e-09, 0, 0.05, 0, 0.05, 0, -0.05, 0, -2.1855695e-09, -4.807006, 2.161802, 0)
+texture = ExtResource("11_nvd1o")
+
+[node name="Painting2" type="Sprite3D" parent="." unique_id=577829981]
+transform = Transform3D(-2.1855695e-09, 0, 0.05, 0, 0.05, 0, -0.05, 0, -2.1855695e-09, -4.807006, 2.161802, -0.80653095)
+texture = ExtResource("11_nvd1o")

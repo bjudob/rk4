@@ -41,6 +41,7 @@ var player_starting_pos
 @onready var room_math_1 = $Rooms/RoomMath1
 @onready var room_math_2 = $Rooms/RoomMath2
 @onready var room_garage = $Rooms/RoomGarage
+@onready var room_plant = $Rooms/RoomPlant
 
 const save_file_path = "user://rk.json"
 var save_data = {
@@ -120,6 +121,7 @@ func _ready() -> void:
 		room_math_1.room_name: room_math_1,
 		room_math_2.room_name: room_math_2,
 		room_garage.room_name: room_garage,
+		room_plant.room_name: room_plant,
 	}
 	for room_name in rooms:
 		room_total_weights = room_total_weights + rooms[room_name].rarity

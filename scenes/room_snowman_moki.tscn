@@ -8,8 +8,11 @@
 [ext_resource type="PackedScene" uid="uid://recuaeph8s8d" path="res://assets/HolidayKit/tree-snow-a.glb" id="5_k50gh"]
 [ext_resource type="PackedScene" uid="uid://d3icyyl36o3py" path="res://assets/MeshyAI/carrot.glb" id="5_miv3h"]
 [ext_resource type="PackedScene" uid="uid://cwdxgh4suadmc" path="res://assets/Christmas/snowball_pile.gltf" id="8_kmbtt"]
+[ext_resource type="PackedScene" uid="uid://ddd6t2m8tx8uo" path="res://scenes/scroll.tscn" id="8_wlckc"]
 [ext_resource type="PackedScene" uid="uid://cf1jsfp5yo6kx" path="res://assets/HolidayKit/snow-flat-large.glb" id="9_1yij1"]
+[ext_resource type="Texture2D" uid="uid://b4lwf0idcnv8" path="res://assets/music_puzzle/folk_3.png" id="9_hdb78"]
 [ext_resource type="Texture2D" uid="uid://br4gp5enpulih" path="res://assets/painting/1_1_alap.png" id="10_kmbtt"]
+[ext_resource type="PackedScene" uid="uid://brljfq6k8wh6q" path="res://scenes/candy.tscn" id="13_hdb78"]
 
 [node name="RoomSnowmanMoki" type="Node3D" unique_id=1419968938]
 script = ExtResource("1_kmbtt")
@@ -58,6 +61,10 @@ transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 3.554472, 0.28799605, -
 [node name="snowball_pile2" parent="Assets/Melted" unique_id=1907791694 instance=ExtResource("8_kmbtt")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5689259, 0, 1.3112698)
 
+[node name="Scroll" parent="Assets/Melted" unique_id=1912316633 instance=ExtResource("8_wlckc")]
+transform = Transform3D(-0.24423377, 0.8346364, -0.49369213, 0.37009063, 0.5508013, 0.74809813, 0.89631623, 0, -0.4434154, -1.2319763, 0.6664643, 1.1642855)
+scroll = ExtResource("9_hdb78")
+
 [node name="Snow" type="Node3D" parent="Assets" unique_id=1431699098]
 
 [node name="moki" parent="Assets/Snow" unique_id=1170079293 instance=ExtResource("4_jaois")]
@@ -97,3 +104,6 @@ texture = ExtResource("10_kmbtt")
 [node name="Painting2" type="Sprite3D" parent="." unique_id=911626857]
 transform = Transform3D(0.05, 0, 0, 0, 0.05, 0, 0, 0, 0.05, -2.4387972, 1.6385659, -4.9199142)
 texture = ExtResource("10_kmbtt")
+
+[node name="Candy" parent="." unique_id=2147321871 instance=ExtResource("13_hdb78")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.055125117, 1.5151061, 0.75104344)

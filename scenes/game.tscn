@@ -1197,13 +1197,13 @@ rarity = 10
 room_name = "garazs"
 wall_type = 5
 image = ExtResource("80_nbjts")
-rarity = 100
+rarity = 15
 
 [node name="RoomPlant" parent="Rooms" unique_id=455199285 instance=ExtResource("81_i1hsc")]
 room_name = "noveny_szoba"
 wall_type = 2
 image = ExtResource("82_ounyb")
-rarity = 10
+rarity = 15
 
 [node name="Walls" type="Node3D" parent="." unique_id=1946072825]
 
