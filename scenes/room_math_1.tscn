@@ -1,12 +1,16 @@
 [gd_scene format=3 uid="uid://b0bwttiuf06ia"]
 
 [ext_resource type="Script" uid="uid://ggcai01d3e17" path="res://scenes/room.gd" id="1_ifmge"]
+[ext_resource type="Texture2D" uid="uid://bcg8hobowjks4" path="res://assets/floors/floor_carpet_blue.png" id="2_dup5e"]
 [ext_resource type="PackedScene" uid="uid://c2ncjqlxb87s4" path="res://assets/MeshyAI/matek_1.glb" id="2_nnnsf"]
 [ext_resource type="PackedScene" uid="uid://uddutjg8aryb" path="res://assets/MeshyAI/school_desk.glb" id="3_ei6e6"]
 [ext_resource type="PackedScene" uid="uid://ci4atq7uiwj2h" path="res://scenes/dice.tscn" id="4_5wcoi"]
 [ext_resource type="PackedScene" uid="uid://wgkwmiacqwlu" path="res://scenes/lock.tscn" id="5_nnnsf"]
 [ext_resource type="Texture2D" uid="uid://br4gp5enpulih" path="res://assets/painting/1_1_alap.png" id="6_ei6e6"]
 [ext_resource type="PackedScene" uid="uid://bpm4fiuf77kxl" path="res://scenes/tarot.tscn" id="7_5wcoi"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_5a503"]
+albedo_texture = ExtResource("2_dup5e")
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_dup5e"]
 size = Vector3(1.1950684, 0.921875, 1.1508789)
@@ -15,6 +19,7 @@ size = Vector3(1.1950684, 0.921875, 1.1508789)
 script = ExtResource("1_ifmge")
 
 [node name="Ground" type="CSGBox3D" parent="." unique_id=661270590]
+material_override = SubResource("StandardMaterial3D_5a503")
 size = Vector3(10, 1, 10)
 
 [node name="matek_1" parent="." unique_id=2106179304 instance=ExtResource("2_nnnsf")]

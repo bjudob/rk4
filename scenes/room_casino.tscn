@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://ggcai01d3e17" path="res://scenes/room.gd" id="1_gy816"]
 [ext_resource type="Script" uid="uid://c2rgcpxewng08" path="res://scenes/slot_machine.gd" id="2_7oyt4"]
 [ext_resource type="PackedScene" uid="uid://dxb88wnlq5h83" path="res://assets/MeshyAI/slot_machine.glb" id="2_gv0mf"]
+[ext_resource type="Texture2D" uid="uid://bcg8hobowjks4" path="res://assets/floors/floor_carpet_blue.png" id="2_pr20x"]
 [ext_resource type="PackedScene" uid="uid://cma54du03y7ig" path="res://assets/MeshyAI/slot_machine_handle.glb" id="3_xt6ft"]
 [ext_resource type="PackedScene" uid="uid://usj7mfoe4vib" path="res://assets/MeshyAI/roulette.glb" id="4_eawkm"]
 [ext_resource type="AudioStream" uid="uid://voj6jxqi3oxo" path="res://music/slot_win.wav" id="5_7oyt4"]
@@ -11,6 +12,9 @@
 [ext_resource type="Texture2D" uid="uid://br4gp5enpulih" path="res://assets/painting/1_1_alap.png" id="6_7u4gy"]
 [ext_resource type="PackedScene" uid="uid://ci4atq7uiwj2h" path="res://scenes/dice.tscn" id="7_wpfmv"]
 [ext_resource type="PackedScene" uid="uid://bpm4fiuf77kxl" path="res://scenes/tarot.tscn" id="10_rh4du"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_06pbt"]
+albedo_texture = ExtResource("2_pr20x")
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_7oyt4"]
 size = Vector3(0.76708984, 0.28675488, 0.68408203)
@@ -25,6 +29,7 @@ size = Vector3(1.8109131, 0.4482422, 0.85302734)
 script = ExtResource("1_gy816")
 
 [node name="Ground" type="CSGBox3D" parent="." unique_id=1711178701]
+material_override = SubResource("StandardMaterial3D_06pbt")
 size = Vector3(10, 1, 10)
 
 [node name="SlotMachine" type="StaticBody3D" parent="." unique_id=908585759 groups=["interactable"]]

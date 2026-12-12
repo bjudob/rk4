@@ -1091,6 +1091,27 @@ wall_type = 5
 image = ExtResource("30_7ixpq")
 rarity = 15
 
+[node name="RoomHallwayFront" parent="Rooms" unique_id=2035936046 instance=ExtResource("66_o8oq8")]
+room_name = "mezei_folyoso_front"
+room_color = 4
+wall_type = 4
+image = ExtResource("67_sxt1d")
+rarity = 20
+
+[node name="RoomHallwayLeft" parent="Rooms" unique_id=1554238988 instance=ExtResource("68_2iuns")]
+room_name = "mezei_folyoso_left"
+room_color = 4
+wall_type = 5
+image = ExtResource("69_753oq")
+rarity = 20
+
+[node name="RoomHallwayRight" parent="Rooms" unique_id=1948108949 instance=ExtResource("69_7gkqi")]
+room_name = "mezei_folyoso_right"
+room_color = 4
+wall_type = 6
+image = ExtResource("71_3x338")
+rarity = 20
+
 [node name="RoomKingsBed" parent="Rooms" unique_id=423830566 instance=ExtResource("59_xbak0")]
 room_name = "kiralyi_halo"
 room_color = 5
@@ -1149,27 +1170,6 @@ wall_type = 5
 image = ExtResource("62_mmvbu")
 rarity = 10
 candy_cost = 1
-
-[node name="RoomHallwayFront" parent="Rooms" unique_id=2035936046 instance=ExtResource("66_o8oq8")]
-room_name = "mezei_folyoso_front"
-room_color = 4
-wall_type = 4
-image = ExtResource("67_sxt1d")
-rarity = 20
-
-[node name="RoomHallwayLeft" parent="Rooms" unique_id=1554238988 instance=ExtResource("68_2iuns")]
-room_name = "mezei_folyoso_left"
-room_color = 4
-wall_type = 5
-image = ExtResource("69_753oq")
-rarity = 20
-
-[node name="RoomHallwayRight" parent="Rooms" unique_id=1948108949 instance=ExtResource("69_7gkqi")]
-room_name = "mezei_folyoso_right"
-room_color = 4
-wall_type = 6
-image = ExtResource("71_3x338")
-rarity = 20
 
 [node name="RoomLuxury" parent="Rooms" unique_id=1243410315 instance=ExtResource("73_fkywm")]
 room_name = "luxus_szoba"

@@ -22,6 +22,19 @@
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_rikfi"]
 albedo_texture = ExtResource("2_egf8l")
 
+[sub_resource type="BoxShape3D" id="BoxShape3D_egf8l"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_rikfi"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_tnmut"]
+size = Vector3(0.9633789, 0.93847656, 0.46801758)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_5c0jr"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_useyc"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_rbs6u"]
+
 [node name="RoomMiniBuildings" type="Node3D" unique_id=1967786906]
 script = ExtResource("1_pnq4s")
 
@@ -42,20 +55,51 @@ number = 6
 [node name="building_acropolis" parent="Assets" unique_id=1341379451 instance=ExtResource("1_asf5b")]
 transform = Transform3D(1.2, 0, 0, 0, 1.2, 0, 0, 0, 1.2, -3.0574756, 0.9405556, 2.8977213)
 
+[node name="StaticBody3D" type="StaticBody3D" parent="Assets/building_acropolis" unique_id=464339303]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Assets/building_acropolis/StaticBody3D" unique_id=1358568326]
+shape = SubResource("BoxShape3D_egf8l")
+
 [node name="building_aya_sofia" parent="Assets" unique_id=1964160912 instance=ExtResource("2_2rjwm")]
 transform = Transform3D(1.2, 0, 0, 0, 1.2, 0, 0, 0, 1.2, 2.5057528, 1.253356, 2.9250388)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Assets/building_aya_sofia" unique_id=1462813379]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Assets/building_aya_sofia/StaticBody3D" unique_id=428035753]
+shape = SubResource("BoxShape3D_rikfi")
 
 [node name="building_big_ben" parent="Assets" unique_id=553694198 instance=ExtResource("3_ni2t3")]
 transform = Transform3D(1.2, 0, 0, 0, 1.2, 0, 0, 0, 1.2, -2.5918386, 1.5786519, -0.10097432)
 
+[node name="StaticBody3D" type="StaticBody3D" parent="Assets/building_big_ben" unique_id=1061789023]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Assets/building_big_ben/StaticBody3D" unique_id=868710661]
+transform = Transform3D(0.99999976, 0, 0, 0, 0.99999976, 0, 0, 0, 0.99999976, 0.018310547, -0.030761957, -0.10949704)
+shape = SubResource("BoxShape3D_tnmut")
+
 [node name="building_colosseum" parent="Assets" unique_id=311372169 instance=ExtResource("4_uio2g")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.5017338, 1.1269574, -0.10583389)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Assets/building_colosseum" unique_id=300366082]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Assets/building_colosseum/StaticBody3D" unique_id=480474524]
+shape = SubResource("BoxShape3D_5c0jr")
 
 [node name="building_mallorca" parent="Assets" unique_id=943268228 instance=ExtResource("5_a181a")]
 transform = Transform3D(1.2, 0, 0, 0, 1.2, 0, 0, 0, 1.2, -2.8075712, 1.244328, -2.7536178)
 
+[node name="StaticBody3D" type="StaticBody3D" parent="Assets/building_mallorca" unique_id=198150807]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Assets/building_mallorca/StaticBody3D" unique_id=622727467]
+shape = SubResource("BoxShape3D_useyc")
+
 [node name="building_napi" parent="Assets" unique_id=156740741 instance=ExtResource("6_c58kr")]
 transform = Transform3D(1.2, 0, 0, 0, 1.2, 0, 0, 0, 1.2, 2.5101962, 1.0075364, -2.9357498)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Assets/building_napi" unique_id=1840508693]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Assets/building_napi/StaticBody3D" unique_id=225723656]
+shape = SubResource("BoxShape3D_rbs6u")
 
 [node name="1" parent="Assets" unique_id=1933056933 instance=ExtResource("7_lpjjh")]
 transform = Transform3D(0.3, 0, 0, 0, 0.3, 0, 0, 0, 0.3, -1.5653224, 0.7882364, 2.9365351)
