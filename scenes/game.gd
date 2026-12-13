@@ -74,8 +74,8 @@ var room_total_weights = 0
 
 # resources
 var days = 1
-var steps_default = 30
-var steps = 30
+var steps_default = 25
+var steps = 25
 var candies = 0
 var candies_default = 0
 var keys = 0

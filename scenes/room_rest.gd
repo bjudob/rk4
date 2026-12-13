@@ -1,4 +1,4 @@
 extends Room
 
 func on_spawn():
-	game.add_steps(5)
+	game.add_steps(10)
