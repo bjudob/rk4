@@ -239,7 +239,7 @@ func spawn_room(place: Vector2, room: Room, entry_direction: Room.EntryDirection
 		tarot_ui.new_tarot(12)
 
 	for door in get_tree().get_nodes_in_group("door"):
-		door.on_room_spawn(rooms.values())
+		door.on_room_spawn(rooms_to_draw)
 
 func save():
 	var save_file = FileAccess.open(save_file_path, FileAccess.WRITE)
@@ -318,7 +318,7 @@ func red_button_pushed():
 	var red_rooms = 0
 	for room_name in rooms:
 		var room = rooms[room_name]
-		if room.room_color == Room.RoomColor.RED and !room.spawned():
+		if room.room_color == Room.RoomColor.RED and room.spawned():
 			red_rooms = red_rooms + 1
 	return red_rooms >= 4
 

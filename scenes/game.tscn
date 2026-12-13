@@ -215,7 +215,7 @@ light_color = Color(0.26666668, 0.5803922, 1, 1)
 shadow_enabled = true
 
 [node name="Player" parent="." unique_id=1434208923 instance=ExtResource("1_uwrxv")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.13921165, 5.2350707, 41.217514)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.2297125, 4.8126945, 55.669132)
 
 [node name="MainMenu" parent="." unique_id=731990883 instance=ExtResource("3_bhx41")]
 
