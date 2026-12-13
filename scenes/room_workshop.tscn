@@ -14,8 +14,12 @@
 [ext_resource type="PackedScene" uid="uid://b11xp3h5k8gbl" path="res://assets/Fantasy/Barrel_Apples.gltf" id="11_nxioy"]
 [ext_resource type="PackedScene" uid="uid://dncniyaikisyd" path="res://assets/Fantasy/Bench.gltf" id="12_0hdry"]
 [ext_resource type="PackedScene" uid="uid://ddd6t2m8tx8uo" path="res://scenes/scroll.tscn" id="12_4gds8"]
+[ext_resource type="PackedScene" uid="uid://dn04addd5132c" path="res://assets/Fantasy/Cabinet.gltf" id="13_yqs5n"]
 [ext_resource type="Texture2D" uid="uid://ddfr8p280t58d" path="res://assets/music_puzzle/rap_2.png" id="16_nxioy"]
 [ext_resource type="Texture2D" uid="uid://d4c6qpfnm0ubj" path="res://assets/shapes/scroll_muhely.png" id="17_0hdry"]
+[ext_resource type="PackedScene" uid="uid://dryk7epdyqpf2" path="res://assets/Fantasy/Cauldron.gltf" id="18_fpp0n"]
+[ext_resource type="PackedScene" uid="uid://oa3n6kd2iao6" path="res://assets/Fantasy/Chain_Coil.gltf" id="19_y8whh"]
+[ext_resource type="PackedScene" uid="uid://dfbxxpmkxbjsp" path="res://assets/Fantasy/Chandelier.gltf" id="20_q3qyg"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ttg80"]
 albedo_texture = ExtResource("3_35rc5")
@@ -25,6 +29,13 @@ size = Vector3(2.6293945, 1, 0.8330078)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_ttg80"]
 size = Vector3(2.5512085, 1.1503906, 1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_y8whh"]
+size = Vector3(1.2143555, 1, 0.7661133)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_q3qyg"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_5o2cs"]
 
 [node name="RoomWorkshop" type="Node3D" unique_id=1601642086]
 script = ExtResource("1_u3r4s")
@@ -41,7 +52,7 @@ size = Vector3(10, 1, 10)
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.0535803, 1.2774266, -0.3996036)
 
 [node name="Anvil_Log2" parent="Assets" unique_id=220514558 instance=ExtResource("4_cyw86")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 3.2755542, 0.5316429, -1.0848179)
+transform = Transform3D(-6.556708e-08, 0, 1.5, 0, 1.5, 0, -1.5, 0, -6.556708e-08, -4.0646567, 0.085799694, -0.7400961)
 
 [node name="Axe_Bronze2" parent="Assets" unique_id=1910262079 instance=ExtResource("5_yis3i")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.0109239, 1.2881416, -4.8667994)
@@ -59,13 +70,13 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.8501806, 0.5189929, -4.4878
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.2925005, 0.50954545, -4.189477)
 
 [node name="Barrel2" parent="Assets" unique_id=793266647 instance=ExtResource("7_4gds8")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.645488, 0.54645884, 2.3656254)
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 3.3324149, 0.54645884, 3.2163253)
 
 [node name="Barrel3" parent="Assets" unique_id=753173175 instance=ExtResource("7_4gds8")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.4568214, 0.5346986, 2.6898026)
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 4.1437483, 0.5346986, 3.5405025)
 
 [node name="Barrel4" parent="Assets" unique_id=609094412 instance=ExtResource("7_4gds8")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.1604824, 0.5275874, 1.6679621)
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 3.8474092, 0.5275874, 2.518662)
 
 [node name="Barrel_Holder2" parent="Assets" unique_id=564245326 instance=ExtResource("8_ttg80")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.7621765, 0.44833946, 3.9574351)
@@ -91,6 +102,45 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.40762734, 0.4650128, -0.45
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.06967163, 0.07519531, 0)
 shape = SubResource("BoxShape3D_ttg80")
 
+[node name="Cabinet2" parent="Assets" unique_id=315364862 instance=ExtResource("13_yqs5n")]
+transform = Transform3D(-8.742278e-08, 0, 2, 0, 2, 0, -2, 0, -8.742278e-08, -4.4650955, 0.4166789, 1.3668756)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Assets/Cabinet2" unique_id=979949722]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Assets/Cabinet2/StaticBody3D" unique_id=617613218]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.107177734, 0, -0.11694336)
+shape = SubResource("BoxShape3D_y8whh")
+
+[node name="Barrel_Holder3" parent="Assets" unique_id=1097374811 instance=ExtResource("8_ttg80")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -3.9774933, 0.60147715, -2.3140519)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Assets/Barrel_Holder3" unique_id=1852252852]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Assets/Barrel_Holder3/StaticBody3D" unique_id=1661082570]
+shape = SubResource("BoxShape3D_q3qyg")
+
+[node name="Cauldron2" parent="Assets" unique_id=1852456817 instance=ExtResource("18_fpp0n")]
+transform = Transform3D(1.3, 0, 0, 0, 1.3, 0, 0, 0, 1.3, -2.6988864, 0.5449872, 0.90896297)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Assets/Cauldron2" unique_id=993121450]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Assets/Cauldron2/StaticBody3D" unique_id=285937153]
+shape = SubResource("BoxShape3D_5o2cs")
+
+[node name="Chain_Coil2" parent="Assets" unique_id=1359193976 instance=ExtResource("19_y8whh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6798173, 0.5330541, -1.6539671)
+
+[node name="Chandelier2" parent="Assets" unique_id=1510748919 instance=ExtResource("20_q3qyg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 5.37944, 0)
+
+[node name="Scroll" parent="." unique_id=1912316633 instance=ExtResource("12_4gds8")]
+transform = Transform3D(1, 0, 0, 0, -0.18907836, -0.981962, 0, 0.981962, -0.18907836, 3.4887471, 0.5114838, -4.5619793)
+scroll = ExtResource("16_nxioy")
+
+[node name="Scroll2" parent="." unique_id=734176080 instance=ExtResource("12_4gds8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.9551447, 1.4367075, -0.22862303)
+scroll = ExtResource("17_0hdry")
+
 [node name="Painting1" type="Sprite3D" parent="." unique_id=1330573306]
 transform = Transform3D(0.05, 0, 0, 0, 0.05, 0, 0, 0, 0.05, 3.113082, 2.524262, 4.862776)
 texture = ExtResource("9_cyw86")
@@ -98,11 +148,3 @@ texture = ExtResource("9_cyw86")
 [node name="Painting2" type="Sprite3D" parent="." unique_id=1044563295]
 transform = Transform3D(0.05, 0, 0, 0, 0.05, 0, 0, 0, 0.05, 2.0058184, 2.524262, 4.862776)
 texture = ExtResource("9_cyw86")
-
-[node name="Scroll" parent="." unique_id=1912316633 instance=ExtResource("12_4gds8")]
-transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 3.473258, 0.60783887, -3.2649748)
-scroll = ExtResource("16_nxioy")
-
-[node name="Scroll2" parent="." unique_id=734176080 instance=ExtResource("12_4gds8")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.6539637, 1.5854111, -0.15699983)
-scroll = ExtResource("17_0hdry")
