@@ -3,9 +3,9 @@
 [ext_resource type="Script" uid="uid://1ddr5j0rd56a" path="res://scenes/room_garage.gd" id="1_235wh"]
 [ext_resource type="PackedScene" uid="uid://dnmm71wqh7xxy" path="res://assets/MeshyAI/sleigh.glb" id="2_1np6t"]
 [ext_resource type="Texture2D" uid="uid://c8hhyyadco1k6" path="res://assets/floors/floor_wood.png" id="2_2pc7s"]
-[ext_resource type="PackedScene" path="res://assets/MeshyAI/szanko.glb" id="3_ix6vi"]
+[ext_resource type="PackedScene" uid="uid://dox8ew63pqwhg" path="res://assets/MeshyAI/szanko.glb" id="3_ix6vi"]
 [ext_resource type="PackedScene" uid="uid://ddiko4v6y4erl" path="res://assets/Fantasy/Workbench.gltf" id="4_3ynq7"]
-[ext_resource type="PackedScene" path="res://assets/MeshyAI/workbench.glb" id="5_rnblw"]
+[ext_resource type="PackedScene" uid="uid://drpof23326aw" path="res://assets/MeshyAI/workbench.glb" id="5_rnblw"]
 [ext_resource type="PackedScene" uid="uid://od26d7oexi23" path="res://assets/Fantasy/Workbench_Drawers.gltf" id="6_2pc7s"]
 [ext_resource type="PackedScene" uid="uid://2v8a7rqsi7dk" path="res://scenes/key.tscn" id="8_lueir"]
 [ext_resource type="Texture2D" uid="uid://br4gp5enpulih" path="res://assets/painting/1_1_alap.png" id="9_lueir"]
@@ -94,13 +94,10 @@ transform = Transform3D(-8.742278e-08, 0, -2, 0, 2, 0, 2, 0, -8.742278e-08, 3.92
 transform = Transform3D(-8.742278e-08, 0, -2, 0, 2, 0, 2, 0, -8.742278e-08, 3.9206538, -1.275652, 0.14660138)
 
 [node name="Key" parent="." unique_id=1194844630 instance=ExtResource("8_lueir")]
-transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 2.6819482, 1.4730257, -3.12883)
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 2.9258254, 1.4730257, -3.12883)
 
 [node name="Key2" parent="." unique_id=2003831135 instance=ExtResource("8_lueir")]
-transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 2.9191053, 1.4730257, -3.12883)
-
-[node name="Key3" parent="." unique_id=308785781 instance=ExtResource("8_lueir")]
-transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 3.139427, 1.4730257, -3.12883)
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 3.1629825, 1.4730257, -3.12883)
 
 [node name="Mirror" type="Node3D" parent="." unique_id=440663484]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 4.7903953, 2.1474707, 0.26096362)
