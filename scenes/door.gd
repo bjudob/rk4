@@ -1,7 +1,7 @@
 class_name Door
 extends Interactable
 
-@export var same_level = true
+@export var same_level: bool = true
 @export var place = Vector2(-1, -1)
 var entryDirection
 var place_to_place
