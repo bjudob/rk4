@@ -9,6 +9,8 @@
 [ext_resource type="PackedScene" uid="uid://ttore4fc8mvf" path="res://assets/tetris/tetris_z.glb" id="6_yryk5"]
 [ext_resource type="Texture2D" uid="uid://br4gp5enpulih" path="res://assets/painting/1_1_alap.png" id="7_v48xv"]
 [ext_resource type="PackedScene" uid="uid://bpm4fiuf77kxl" path="res://scenes/tarot.tscn" id="8_aewfb"]
+[ext_resource type="PackedScene" uid="uid://ddd6t2m8tx8uo" path="res://scenes/scroll.tscn" id="10_yryk5"]
+[ext_resource type="Texture2D" uid="uid://lqtak2vc0cdc" path="res://assets/tetris/scroll_rajzold_le.png" id="11_vipxf"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_yryk5"]
 albedo_texture = ExtResource("2_5ppob")
@@ -91,3 +93,7 @@ texture = ExtResource("7_v48xv")
 [node name="Tarot" parent="." unique_id=1918866345 instance=ExtResource("8_aewfb")]
 transform = Transform3D(4, 0, 0, 0, 4, 0, 0, 0, 4, 0, 1.5472205, 0)
 number = 14
+
+[node name="Scroll" parent="." unique_id=1912316633 instance=ExtResource("10_yryk5")]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0.6087738, 0)
+scroll = ExtResource("11_vipxf")
