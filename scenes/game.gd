@@ -44,7 +44,8 @@ var player_starting_pos
 @onready var room_plant = $Rooms/RoomPlant
 @onready var room_hallway_mega = $Rooms/RoomHallwayMega
 
-const save_file_path = "user://rk.json"
+#const save_file_path = "user://rk.json"
+const save_file_path = "user://rk_demo_3.json"	
 var save_data = {
 	"days": 1,
 	"room_start_lock": false,
